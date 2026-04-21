@@ -1,146 +1,157 @@
 [
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DEPT_01",
-      "name": "WATER AND SEWERAGE",
-      "active": true
-    }
+    "code": "E2E_DEPT_391411",
+    "name": "E2E Department",
+    "active": true
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DEPT_02",
-      "name": "ELECTRICITY",
-      "active": true
-    }
+    "code": "DEPT_18",
+    "name": "ADMINISTRATION",
+    "active": true
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DEPT_03",
-      "name": "FINANCE AND REVENUE",
-      "active": true
-    }
+    "code": "DEPT_17",
+    "name": "DISASTER MANAGEMENT",
+    "active": true
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DEPT_04",
-      "name": "CUSTOMER SERVICE CENTRE",
-      "active": true
-    }
+    "code": "DEPT_16",
+    "name": "MOBILITY AND WORKS",
+    "active": true
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DEPT_05",
-      "name": "PUBLIC SERVICE",
-      "active": true
-    }
+    "code": "DEPT_15",
+    "name": "INNOVATION AND DIGITAL ECONOMY",
+    "active": true
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DEPT_06",
-      "name": "URBAN DEVELOPMENT AND PLANNING",
-      "active": true
-    }
+    "code": "DEPT_14",
+    "name": "OFFICE OF THE COUNTY ATTORNEY",
+    "active": true
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DEPT_07",
-      "name": "ENVIRONMENT",
-      "active": true
-    }
+    "code": "DEPT_12",
+    "name": "ICT LAB",
+    "active": true
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DEPT_08",
-      "name": "LANDS",
-      "active": true
-    }
+    "code": "DEPT_11",
+    "name": "ECD AND VOCATIONAL TRAINING",
+    "active": true
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DEPT_09",
-      "name": "SECURITY AND COMPLIANCE",
-      "active": true
-    }
+    "code": "DEPT_09",
+    "name": "SECURITY AND COMPLIANCE",
+    "active": true
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DEPT_10",
-      "name": "BOROUGHS AND SUB COUNTY ADMINISTRATION",
-      "active": true
-    }
+    "code": "DEPT_08",
+    "name": "LANDS",
+    "active": true
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DEPT_11",
-      "name": "ECD AND VOCATIONAL TRAINING",
-      "active": true
-    }
+    "code": "DEPT_07",
+    "name": "ENVIRONMENT",
+    "active": true
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DEPT_12",
-      "name": "ICT LAB",
-      "active": true
-    }
+    "code": "DEPT_06",
+    "name": "URBAN DEVELOPMENT AND PLANNING",
+    "active": true
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DEPT_13",
-      "name": "YOUTH TALENT AND SPORTS",
-      "active": true
-    }
+    "code": "DEPT_05",
+    "name": "PUBLIC SERVICE",
+    "active": true
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DEPT_14",
-      "name": "OFFICE OF THE COUNTY ATTORNEY",
-      "active": true
-    }
+    "code": "DEPT_04",
+    "name": "CUSTOMER SERVICE CENTRE",
+    "active": true
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DEPT_15",
-      "name": "INNOVATION AND DIGITAL ECONOMY",
-      "active": true
-    }
+    "code": "DEPT_03",
+    "name": "FINANCE AND REVENUE",
+    "active": true
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DEPT_16",
-      "name": "MOBILITY AND WORKS",
-      "active": true
-    }
+    "code": "DEPT_02",
+    "name": "ELECTRICITY",
+    "active": true
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DEPT_17",
-      "name": "DISASTER MANAGEMENT",
-      "active": true
-    }
+    "code": "DEPT_01",
+    "name": "WATER AND SEWERAGE",
+    "active": true
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DEPT_18",
-      "name": "ADMINISTRATION",
-      "active": true
-    }
+    "code": "DEPT_36",
+    "name": "HealthServices",
+    "active": true
+  },
+  {
+    "code": "DEPT_1",
+    "name": "Street Lights",
+    "active": true
+  },
+  {
+    "code": "DEPT_2",
+    "name": "Building & Roads",
+    "active": true
+  },
+  {
+    "code": "DEPT_3",
+    "name": "Health & Sanitation",
+    "active": true
+  },
+  {
+    "code": "DEPT_4",
+    "name": "Operation & Maintenance",
+    "active": true
+  },
+  {
+    "code": "DEPT_5",
+    "name": "Horticulture",
+    "active": true
+  },
+  {
+    "code": "DEPT_6",
+    "name": "Building Branch",
+    "active": true
+  },
+  {
+    "code": "DEPT_7",
+    "name": "Citizen service desk",
+    "active": true
+  },
+  {
+    "code": "DEPT_8",
+    "name": "Complaint Cell",
+    "active": true
+  },
+  {
+    "code": "DEPT_9",
+    "name": "Executive Branch",
+    "active": true
+  },
+  {
+    "code": "DEPT_10",
+    "name": "Others",
+    "active": true
+  },
+  {
+    "code": "DEPT_13",
+    "name": "Tax Branch",
+    "active": true
+  },
+  {
+    "code": "DEPT_25",
+    "name": "Accounts Branch",
+    "active": true
+  },
+  {
+    "code": "DEPT_35",
+    "name": "Works Branch",
+    "active": true
   }
 ]

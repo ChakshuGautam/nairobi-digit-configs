@@ -1,0 +1,320 @@
+{
+  "id": "ccfcdd6d-0739-4af0-a639-179ae4069277",
+  "tenantId": "ke",
+  "code": "common-masters.uiHomePage",
+  "description": "  ",
+  "definition": {
+    "type": "object",
+    "title": "Generated schema for Root",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "required": [
+      "redirectURL"
+    ],
+    "x-unique": [
+      "redirectURL"
+    ],
+    "properties": {
+      "redirectURL": {
+        "type": "string"
+      },
+      "appBannerMobile": {
+        "type": "object",
+        "required": [
+          "code",
+          "name",
+          "bannerUrl",
+          "enabled"
+        ],
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "enabled": {
+            "type": "boolean"
+          },
+          "bannerUrl": {
+            "type": "string"
+          }
+        }
+      },
+      "whatsNewSection": {
+        "type": "object",
+        "required": [
+          "code",
+          "name",
+          "enabled",
+          "headerLabel",
+          "sideOption"
+        ],
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "enabled": {
+            "type": "boolean"
+          },
+          "sideOption": {
+            "type": "object",
+            "required": [
+              "name",
+              "enabled",
+              "navigationUrl"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "enabled": {
+                "type": "boolean"
+              },
+              "navigationUrl": {
+                "type": "string"
+              }
+            }
+          },
+          "headerLabel": {
+            "type": "string"
+          }
+        }
+      },
+      "appBannerDesktop": {
+        "type": "object",
+        "required": [
+          "code",
+          "name",
+          "bannerUrl",
+          "enabled"
+        ],
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "enabled": {
+            "type": "boolean"
+          },
+          "bannerUrl": {
+            "type": "string"
+          }
+        }
+      },
+      "citizenServicesCard": {
+        "type": "object",
+        "required": [
+          "code",
+          "name",
+          "enabled",
+          "headerLabel",
+          "sideOption",
+          "props"
+        ],
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "props": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "code",
+                "name",
+                "label",
+                "enabled",
+                "navigationUrl"
+              ],
+              "properties": {
+                "code": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "enabled": {
+                  "type": "boolean"
+                },
+                "navigationUrl": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "enabled": {
+            "type": "boolean"
+          },
+          "sideOption": {
+            "type": "object",
+            "required": [
+              "name",
+              "enabled",
+              "navigationUrl"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "enabled": {
+                "type": "boolean"
+              },
+              "navigationUrl": {
+                "type": "string"
+              }
+            }
+          },
+          "headerLabel": {
+            "type": "string"
+          }
+        }
+      },
+      "whatsAppBannerMobile": {
+        "type": "object",
+        "required": [
+          "code",
+          "name",
+          "bannerUrl",
+          "enabled",
+          "navigationUrl"
+        ],
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "enabled": {
+            "type": "boolean"
+          },
+          "bannerUrl": {
+            "type": "string"
+          },
+          "navigationUrl": {
+            "type": "string"
+          }
+        }
+      },
+      "whatsAppBannerDesktop": {
+        "type": "object",
+        "required": [
+          "code",
+          "name",
+          "bannerUrl",
+          "enabled",
+          "navigationUrl"
+        ],
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "enabled": {
+            "type": "boolean"
+          },
+          "bannerUrl": {
+            "type": "string"
+          },
+          "navigationUrl": {
+            "type": "string"
+          }
+        }
+      },
+      "informationAndUpdatesCard": {
+        "type": "object",
+        "required": [
+          "code",
+          "name",
+          "enabled",
+          "headerLabel",
+          "sideOption",
+          "props"
+        ],
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "props": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "code",
+                "name",
+                "label",
+                "enabled",
+                "navigationUrl"
+              ],
+              "properties": {
+                "code": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "enabled": {
+                  "type": "boolean"
+                },
+                "navigationUrl": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "enabled": {
+            "type": "boolean"
+          },
+          "sideOption": {
+            "type": "object",
+            "required": [
+              "name",
+              "enabled",
+              "navigationUrl"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "enabled": {
+                "type": "boolean"
+              },
+              "navigationUrl": {
+                "type": "string"
+              }
+            }
+          },
+          "headerLabel": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "lastModifiedBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "createdTime": 1776034414191,
+    "lastModifiedTime": 1776034414191
+  }
+}

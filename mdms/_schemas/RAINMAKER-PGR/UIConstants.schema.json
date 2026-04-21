@@ -1,0 +1,31 @@
+{
+  "id": "d3b88ebb-728e-409c-83be-9fbfae68b83b",
+  "tenantId": "ke",
+  "code": "RAINMAKER-PGR.UIConstants",
+  "description": "RAINMAKER-PGR.UIConstants",
+  "definition": {
+    "type": "object",
+    "title": "Generated schema for Root",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "required": [
+      "REOPENSLA"
+    ],
+    "x-unique": [
+      "REOPENSLA"
+    ],
+    "properties": {
+      "REOPENSLA": {
+        "type": "number"
+      }
+    },
+    "x-ref-schema": [],
+    "additionalProperties": false
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "lastModifiedBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "createdTime": 1776034414263,
+    "lastModifiedTime": 1776034414263
+  }
+}

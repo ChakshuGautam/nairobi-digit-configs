@@ -1,20 +1,21 @@
 [
   {
-    "tenantId": "ke",
-    "data": {
-      "fieldType": "mobile",
-      "default": true,
-      "isActive": true,
-      "attributes": {
-        "prefix": "+254"
-      },
-      "rules": {
-        "pattern": "^[17][0-9]{8}$",
-        "minLength": 9,
-        "maxLength": 9,
-        "errorMessage": "CORE_COMMON_MOBILE_ERROR",
-        "allowedStartingCharacters": ["1", "7"]
-      }
+    "rules": {
+      "pattern": "^0?[17][0-9]{8}$",
+      "maxLength": 10,
+      "minLength": 9,
+      "errorMessage": "CORE_COMMON_MOBILE_ERROR",
+      "allowedStartingCharacters": [
+        "0",
+        "1",
+        "7"
+      ]
+    },
+    "default": true,
+    "isActive": true,
+    "fieldType": "mobile",
+    "attributes": {
+      "prefix": "+254"
     }
   }
 ]

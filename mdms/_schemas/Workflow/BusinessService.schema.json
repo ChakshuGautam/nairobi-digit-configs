@@ -1,0 +1,133 @@
+{
+  "id": "95f13d2d-2c5c-4a5c-ba00-89c9e9586ef4",
+  "tenantId": "ke",
+  "code": "Workflow.BusinessService",
+  "description": "Workflow.BusinessService",
+  "definition": {
+    "type": "object",
+    "title": "Generated schema for Root",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "required": [
+      "tenantId",
+      "uuid",
+      "businessService",
+      "getUri",
+      "postUri",
+      "states"
+    ],
+    "x-unique": [
+      "businessService"
+    ],
+    "properties": {
+      "uuid": {
+        "type": "string"
+      },
+      "getUri": {
+        "type": "string"
+      },
+      "states": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "businessServiceId",
+            "state",
+            "applicableNextStates",
+            "applicableActions",
+            "docUploadRequired",
+            "UpdateAllowed",
+            "isTerminateState",
+            "isStartState",
+            "uuid",
+            "tenantId",
+            "actions"
+          ],
+          "properties": {
+            "uuid": {
+              "type": "string"
+            },
+            "state": {
+              "type": "string"
+            },
+            "actions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "stateId",
+                  "action",
+                  "nextStateId",
+                  "roles",
+                  "tenantId",
+                  "uuid"
+                ],
+                "properties": {
+                  "uuid": {
+                    "type": "string"
+                  },
+                  "roles": {
+                    "type": "string"
+                  },
+                  "action": {
+                    "type": "string"
+                  },
+                  "stateId": {
+                    "type": "string"
+                  },
+                  "tenantId": {
+                    "type": "string"
+                  },
+                  "nextStateId": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "tenantId": {
+              "type": "string"
+            },
+            "isStartState": {
+              "type": "string"
+            },
+            "UpdateAllowed": {
+              "type": "string"
+            },
+            "isTerminateState": {
+              "type": "string"
+            },
+            "applicableActions": {
+              "type": "string"
+            },
+            "businessServiceId": {
+              "type": "string"
+            },
+            "docUploadRequired": {
+              "type": "string"
+            },
+            "applicableNextStates": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "postUri": {
+        "type": "string"
+      },
+      "tenantId": {
+        "type": "string"
+      },
+      "businessService": {
+        "type": "string"
+      }
+    },
+    "x-ref-schema": [],
+    "additionalProperties": false
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "lastModifiedBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "createdTime": 1776034414298,
+    "lastModifiedTime": 1776034414298
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "aa10b13c-614a-4688-90ca-f6d30908d061",
+  "tenantId": "ke",
+  "code": "ValidationConfigs.mobileNumberValidation",
+  "description": "Mobile number validation rules consumed by useMobileValidation / getPattern(MobileNo). One row per named validation; the default is keyed 'defaultMobileValidation'.",
+  "definition": {
+    "type": "object",
+    "required": [
+      "validationName",
+      "rules"
+    ],
+    "x-unique": [
+      "validationName"
+    ],
+    "properties": {
+      "rules": {
+        "type": "object",
+        "properties": {
+          "prefix": {
+            "type": "string"
+          },
+          "pattern": {
+            "type": "string"
+          },
+          "isActive": {
+            "type": "boolean"
+          },
+          "maxLength": {
+            "type": "integer"
+          },
+          "minLength": {
+            "type": "integer"
+          },
+          "errorMessage": {
+            "type": "string"
+          },
+          "allowedStartingDigits": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "validationName": {
+        "type": "string"
+      }
+    }
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+    "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+    "createdTime": 1776752987549,
+    "lastModifiedTime": 1776752987549
+  }
+}

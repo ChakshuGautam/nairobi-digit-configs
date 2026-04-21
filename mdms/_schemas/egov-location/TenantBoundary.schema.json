@@ -1,0 +1,40 @@
+{
+  "id": "d52b47f0-375e-4abc-ab02-5a607d57eb1b",
+  "tenantId": "ke",
+  "code": "egov-location.TenantBoundary",
+  "description": "Tenant boundary hierarchy for HRMS jurisdiction",
+  "definition": {
+    "type": "object",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "required": [
+      "hierarchyType",
+      "boundary"
+    ],
+    "x-unique": [
+      "hierarchyType.code"
+    ],
+    "properties": {
+      "boundary": {
+        "type": "object"
+      },
+      "hierarchyType": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "system",
+    "lastModifiedBy": "system",
+    "createdTime": 1776060494000,
+    "lastModifiedTime": 1776060494000
+  }
+}

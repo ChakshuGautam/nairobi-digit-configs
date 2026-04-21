@@ -1,0 +1,17 @@
+[
+  {
+    "rules": {
+      "prefix": "+254",
+      "pattern": "^[17][0-9]{8}$",
+      "isActive": true,
+      "maxLength": 9,
+      "minLength": 9,
+      "errorMessage": "Please enter a valid 9-digit Kenyan mobile number starting with 1 or 7",
+      "allowedStartingDigits": [
+        "1",
+        "7"
+      ]
+    },
+    "validationName": "defaultMobileValidation"
+  }
+]

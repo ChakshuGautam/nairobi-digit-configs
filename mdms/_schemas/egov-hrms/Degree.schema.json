@@ -1,0 +1,35 @@
+{
+  "id": "36764eee-ff85-430e-ab17-318c6afd2e8b",
+  "tenantId": "ke",
+  "code": "egov-hrms.Degree",
+  "description": "egov-hrms.Degree",
+  "definition": {
+    "type": "object",
+    "title": "Generated schema for Root",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "required": [
+      "code",
+      "active"
+    ],
+    "x-unique": [
+      "code"
+    ],
+    "properties": {
+      "code": {
+        "type": "string"
+      },
+      "active": {
+        "type": "boolean"
+      }
+    },
+    "x-ref-schema": [],
+    "additionalProperties": false
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "lastModifiedBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "createdTime": 1776034414203,
+    "lastModifiedTime": 1776034414203
+  }
+}

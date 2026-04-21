@@ -1,263 +1,242 @@
 [
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_01",
-      "name": "DIRECTOR",
-      "active": true,
-      "description": "DIRECTOR"
-    }
+    "code": "E2E_DESG_391411",
+    "name": "E2E Designation",
+    "active": true,
+    "department": [
+      "E2E_DEPT_391411"
+    ],
+    "description": "E2E Designation"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_02",
-      "name": "SEWERAGE OFFICER",
-      "active": true,
-      "description": "SEWERAGE OFFICER"
-    }
+    "code": "DESIG_29",
+    "name": "ADMINISTRATION OFFICER",
+    "active": true,
+    "description": "ADMINISTRATION OFFICER"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_03",
-      "name": "SENIOR ENGINEER",
-      "active": true,
-      "description": "SENIOR ENGINEER"
-    }
+    "code": "DESIG_28",
+    "name": "DISASTER MANAGEMENT OFFICER",
+    "active": true,
+    "description": "DISASTER MANAGEMENT OFFICER"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_04",
-      "name": "REVENUE ADMINISTRATION OFFICER",
-      "active": true,
-      "description": "REVENUE ADMINISTRATION OFFICER"
-    }
+    "code": "DESIG_27",
+    "name": "WORKS ENGINEER",
+    "active": true,
+    "description": "WORKS ENGINEER"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_05",
-      "name": "PARKING OFFICER",
-      "active": true,
-      "description": "PARKING OFFICER"
-    }
+    "code": "DESIG_26",
+    "name": "MOBILITY OFFICER",
+    "active": true,
+    "description": "MOBILITY OFFICER"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_06",
-      "name": "LAND RATES OFFICER",
-      "active": true,
-      "description": "LAND RATES OFFICER"
-    }
+    "code": "DESIG_25",
+    "name": "ICT INFRASTRUCTURE OFFICER",
+    "active": true,
+    "description": "ICT INFRASTRUCTURE OFFICER"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_07",
-      "name": "CUSTOMER SERVICE OFFICER",
-      "active": true,
-      "description": "CUSTOMER SERVICE OFFICER"
-    }
+    "code": "DESIG_1004",
+    "name": "Administrator",
+    "active": true,
+    "department": [
+      "DEPT_36"
+    ],
+    "description": "Administrator - HealthServices"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_08",
-      "name": "BOROUGH ADMINISTRATOR",
-      "active": true,
-      "description": "BOROUGH ADMINISTRATOR"
-    }
+    "code": "DESIG_1003",
+    "name": "Nursing Officer",
+    "active": true,
+    "department": [
+      "DEPT_36"
+    ],
+    "description": "Nursing Officer - HealthServices"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_09",
-      "name": "PERSONNEL OFFICER",
-      "active": true,
-      "description": "PERSONNEL OFFICER"
-    }
+    "code": "DESIG_1002",
+    "name": "Field Worker",
+    "active": true,
+    "department": [
+      "DEPT_36"
+    ],
+    "description": "Field Worker - HealthServices"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_10",
-      "name": "URBAN PLANNER",
-      "active": true,
-      "description": "URBAN PLANNER"
-    }
+    "code": "DESIG_01",
+    "name": "Superintending Engineer ( B&R)",
+    "active": true,
+    "description": "Superintending Engineer ( B&R)"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_11",
-      "name": "REGISTRY OFFICER",
-      "active": true,
-      "description": "REGISTRY OFFICER"
-    }
+    "code": "DESIG_02",
+    "name": "Corporation Engineer (B&R)",
+    "active": true,
+    "description": "Corporation Engineer (B&R)"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_12",
-      "name": "ENVIRONMENT OFFICER",
-      "active": true,
-      "description": "ENVIRONMENT OFFICER"
-    }
+    "code": "DESIG_03",
+    "name": "Asst. Engineer ( B&R)",
+    "active": true,
+    "description": "Asst. Engineer ( B&R)"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_13",
-      "name": "WATER AND FOOD OFFICER",
-      "active": true,
-      "description": "WATER AND FOOD OFFICER"
-    }
+    "code": "DESIG_04",
+    "name": "Junior Engineer ( B&R)",
+    "active": true,
+    "description": "Junior Engineer ( B&R)"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_14",
-      "name": "LANDS OFFICER",
-      "active": true,
-      "description": "LANDS OFFICER"
-    }
+    "code": "DESIG_05",
+    "name": "Land Scape Officer",
+    "active": true,
+    "description": "Land Scape Officer"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_15",
-      "name": "COMPLIANCE OFFICER",
-      "active": true,
-      "description": "COMPLIANCE OFFICER"
-    }
+    "code": "DESIG_06",
+    "name": "Superintending Engineer ( O&M)",
+    "active": true,
+    "description": "Superintending Engineer ( O&M)"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_16",
-      "name": "SUB COUNTY ADMINISTRATOR",
-      "active": true,
-      "description": "SUB COUNTY ADMINISTRATOR"
-    }
+    "code": "DESIG_07",
+    "name": "Corporation Engineer (O&M)",
+    "active": true,
+    "description": "Corporation Engineer (O&M)"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_17",
-      "name": "MARKETS OFFICER",
-      "active": true,
-      "description": "MARKETS OFFICER"
-    }
+    "code": "DESIG_08",
+    "name": "Asst. Engineer ( O&M)",
+    "active": true,
+    "description": "Asst. Engineer ( O&M)"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_18",
-      "name": "ECD TRAINER",
-      "active": true,
-      "description": "ECD TRAINER"
-    }
+    "code": "DESIG_09",
+    "name": "Junior Engineer ( O&M)",
+    "active": true,
+    "description": "Junior Engineer ( O&M)"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_19",
-      "name": "VOCATIONAL TRAINER",
-      "active": true,
-      "description": "VOCATIONAL TRAINER"
-    }
+    "code": "DESIG_10",
+    "name": "Superintending Engineer ( Light)",
+    "active": true,
+    "description": "Superintending Engineer ( Light)"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_20",
-      "name": "ICT OFFICER",
-      "active": true,
-      "description": "ICT OFFICER"
-    }
+    "code": "DESIG_11",
+    "name": "Corporation Engineer (Light)",
+    "active": true,
+    "description": "Corporation Engineer (Light)"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_21",
-      "name": "YOUTH OFFICER",
-      "active": true,
-      "description": "YOUTH OFFICER"
-    }
+    "code": "DESIG_12",
+    "name": "Junior Engineer ( Light)",
+    "active": true,
+    "description": "Junior Engineer ( Light)"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_22",
-      "name": "SPORTS OFFICER",
-      "active": true,
-      "description": "SPORTS OFFICER"
-    }
+    "code": "DESIG_13",
+    "name": "Health Officer",
+    "active": true,
+    "description": "Health Officer"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_23",
-      "name": "COUNTY ATTORNEY",
-      "active": true,
-      "description": "COUNTY ATTORNEY"
-    }
+    "code": "DESIG_14",
+    "name": "Medical Officer",
+    "active": true,
+    "description": "Medical Officer"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_24",
-      "name": "DIGITAL ECONOMY OFFICER",
-      "active": true,
-      "description": "DIGITAL ECONOMY OFFICER"
-    }
+    "code": "DESIG_15",
+    "name": "Chief Sanitary Inspector",
+    "active": true,
+    "description": "Mechanical Oversear"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_25",
-      "name": "ICT INFRASTRUCTURE OFFICER",
-      "active": true,
-      "description": "ICT INFRASTRUCTURE OFFICER"
-    }
+    "code": "DESIG_16",
+    "name": "Sainitary Inspector",
+    "active": true,
+    "description": "Clerk"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_26",
-      "name": "MOBILITY OFFICER",
-      "active": true,
-      "description": "MOBILITY OFFICER"
-    }
+    "code": "DESIG_17",
+    "name": "Sainitary Supervisor",
+    "active": true,
+    "description": "Accountant"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_27",
-      "name": "WORKS ENGINEER",
-      "active": true,
-      "description": "WORKS ENGINEER"
-    }
+    "code": "DESIG_18",
+    "name": "Senior Town Planner",
+    "active": true,
+    "description": "Senior Town Planner"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_28",
-      "name": "DISASTER MANAGEMENT OFFICER",
-      "active": true,
-      "description": "DISASTER MANAGEMENT OFFICER"
-    }
+    "code": "DESIG_19",
+    "name": "Municipal Town Planner",
+    "active": true,
+    "description": "Municipal Town Planner"
   },
   {
-    "tenantId": "ke.nairobi",
-    "data": {
-      "code": "DESIG_29",
-      "name": "ADMINISTRATION OFFICER",
-      "active": true,
-      "description": "ADMINISTRATION OFFICER"
-    }
+    "code": "DESIG_20",
+    "name": "Asst. Town Planner",
+    "active": true,
+    "description": "Asst. Town Planner"
+  },
+  {
+    "code": "DESIG_21",
+    "name": "Building Inspector",
+    "active": true,
+    "description": "Building Inspector"
+  },
+  {
+    "code": "DESIG_22",
+    "name": "Junior Enginer ( Horticulutre)",
+    "active": true,
+    "description": "Junior Enginer ( Horticulutre)"
+  },
+  {
+    "code": "DESIG_23",
+    "name": "Citizen service representative",
+    "active": true,
+    "description": "Citizen service representative"
+  },
+  {
+    "code": "DESIG_1001",
+    "name": "Deputy Controller Finance and Accounts",
+    "active": true,
+    "description": "Deputy Controller Finance and Accounts"
+  },
+  {
+    "code": "DESIG_58",
+    "name": "Accountant",
+    "active": true,
+    "description": "Accountant"
+  },
+  {
+    "code": "DESIG_24",
+    "name": "Assistant Commissioner",
+    "active": true,
+    "description": "Assistant Commissioner"
+  },
+  {
+    "code": "DESIG_47",
+    "name": "Superintendent",
+    "active": true,
+    "description": "Superintendent"
+  },
+  {
+    "code": "AO",
+    "name": "Accounts Officer",
+    "active": true,
+    "description": "Accounts Officer"
+  },
+  {
+    "code": "COMM",
+    "name": "Commissioner",
+    "active": true,
+    "description": "Commissioner"
   }
 ]

@@ -1,0 +1,56 @@
+[
+  {
+    "code": "kenya-green",
+    "name": "Kenya Green",
+    "colors": {
+      "grey": {
+        "bg": "#E3E3E3",
+        "mid": "#EEEEEE",
+        "dark": "#9E9E9E",
+        "light": "#FAFAFA",
+        "lighter": "#F0F0F0",
+        "disabled": "#C5C5C5"
+      },
+      "link": {
+        "hover": "#004D2C",
+        "normal": "#006B3F"
+      },
+      "text": {
+        "muted": "#6B7280",
+        "heading": "#1A1A2E",
+        "primary": "#0B0C0C",
+        "secondary": "#505A5F"
+      },
+      "error": "#BB0000",
+      "border": "#D6D5D4",
+      "digitv2": {
+        "chart-1": "#006B3F",
+        "chart-2": "#BB0000",
+        "chart-3": "#FBC02D",
+        "chart-4": "#0057BD",
+        "chart-5": "#8E29BF",
+        "alert-info": "#3498DB",
+        "primary-bg": "#E6F2EC",
+        "alert-info-bg": "#C7E0F1",
+        "alert-error-bg": "#F5CCCC",
+        "header-sidenav": "#006B3F",
+        "alert-success-bg": "#BAD6C9",
+        "text-color-disabled": "#B1B4B6"
+      },
+      "primary": {
+        "dark": "#004D2C",
+        "main": "#006B3F",
+        "light": "#4DA87A",
+        "accent": "#BB0000",
+        "selected-bg": "#E6F2EC"
+      },
+      "success": "#006B3F",
+      "info-dark": "#0057BD",
+      "secondary": "#1A1A2E",
+      "error-dark": "#8B0000",
+      "input-border": "#464646",
+      "warning-dark": "#9E5F00"
+    },
+    "version": "1"
+  }
+]

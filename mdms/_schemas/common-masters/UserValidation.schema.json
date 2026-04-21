@@ -1,0 +1,76 @@
+{
+  "id": "de2f1af4-a6ac-4b13-a299-80b13b23c8fa",
+  "tenantId": "ke",
+  "code": "common-masters.UserValidation",
+  "description": "Mobile number validation rules per country",
+  "definition": {
+    "type": "object",
+    "required": [
+      "fieldType",
+      "default",
+      "isActive",
+      "attributes",
+      "rules"
+    ],
+    "x-unique": [
+      "fieldType"
+    ],
+    "properties": {
+      "rules": {
+        "type": "object",
+        "required": [
+          "pattern",
+          "minLength",
+          "maxLength"
+        ],
+        "properties": {
+          "pattern": {
+            "type": "string"
+          },
+          "maxLength": {
+            "type": "integer"
+          },
+          "minLength": {
+            "type": "integer"
+          },
+          "errorMessage": {
+            "type": "string"
+          },
+          "allowedStartingCharacters": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "default": {
+        "type": "boolean"
+      },
+      "isActive": {
+        "type": "boolean"
+      },
+      "fieldType": {
+        "type": "string"
+      },
+      "attributes": {
+        "type": "object",
+        "required": [
+          "prefix"
+        ],
+        "properties": {
+          "prefix": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+    "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+    "createdTime": 1776758931974,
+    "lastModifiedTime": 1776758931974
+  }
+}

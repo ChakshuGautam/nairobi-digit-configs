@@ -1,0 +1,35 @@
+{
+  "id": "d6e23cb2-4fba-4b54-be69-68d89985563d",
+  "tenantId": "ke",
+  "code": "common-masters.IdFormat",
+  "description": "  ",
+  "definition": {
+    "type": "object",
+    "title": "Generated schema for Root",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "required": [
+      "format",
+      "idname"
+    ],
+    "x-unique": [
+      "idname"
+    ],
+    "properties": {
+      "format": {
+        "type": "string"
+      },
+      "idname": {
+        "type": "string"
+      }
+    },
+    "x-ref-schema": [],
+    "additionalProperties": false
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "lastModifiedBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "createdTime": 1776034414142,
+    "lastModifiedTime": 1776034414142
+  }
+}

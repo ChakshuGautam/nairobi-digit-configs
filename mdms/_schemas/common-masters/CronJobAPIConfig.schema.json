@@ -1,0 +1,68 @@
+{
+  "id": "7dda5da5-5c82-4d20-9b03-824b0a121e61",
+  "tenantId": "ke",
+  "code": "common-masters.CronJobAPIConfig",
+  "description": "  ",
+  "definition": {
+    "type": "object",
+    "title": "Generated schema for Root",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "required": [
+      "jobName",
+      "active",
+      "method",
+      "url",
+      "payload",
+      "header"
+    ],
+    "x-unique": [
+      "jobName",
+      "url"
+    ],
+    "properties": {
+      "url": {
+        "type": "string"
+      },
+      "active": {
+        "type": "string"
+      },
+      "header": {
+        "type": "object",
+        "required": [
+          "Content-Type"
+        ],
+        "properties": {
+          "Content-Type": {
+            "type": "string"
+          }
+        }
+      },
+      "method": {
+        "type": "string"
+      },
+      "jobName": {
+        "type": "string"
+      },
+      "payload": {
+        "type": "object",
+        "required": [
+          "RequestInfo"
+        ],
+        "properties": {
+          "RequestInfo": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "x-ref-schema": [],
+    "additionalProperties": false
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "lastModifiedBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "createdTime": 1776034414150,
+    "lastModifiedTime": 1776034414150
+  }
+}

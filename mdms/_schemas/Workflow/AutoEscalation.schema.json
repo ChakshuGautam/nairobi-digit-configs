@@ -1,0 +1,60 @@
+{
+  "id": "bf55ab7c-de6b-4a63-86f9-29eefada1b77",
+  "tenantId": "ke",
+  "code": "Workflow.AutoEscalation",
+  "description": "Workflow.AutoEscalation",
+  "definition": {
+    "type": "object",
+    "title": "Generated schema for Root",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "required": [
+      "businessService",
+      "module",
+      "state",
+      "action",
+      "active",
+      "stateSLA",
+      "businessSLA",
+      "topic"
+    ],
+    "x-unique": [
+      "state",
+      "businessService"
+    ],
+    "properties": {
+      "state": {
+        "type": "string"
+      },
+      "topic": {
+        "type": "string"
+      },
+      "action": {
+        "type": "string"
+      },
+      "active": {
+        "type": "string"
+      },
+      "module": {
+        "type": "string"
+      },
+      "stateSLA": {
+        "type": "number"
+      },
+      "businessSLA": {
+        "type": "number"
+      },
+      "businessService": {
+        "type": "string"
+      }
+    },
+    "x-ref-schema": [],
+    "additionalProperties": false
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "lastModifiedBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "createdTime": 1776034414282,
+    "lastModifiedTime": 1776034414282
+  }
+}

@@ -1,31 +1,131 @@
 [
   {
+    "city": {
+      "code": "ke.e2e391411",
+      "name": "E2E City",
+      "latitude": 28.6,
+      "ulbGrade": "City",
+      "longitude": 77.2,
+      "districtCode": "E2E391411",
+      "districtName": "E2E District",
+      "districtTenantCode": "ke"
+    },
+    "code": "ke.e2e391411",
+    "name": "E2E City 391411",
+    "type": "City",
+    "logoId": null,
+    "address": "E2E City, E2E District",
+    "emailId": "info@ke-e2e391411.gov.in",
+    "imageId": null,
     "tenantId": "ke",
-    "data": {
-      "city": {
-        "code": "KE",
-        "name": "Kenya",
-        "districtCode": "KE",
-        "districtName": "Kenya"
-      },
-      "code": "ke",
-      "name": "Kenya",
-      "tenantId": "ke",
-      "description": "State tenant root: ke"
-    }
+    "domainUrl": "https://ke-e2e391411.digit.org",
+    "description": "E2E City 391411",
+    "OfficeTimings": {
+      "Mon - Fri": "9:00 AM - 6:00 PM"
+    },
+    "contactNumber": "1800-000-0000"
   },
   {
+    "city": {
+      "code": "ke.nakuru",
+      "name": "Nakuru",
+      "latitude": 32.8878,
+      "ulbGrade": "City",
+      "longitude": 23.7872,
+      "districtCode": "NAKURU",
+      "districtName": "North District",
+      "districtTenantCode": "ke"
+    },
+    "code": "ke.nakuru",
+    "name": "Nakuru",
+    "type": "City",
+    "logoId": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mombasa_County_Coat_of_Arms.png",
+    "address": "Nakuru, North District",
+    "emailId": "info@ke-nakuru.gov.in",
+    "imageId": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mombasa_County_Coat_of_Arms.png",
     "tenantId": "ke",
-    "data": {
-      "city": {
-        "code": "KE_NAIROBI",
-        "name": "Nairobi City",
-        "districtName": "Nairobi City"
-      },
-      "code": "ke.nairobi",
+    "domainUrl": "https://ke-nakuru.digit.org",
+    "description": "Nakuru",
+    "OfficeTimings": {
+      "Mon - Fri": "9:00 AM - 6:00 PM"
+    },
+    "contactNumber": "1800-000-0000"
+  },
+  {
+    "city": {
+      "code": "ke.kisumu",
+      "name": "Kisumu",
+      "latitude": 32.8878,
+      "ulbGrade": "City",
+      "longitude": 23.7872,
+      "districtCode": "KISUMU",
+      "districtName": "South District",
+      "districtTenantCode": "ke"
+    },
+    "code": "ke.kisumu",
+    "name": "Kisumu",
+    "type": "City",
+    "logoId": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mombasa_County_Coat_of_Arms.png",
+    "address": "Kisumu, South District",
+    "emailId": "info@ke-kisumu.gov.in",
+    "imageId": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mombasa_County_Coat_of_Arms.png",
+    "tenantId": "ke",
+    "domainUrl": "https://ke-kisumu.digit.org",
+    "description": "Kisumu",
+    "OfficeTimings": {
+      "Mon - Fri": "9:00 AM - 6:00 PM"
+    },
+    "contactNumber": "1800-000-0000"
+  },
+  {
+    "city": {
+      "code": "ke.mombasa",
+      "name": "Mombasa",
+      "latitude": 28.6139,
+      "ulbGrade": "City",
+      "longitude": 77.209,
+      "districtCode": "MOMBASA",
+      "districtName": "Main District",
+      "districtTenantCode": "ke"
+    },
+    "code": "ke.mombasa",
+    "name": "Mombasa",
+    "type": "City",
+    "logoId": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mombasa_County_Coat_of_Arms.png",
+    "address": "Mombasa, Main District",
+    "emailId": "info@ke-mombasa.gov.in",
+    "imageId": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mombasa_County_Coat_of_Arms.png",
+    "tenantId": "ke",
+    "domainUrl": "https://ke-mombasa.digit.org",
+    "description": "Mombasa",
+    "OfficeTimings": {
+      "Mon - Fri": "9:00 AM - 6:00 PM"
+    },
+    "contactNumber": "1800-000-0000"
+  },
+  {
+    "city": {
+      "code": "KE_NAIROBI",
       "name": "Nairobi City",
-      "type": "CITY",
-      "tenantId": "ke.nairobi"
-    }
+      "districtName": "Nairobi City"
+    },
+    "code": "ke.nairobi",
+    "name": "Nairobi City",
+    "type": "CITY",
+    "tenantId": "ke.nairobi"
+  },
+  {
+    "city": {
+      "code": "KE",
+      "name": "Ke",
+      "latitude": 0.0236,
+      "longitude": 37.9062,
+      "districtCode": "KE",
+      "districtName": "Ke"
+    },
+    "code": "ke",
+    "name": "Kenya",
+    "tenantId": "ke",
+    "description": "State tenant root: ke"
   }
 ]

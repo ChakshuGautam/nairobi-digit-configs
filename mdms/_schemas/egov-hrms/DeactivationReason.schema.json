@@ -1,0 +1,35 @@
+{
+  "id": "23d05119-ee2a-4c97-b4d1-dba0e92ae838",
+  "tenantId": "ke",
+  "code": "egov-hrms.DeactivationReason",
+  "description": "egov-hrms.DeactivationReason",
+  "definition": {
+    "type": "object",
+    "title": "Generated schema for Root",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "required": [
+      "code",
+      "active"
+    ],
+    "x-unique": [
+      "code"
+    ],
+    "properties": {
+      "code": {
+        "type": "string"
+      },
+      "active": {
+        "type": "boolean"
+      }
+    },
+    "x-ref-schema": [],
+    "additionalProperties": false
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "lastModifiedBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "createdTime": 1776034414197,
+    "lastModifiedTime": 1776034414197
+  }
+}

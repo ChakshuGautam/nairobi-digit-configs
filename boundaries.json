@@ -1,18 +1,168 @@
 {
-  "county": "Nairobi City",
-  "subCounties": {
-    "Makadara": [
-      "Harambee",
-      "Maringo/Hamza",
-      "Makongeni",
-      "Viwandani"
-    ],
-    "Kibra": [
-      "Sarang'ombe",
-      "Makina",
-      "Laini Saba",
-      "Silanga",
-      "Mashimoni"
-    ]
-  }
+  "ResponseInfo": {
+    "apiId": null,
+    "ver": null,
+    "ts": null,
+    "resMsgId": "uief87324",
+    "msgId": null,
+    "status": "successful"
+  },
+  "Boundary": [
+    {
+      "id": "5eb64a37-d74f-48ae-be45-0fcbad4905ac",
+      "tenantId": "ke",
+      "code": "E2E_WD_391411",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      "auditDetails": {
+        "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+        "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+        "createdTime": 1776773399859,
+        "lastModifiedTime": 1776773399859
+      },
+      "additionalDetails": null
+    },
+    {
+      "id": "d68bf264-1a01-4fe4-a92a-cd3cb1c392ae",
+      "tenantId": "ke",
+      "code": "E2E_CI_391411",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      "auditDetails": {
+        "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+        "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+        "createdTime": 1776773399514,
+        "lastModifiedTime": 1776773399514
+      },
+      "additionalDetails": null
+    },
+    {
+      "id": "6f977309-7de2-4408-bd1d-356fcc5add5c",
+      "tenantId": "ke",
+      "code": "E2E_ST_391411",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      "auditDetails": {
+        "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+        "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+        "createdTime": 1776773399170,
+        "lastModifiedTime": 1776773399170
+      },
+      "additionalDetails": null
+    },
+    {
+      "id": "edf76caa-6521-4b70-8143-2daa06b33fff",
+      "tenantId": "ke",
+      "code": "E2E_CN_391411",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      "auditDetails": {
+        "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+        "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+        "createdTime": 1776773398779,
+        "lastModifiedTime": 1776773398779
+      },
+      "additionalDetails": null
+    }
+  ]
 }

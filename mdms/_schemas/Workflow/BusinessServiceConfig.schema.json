@@ -1,0 +1,35 @@
+{
+  "id": "3c3da9fc-1b0f-4c69-a64c-3c646cedd199",
+  "tenantId": "ke",
+  "code": "Workflow.BusinessServiceConfig",
+  "description": "Workflow.BusinessServiceConfig",
+  "definition": {
+    "type": "object",
+    "title": "Generated schema for Root",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "required": [
+      "code",
+      "isStateLevel"
+    ],
+    "x-unique": [
+      "code"
+    ],
+    "properties": {
+      "code": {
+        "type": "string"
+      },
+      "isStateLevel": {
+        "type": "boolean"
+      }
+    },
+    "x-ref-schema": [],
+    "additionalProperties": false
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "lastModifiedBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "createdTime": 1776034414307,
+    "lastModifiedTime": 1776034414307
+  }
+}

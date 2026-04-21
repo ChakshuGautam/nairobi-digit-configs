@@ -1,0 +1,43 @@
+{
+  "id": "71d66988-d860-4bb6-ad36-63e027ab330d",
+  "tenantId": "ke",
+  "code": "common-masters.wfSlaConfig",
+  "description": "  ",
+  "definition": {
+    "type": "object",
+    "title": "Generated schema for Root",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "required": [
+      "slotPercentage",
+      "positiveSlabColor",
+      "negativeSlabColor",
+      "middleSlabColor"
+    ],
+    "x-unique": [
+      "slotPercentage"
+    ],
+    "properties": {
+      "slotPercentage": {
+        "type": "number"
+      },
+      "middleSlabColor": {
+        "type": "string"
+      },
+      "negativeSlabColor": {
+        "type": "string"
+      },
+      "positiveSlabColor": {
+        "type": "string"
+      }
+    },
+    "x-ref-schema": [],
+    "additionalProperties": false
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "lastModifiedBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "createdTime": 1776034414175,
+    "lastModifiedTime": 1776034414175
+  }
+}
