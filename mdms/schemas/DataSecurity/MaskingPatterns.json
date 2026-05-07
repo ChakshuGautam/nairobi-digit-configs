@@ -1,0 +1,35 @@
+{
+  "id": "b8370428-eeb7-44a4-aeee-13d9a13d2c4f",
+  "tenantId": "ke",
+  "code": "DataSecurity.MaskingPatterns",
+  "description": "DataSecurity.MaskingPatterns",
+  "definition": {
+    "type": "object",
+    "title": "Generated schema for Root",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "required": [
+      "patternId",
+      "pattern"
+    ],
+    "x-unique": [
+      "patternId"
+    ],
+    "properties": {
+      "pattern": {
+        "type": "string"
+      },
+      "patternId": {
+        "type": "string"
+      }
+    },
+    "x-ref-schema": [],
+    "additionalProperties": false
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "lastModifiedBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "createdTime": 1776034414088,
+    "lastModifiedTime": 1776034414088
+  }
+}

@@ -1,362 +1,3525 @@
 [
   {
-    "name": "Mr. Patrick Mbogo",
-    "department": "Lands & Urban Planning",
-    "designation": "CECM",
-    "mobileNumber": "722320295",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-KE_NAIROBI-000077",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Hibrahim Otieno",
+      "userName": "EMP-KE_NAIROBI-000077",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "9c4329ab-fbc1-4e50-921f-28f24552e81b",
+        "position": 79,
+        "designation": "DESIG_01",
+        "department": "DEPT_07",
+        "fromDate": 1776765657787,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": "d15dfef7-02e9-45df-92da-938901f8e8ff",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765657837,
+          "lastModifiedBy": "ADMIN",
+          "lastModifiedDate": 1776856737874
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "33eb769a-3769-4311-a829-d5009ea39578",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765657837,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Cicilia Koigu",
-    "department": "Lands",
-    "designation": "CCO",
-    "mobileNumber": "722308623",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-KE_NAIROBI-000075",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Mr. Kinoti",
+      "userName": "EMP-KE_NAIROBI-000075",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "5f3fafdc-c51c-4e7a-999b-bc3c25e55144",
+        "position": 77,
+        "designation": "DESIG_01",
+        "department": "DEPT_06",
+        "fromDate": 1776765656402,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": "ca1e6d6d-eca1-49e6-9bf0-d4bc1f7e7750",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765656469,
+          "lastModifiedBy": "ADMIN",
+          "lastModifiedDate": 1777622452272
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "f0625dc9-dceb-4086-8820-aa2403c22ec0",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765656469,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Patrick Analo",
-    "department": "Urban Planning",
-    "designation": "CCO",
-    "mobileNumber": "721242989",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-KE_NAIROBI-000086",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Sarah Gichamba",
+      "userName": "EMP-KE_NAIROBI-000086",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "82ea5506-b715-4d02-ac2a-5681780617f2",
+        "position": 88,
+        "designation": "DESIG_08",
+        "department": "DEPT_10",
+        "fromDate": 1776765663937,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765664004,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "3e745f2e-f5df-43e8-94ec-dca913e54e97",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765664004,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Godfrey Akumali",
-    "department": "Housing",
-    "designation": "CCO",
-    "mobileNumber": "720592454",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-KE_NAIROBI-000076",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Maureen Njeri",
+      "userName": "EMP-KE_NAIROBI-000076",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "aea319a1-9472-43ad-9b60-dc0840e56f0e",
+        "position": 78,
+        "designation": "DESIG_01",
+        "department": "DEPT_07",
+        "fromDate": 1776765657113,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765657165,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "0d4bd6eb-af0a-4e18-bc80-c98584eceeca",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765657165,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Ruth Waruguru",
-    "department": "Urban Planning",
-    "designation": "Director",
-    "mobileNumber": "722875995",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "RBAC_TEST_LME",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "RBAC Test LME",
+      "userName": "RBAC_TEST_LME",
+      "roles": [
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "ca60c9d2-04b3-4b80-beef-9c009f067060",
+        "position": 125,
+        "designation": "DESIG_01",
+        "department": "DEPT_06",
+        "fromDate": 1777449668000,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1777449673722,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "f5a336b1-87f1-4e5c-840a-558c61ae892b",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1777449673722,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Tom Ochari",
-    "department": "Development Control",
-    "designation": "Director",
-    "mobileNumber": "722736906",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-KE_NAIROBI-DEMO",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Demo Officer",
+      "userName": "EMP-KE_NAIROBI-DEMO",
+      "roles": [
+        {
+          "name": "Complainant",
+          "code": "CSR",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "PGR Viewer",
+          "code": "PGR_VIEWER",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "5212187f-a7a9-4346-8df2-d5c2ca8d6e31",
+        "position": 114,
+        "designation": "DESIG_29",
+        "department": "DEPT_18",
+        "fromDate": 1745000000000,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1777277152586,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "a24cc662-5c5e-44ae-a11c-4318bd9cc0dd",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "County",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1777277152586,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Mr. Kinoti",
-    "department": "Housing",
-    "designation": "Director",
-    "mobileNumber": "721155043",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-KE_NAIROBI-000004",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Godfrey Akumali",
+      "userName": "EMP-KE_NAIROBI-000004",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "3195a4e4-6124-4312-99ff-cca7173833be",
+        "position": 4,
+        "designation": "DESIG_01",
+        "department": "DEPT_06",
+        "fromDate": 1776662994098,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776662998226,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "8ed67ad7-f5ed-4fc5-897c-270f38fa6e91",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776662998226,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Maureen Njeri",
-    "department": "Green Nairobi / Environment",
-    "designation": "CECM",
-    "mobileNumber": "717456086",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "PGR_SU",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Priyanshu",
+      "userName": "PGR_SU",
+      "roles": [
+        {
+          "name": "Complainant",
+          "code": "CSR",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "PGR Viewer",
+          "code": "PGR_VIEWER",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "7ecf625f-15c8-42f7-a17c-ae42c71789b6",
+        "position": 0,
+        "designation": "DESIG_01",
+        "department": "DEPT_02",
+        "fromDate": 1777356644481,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777356709395,
+          "lastModifiedBy": "Nairobi Admin",
+          "lastModifiedDate": 1777466316532
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "7e9e8bd1-ba75-4e82-bc0b-ad4c5cb0b3d5",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "County",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777356709395,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Hibrahim Otieno",
-    "department": "Green Nairobi",
-    "designation": "CCO",
-    "mobileNumber": "729726493",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "RBAC_TEST_CSR",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "RBAC Test CSR",
+      "userName": "RBAC_TEST_CSR",
+      "roles": [
+        {
+          "name": "Complainant",
+          "code": "CSR",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "dae7433e-bec4-4330-85f5-332f70a14c9d",
+        "position": 126,
+        "designation": "DESIG_01",
+        "department": "DEPT_06",
+        "fromDate": 1777449668000,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1777449676031,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "f544d9d4-6e92-445b-a4ca-aeed506f0d6f",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1777449676031,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Mr. Malawi",
-    "department": "Green Nairobi",
-    "designation": "Director",
-    "mobileNumber": "722168493",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-KE_NAIROBI-000081",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Mr. Tiras Njoroge",
+      "userName": "EMP-KE_NAIROBI-000081",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "e3e95c2d-d992-45b3-84a4-5e48907885e1",
+        "position": 83,
+        "designation": "DESIG_01",
+        "department": "DEPT_03",
+        "fromDate": 1776765660580,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765660632,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "b5cb9756-8025-447c-b55a-b6d25c5d50df",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765660632,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Elizabeth Njau",
-    "department": "Agriculture",
-    "designation": "Director",
-    "mobileNumber": "773453881",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-KE_NAIROBI-000027",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Janet Kimeu",
+      "userName": "EMP-KE_NAIROBI-000027",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "1a1a2db2-fc4a-4ec9-9632-5374206723d7",
+        "position": 27,
+        "designation": "DESIG_08",
+        "department": "DEPT_10",
+        "fromDate": 1776662994098,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776663002934,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "b21d5f9b-4f69-478a-9d99-0aa8f26b2fb4",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776663002934,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Mr. Mario",
-    "department": "Water",
-    "designation": "Director",
-    "mobileNumber": "729389861",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "CSR",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Cassie",
+      "userName": "CSR",
+      "roles": [
+        {
+          "name": "Complainant",
+          "code": "CSR",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "PGR Viewer",
+          "code": "PGR_VIEWER",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "ddd1c677-50c8-4db4-88ab-b99bf4ce6fa6",
+        "position": 117,
+        "designation": "DESIG_18",
+        "department": "DEPT_18",
+        "fromDate": 1777355803423,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777355882482,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "e9bdb6a4-6143-43c6-b3e6-520cedafa79a",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "County",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777355882482,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Charles Kerich",
-    "department": "Finance & Economic Planning",
-    "designation": "CECM",
-    "mobileNumber": "722607124",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "HARISH",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Harish",
+      "userName": "HARISH",
+      "roles": [
+        {
+          "name": "Complainant",
+          "code": "CSR",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "1b74b3b5-19c7-4669-a72f-b39f3924ba20",
+        "position": 123,
+        "designation": "DESIG_01",
+        "department": "DEPT_18",
+        "fromDate": 1777388208365,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777388422439,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "5627f2ef-35d3-4677-a1e5-8d79a97113bc",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "County",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777388422439,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      },
+      {
+        "id": "d3750d71-7bde-41da-804d-8cc3c3c0a4f9",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY_MAKINA",
+        "boundaryType": "Ward",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777388422439,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Asha Abdi",
-    "department": "Finance",
-    "designation": "CCO",
-    "mobileNumber": "723218512",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "LME",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Lenny",
+      "userName": "LME",
+      "roles": [
+        {
+          "name": "PGR Viewer",
+          "code": "PGR_VIEWER",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "1b6f75f1-f0de-4974-bab3-647872839076",
+        "position": 115,
+        "designation": "DESIG_15",
+        "department": "DEPT_18",
+        "fromDate": 1777307532525,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777307539857,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "8c9ddaa6-cf0f-4be1-9df7-ec4d50dac67d",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY_KIBRA",
+        "boundaryType": "SubCounty",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777307539857,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      },
+      {
+        "id": "d3d085e7-3dbc-44cf-be60-727856a775fb",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY_VIWANDANI",
+        "boundaryType": "Ward",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777307539857,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Mr. John Lintari",
-    "department": "Economic Planning",
-    "designation": "CCO",
-    "mobileNumber": "721216566",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-KE_NAIROBI-000085",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Joyce Kyengo",
+      "userName": "EMP-KE_NAIROBI-000085",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "311c4e17-a27e-48bf-abf4-518513c3c529",
+        "position": 87,
+        "designation": "DESIG_01",
+        "department": "DEPT_10",
+        "fromDate": 1776765663269,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765663320,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "50a8933a-45d1-45d4-9bdd-a46a3d874614",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765663320,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Mr. Tiras Njoroge",
-    "department": "Revenue Administration",
-    "designation": "CCO",
-    "mobileNumber": "728496535",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "DE_CSR_",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Derry",
+      "userName": "DE_CSR_",
+      "roles": [
+        {
+          "name": "Complainant",
+          "code": "CSR",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "71e72bc5-6930-45ef-9bea-aa46ef090234",
+        "position": 135,
+        "designation": "DESIG_07",
+        "department": "DEPT_18",
+        "fromDate": 1777835735483,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777836239450,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "8c309348-c6f7-4f5c-9ba2-e1ca4d9f0d71",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY_HARAMBEE",
+        "boundaryType": "Ward",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777836239450,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Martha Wambugu",
-    "department": "Finance",
-    "designation": "Director",
-    "mobileNumber": "721257708",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-KE_NAIROBI-000079",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Elizabeth Njau",
+      "userName": "EMP-KE_NAIROBI-000079",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "201e909d-2791-4bc6-9a2b-1750a0a8ee94",
+        "position": 81,
+        "designation": "DESIG_01",
+        "department": "DEPT_07",
+        "fromDate": 1776765659159,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765659218,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "c53d3a47-468d-4cdf-962b-5057dbf557d8",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765659218,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Mr. Sianga",
-    "department": "Economic Planning",
-    "designation": "Director",
-    "mobileNumber": "723746245",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-KE_NAIROBI-000013",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Charles Kerich",
+      "userName": "EMP-KE_NAIROBI-000013",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "a298c528-b41d-491d-8e8c-28927793397a",
+        "position": 13,
+        "designation": "DESIG_01",
+        "department": "DEPT_03",
+        "fromDate": 1776662994098,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776663000158,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "0439756c-bbfe-4c4b-9040-f7c8532cf363",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776663000158,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Nancy Kiruri",
-    "department": "Budget",
-    "designation": "Director",
-    "mobileNumber": "716271266",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-KE_NAIROBI-000083",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Mr. S. G Mwangi",
+      "userName": "EMP-KE_NAIROBI-000083",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "1594e570-3399-4b58-a017-45e26b82abb9",
+        "position": 85,
+        "designation": "DESIG_01",
+        "department": "DEPT_10",
+        "fromDate": 1776765661935,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765661980,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "2ad14926-4f86-4d91-bc11-6c6baecb305a",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765661980,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Dr. Ntoiti",
-    "department": "Revenue Administration",
-    "designation": "Director",
-    "mobileNumber": "722426370",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-KE_NAIROBI-000028",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Jane Ndanu",
+      "userName": "EMP-KE_NAIROBI-000028",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "75a3615b-dc20-4d9a-b49b-b7ffc18baa1e",
+        "position": 28,
+        "designation": "DESIG_08",
+        "department": "DEPT_10",
+        "fromDate": 1776662994098,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776663003126,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "569f8da5-07f6-45ee-83bf-78a0286cd8c9",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776663003126,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Mr. S. G Mwangi",
-    "department": "Baroughs & Sub County Administration",
-    "designation": "CECM",
-    "mobileNumber": "722719153",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "TestUser2",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Sheldon",
+      "userName": "TestUser2",
+      "roles": [
+        {
+          "name": "Complainant",
+          "code": "CSR",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "PGR Viewer",
+          "code": "PGR_VIEWER",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "769fb009-87a3-4852-8617-10666c8f93e8",
+        "position": 122,
+        "designation": "DESIG_24",
+        "department": "DEPT_18",
+        "fromDate": 1777375294138,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777375849859,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "dd4a619f-d2a4-4502-961f-61d705c51ca2",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "County",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777375849859,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Mr. Kiala",
-    "department": "Barough & Sub County Administrative",
-    "designation": "CCO",
-    "mobileNumber": "721211457",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-KE_NAIROBI-000088",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Charles Mabonga",
+      "userName": "EMP-KE_NAIROBI-000088",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "21916a52-4680-4ad0-9d6c-b9628824e784",
+        "position": 90,
+        "designation": "DESIG_08",
+        "department": "DEPT_10",
+        "fromDate": 1776765665313,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765665375,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "5aab48ac-b6e1-403b-8111-74ab1237ebc9",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765665375,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Joyce Kyengo",
-    "department": "Baroughs & Sub County Administration",
-    "designation": "Director",
-    "mobileNumber": "721499161",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-KE_NAIROBI-000020",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Dr. Ntoiti",
+      "userName": "EMP-KE_NAIROBI-000020",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "e63ba947-2358-48cc-97b2-1c54d869e590",
+        "position": 20,
+        "designation": "DESIG_01",
+        "department": "DEPT_03",
+        "fromDate": 1776662994098,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776663001567,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "252137a9-ecc4-4866-a76d-3edc4ee03576",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776663001567,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Sarah Gichamba",
-    "department": "Baroughs & Sub County Administration",
-    "designation": "Barough Manager",
-    "mobileNumber": "721615036",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "TestUser1",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Sheldon",
+      "userName": "TestUser1",
+      "roles": [
+        {
+          "name": "Complainant",
+          "code": "CSR",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "PGR Viewer",
+          "code": "PGR_VIEWER",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "2bf1889b-f9d0-4841-99ef-b9791503fe31",
+        "position": 121,
+        "designation": "DESIG_24",
+        "department": "DEPT_18",
+        "fromDate": 1777375294138,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777375327268,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "9c480761-eb3b-4a52-88f2-f467b7c3ea86",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "County",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777375327268,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "John Saruni",
-    "department": "Baroughs & Sub County Administration",
-    "designation": "Barough Manager",
-    "mobileNumber": "722115177",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "ENV_CSR1",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Donald",
+      "userName": "ENV_CSR1",
+      "roles": [
+        {
+          "name": "Complainant",
+          "code": "CSR",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "b83fe6f9-fdcf-41ce-9f01-7cb5669404c4",
+        "position": 134,
+        "designation": "DESIG_12",
+        "department": "DEPT_07",
+        "fromDate": 1777550153458,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777550207333,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "f7493906-9911-479c-b3d6-e4f4398208a9",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "County",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777550207333,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Charles Mabonga",
-    "department": "Baroughs & Sub County Administration",
-    "designation": "Barough Manager",
-    "mobileNumber": "721734012",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "DM_LME",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Lionel",
+      "userName": "DM_LME",
+      "roles": [
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "ac439699-0782-4973-8e0c-a445650fc76f",
+        "position": 129,
+        "designation": "DESIG_01",
+        "department": "DEPT_17",
+        "fromDate": 1777466037579,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777466092670,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "0ca0cb8d-2471-4aa5-80e2-6689dced4ab5",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "County",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777466092670,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Lucas",
-    "department": "Baroughs & Sub County Administration",
-    "designation": "Barough Manager",
-    "mobileNumber": null,
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "ENV_CSR",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Denise",
+      "userName": "ENV_CSR",
+      "roles": [
+        {
+          "name": "Complainant",
+          "code": "CSR",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "1cd71708-33c0-41b1-b9da-85a7755afc30",
+        "position": 133,
+        "designation": "DESIG_12",
+        "department": "DEPT_07",
+        "fromDate": 1777550153458,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777550180502,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "ab8cc19b-f09a-4bca-8c31-d0f775941876",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "County",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777550180502,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Janet Kimeu",
-    "department": "Baroughs & Sub County Administration",
-    "designation": "Barough Manager",
-    "mobileNumber": "721769629",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-KE_NAIROBI-000003",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Patrick Analo",
+      "userName": "EMP-KE_NAIROBI-000003",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "25716764-28f6-4993-9845-2d4032ce8b56",
+        "position": 3,
+        "designation": "DESIG_01",
+        "department": "DEPT_06",
+        "fromDate": 1776662994098,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776662997998,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "ca30d749-202a-4673-822e-0176e81bf0da",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776662997998,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Jane Ndanu",
-    "department": "Baroughs & Sub County Administration",
-    "designation": "Barough Manager",
-    "mobileNumber": "721716407",
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-KE_NAIROBI-000005",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Ruth Waruguru",
+      "userName": "EMP-KE_NAIROBI-000005",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "2911eb0f-b178-4197-b988-e460455f2eee",
+        "position": 5,
+        "designation": "DESIG_01",
+        "department": "DEPT_06",
+        "fromDate": 1776662994098,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": "a98994ad-d4d2-4def-9034-b2973faf46ba",
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776662998452,
+          "lastModifiedBy": "ADMIN",
+          "lastModifiedDate": 1776845244383
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "a942530a-026f-4430-80c4-6e0afc31d035",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776662998452,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Maureen Ateka",
-    "department": null,
-    "designation": "Call Centre Employee",
-    "mobileNumber": null,
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-KE_NAIROBI-000082",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Martha Wambugu",
+      "userName": "EMP-KE_NAIROBI-000082",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "80616e40-04f7-4ed7-ad0f-b03cb12060b7",
+        "position": 84,
+        "designation": "DESIG_01",
+        "department": "DEPT_03",
+        "fromDate": 1776765661255,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765661310,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "b359180c-e378-439a-9b92-19942630adb7",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765661310,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Marion Malia Kapuya",
-    "department": null,
-    "designation": "Call Centre Employee",
-    "mobileNumber": null,
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-KE_NAIROBI-000018",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Mr. Sianga",
+      "userName": "EMP-KE_NAIROBI-000018",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "37a7a681-3397-44b0-91d7-7ff74c230395",
+        "position": 18,
+        "designation": "DESIG_01",
+        "department": "DEPT_03",
+        "fromDate": 1776662994098,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776663001168,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "4906f934-d3f9-46cf-a673-b82804555750",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776663001168,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Antonina Awino Ouma",
-    "department": null,
-    "designation": "Call Centre Employee",
-    "mobileNumber": null,
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "DM_CSR",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Henry",
+      "userName": "DM_CSR",
+      "roles": [
+        {
+          "name": "Complainant",
+          "code": "CSR",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "c9b27ae7-0e02-42a4-ac05-991d848cb094",
+        "position": 0,
+        "designation": "DESIG_23",
+        "department": "DEPT_04",
+        "fromDate": 1775520000000,
+        "toDate": 1775779200000,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "Nairobi Admin",
+          "createdDate": 1777492014653,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": false
+      },
+      {
+        "id": "2858619f-d7e2-4a72-aaa6-ed90069061f3",
+        "position": 0,
+        "designation": "DESIG_01",
+        "department": "DEPT_17",
+        "fromDate": 1777466037579,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777466261819,
+          "lastModifiedBy": "Nairobi Admin",
+          "lastModifiedDate": 1777492014653
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "0b67f296-9a67-41f5-890c-cff4317a40c3",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "County",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777466261819,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      },
+      {
+        "id": "576f9ea6-43ed-430f-954d-ebf5d37d36db",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY_MAKADARA",
+        "boundaryType": "SubCounty",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "Nairobi Admin",
+          "createdDate": 1777492014653,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Queenter Atieno Ololo",
-    "department": null,
-    "designation": "Call Centre Employee",
-    "mobileNumber": null,
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-KE_NAIROBI-000074",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Tom Ochari",
+      "userName": "EMP-KE_NAIROBI-000074",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "24bcdffb-e016-4a4d-a8e8-cac14e5c6e9e",
+        "position": 76,
+        "designation": "DESIG_01",
+        "department": "DEPT_06",
+        "fromDate": 1776765655690,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765655743,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "595535f8-6292-4dbb-b369-958e68d31c14",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765655743,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Honaline Chelangat",
-    "department": null,
-    "designation": "Call Centre Employee",
-    "mobileNumber": null,
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "RBAC_TEST_GRO",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "RBAC Test GRO",
+      "userName": "RBAC_TEST_GRO",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "1b87cbdf-d081-4145-9c8b-3bf83a005865",
+        "position": 124,
+        "designation": "DESIG_01",
+        "department": "DEPT_06",
+        "fromDate": 1777449668000,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1777449671321,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "3e72bade-e0ec-41c5-ade9-51ed1a13c4f9",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1777449671321,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Grace Hellen Achieng",
-    "department": null,
-    "designation": "Call Centre Employee",
-    "mobileNumber": null,
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "KANAV_TEST",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Kanav Test",
+      "userName": "KANAV_TEST",
+      "roles": [
+        {
+          "name": "Complainant",
+          "code": "CSR",
+          "description": null,
+          "tenantId": "ke"
+        },
+        {
+          "name": "Basic employee roles",
+          "code": "COMMON_EMPLOYEE",
+          "description": null,
+          "tenantId": "ke"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "fd69d541-8d00-4d4d-817c-1587c88a75e6",
+        "position": 113,
+        "designation": "DESIG_29",
+        "department": "DEPT_18",
+        "fromDate": 1777269400882,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1777274554134,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "2f0e3dfd-228d-47e7-abe4-6ae188b851f9",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "County",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1777274554134,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Lilian Akunga",
-    "department": null,
-    "designation": "Call Centre Employee",
-    "mobileNumber": null,
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "HRMS_U1",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Leonard",
+      "userName": "HRMS_U1",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "PGR Viewer",
+          "code": "PGR_VIEWER",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "ace24e0e-bf5c-4533-89de-3ef4a202b916",
+        "position": 127,
+        "designation": "DESIG_29",
+        "department": "DEPT_18",
+        "fromDate": 1777453203554,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777453274376,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "f253d422-4eda-4544-82d1-21f23f94c128",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY_HARAMBEE",
+        "boundaryType": "Ward",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777453274376,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Brenda Njeri Wangui",
-    "department": null,
-    "designation": "Call Centre Employee",
-    "mobileNumber": null,
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-DEDUP-FIX-002",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Dedup Test User",
+      "userName": "EMP-DEDUP-FIX-002",
+      "roles": [
+        {
+          "name": "Complainant",
+          "code": "CSR",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "b9baf5f9-3791-42a5-b7be-0c2754feeff9",
+        "position": 120,
+        "designation": "DESIG_01",
+        "department": "DEPT_08",
+        "fromDate": 1776662994098,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1777368670014,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "33d05801-475d-4ce4-b341-369013d230fd",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1777368670014,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Ivy Wanjiru Waruguru",
-    "department": null,
-    "designation": "Call Centre Employee",
-    "mobileNumber": null,
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "HRMS_U2",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Leonard",
+      "userName": "HRMS_U2",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "PGR Viewer",
+          "code": "PGR_VIEWER",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "47064045-8e4e-488d-8b33-3c157c111139",
+        "position": 128,
+        "designation": "DESIG_29",
+        "department": "DEPT_18",
+        "fromDate": 1777453203554,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777453534687,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "b2bea4a5-c926-4892-a6f4-f69b8aeae8e1",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY_HARAMBEE",
+        "boundaryType": "Ward",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777453534687,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Nancy Gicheru",
-    "department": null,
-    "designation": "Call Centre Employee",
-    "mobileNumber": null,
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-KE_NAIROBI-000080",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Mr. Mario",
+      "userName": "EMP-KE_NAIROBI-000080",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "8a092d22-cb14-4c97-a481-27d4817972f1",
+        "position": 82,
+        "designation": "DESIG_01",
+        "department": "DEPT_01",
+        "fromDate": 1776765659866,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765659939,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "fd168f46-839d-4861-b63a-96f6b73dfab6",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765659939,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   },
   {
-    "name": "Pauline Mutheu",
-    "department": null,
-    "designation": "Call Centre Employee",
-    "mobileNumber": null,
-    "email": null,
-    "roles": null,
-    "wards": null
+    "code": "EMP-KE_NAIROBI-000087",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "John Saruni",
+      "userName": "EMP-KE_NAIROBI-000087",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "8a2ec5a3-5981-4ff3-8fdd-6e742166093e",
+        "position": 89,
+        "designation": "DESIG_08",
+        "department": "DEPT_10",
+        "fromDate": 1776765664640,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765664685,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "db5da8b1-fef1-48c5-a0fe-7d4db51f66af",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765664685,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "EMP-KE_NAIROBI-000014",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Asha Abdi",
+      "userName": "EMP-KE_NAIROBI-000014",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "66ca9df4-d9b5-4ae3-833c-137d939bf5ae",
+        "position": 14,
+        "designation": "DESIG_01",
+        "department": "DEPT_03",
+        "fromDate": 1776662994098,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776663000359,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "d4ef4083-4609-46e4-9d4a-75ff0a3a1816",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776663000359,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "GRO",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Garry",
+      "userName": "GRO",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "PGR Viewer",
+          "code": "PGR_VIEWER",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "391b47d0-9738-4224-87ca-74fcab4b036e",
+        "position": 116,
+        "designation": "DESIG_01",
+        "department": "DEPT_18",
+        "fromDate": 1777313615225,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777313657903,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "7d285ec2-5a3f-4a86-bbfd-1617cc2f413e",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "County",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777313657903,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "EMP-KE_NAIROBI-000084",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Mr. Kiala",
+      "userName": "EMP-KE_NAIROBI-000084",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "4675a079-fca6-4a70-80fd-3eccd2620ec6",
+        "position": 86,
+        "designation": "DESIG_01",
+        "department": "DEPT_10",
+        "fromDate": 1776765662599,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765662653,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "5e45f8e4-49c6-481f-8b02-ae7d595e6ef5",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765662653,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "EMP-KE_NAIROBI-000015",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Mr. John Lintari",
+      "userName": "EMP-KE_NAIROBI-000015",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "0b2e2f7f-9c3b-456d-903d-d14ec9611c55",
+        "position": 15,
+        "designation": "DESIG_01",
+        "department": "DEPT_03",
+        "fromDate": 1776662994098,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776663000559,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "3c239eca-3ca7-4562-a0fa-cd4c4e4a2242",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776663000559,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "EMP-KE_NAIROBI-000002",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Cicilia Koigu",
+      "userName": "EMP-KE_NAIROBI-000002",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "1fa55d3d-16bd-42ab-be4d-3750953d3488",
+        "position": 2,
+        "designation": "DESIG_01",
+        "department": "DEPT_08",
+        "fromDate": 1776662994098,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776662997760,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "8821636e-a8a5-4b13-b2e7-49a2b153cc8c",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776662997760,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "test-pwd-1777531128",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Test Pwd",
+      "userName": "test-pwd-1777531128",
+      "roles": [
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "1ea7035e-a1e6-4d89-a7c4-4560c5b10c04",
+        "position": 132,
+        "designation": "DESIG_01",
+        "department": "DEPT_03",
+        "fromDate": 1700000000000,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1777531128067,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "cd3781a5-fe57-49e4-9652-15f759039fbe",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1777531128067,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "DM_GRO",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Gavin",
+      "userName": "DM_GRO",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "93d779fb-b19d-4791-b53f-859c899c2788",
+        "position": 130,
+        "designation": "DESIG_01",
+        "department": "DEPT_17",
+        "fromDate": 1777466037579,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777466128911,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "a0c93a4a-a4e4-400e-9c2b-81bd47e268b6",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "County",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777466128911,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "EMP-KE_NAIROBI-000078",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Mr. Malawi",
+      "userName": "EMP-KE_NAIROBI-000078",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "e3390246-4e5e-4e4a-b52b-033d402bdb81",
+        "position": 80,
+        "designation": "DESIG_01",
+        "department": "DEPT_07",
+        "fromDate": 1776765658469,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765658538,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "74fa2f99-703d-4f7b-b48e-f47777298c79",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776765658538,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "EMP-KE_NAIROBI-000001",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Mr. Patrick Mbogo",
+      "userName": "EMP-KE_NAIROBI-000001",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Citizen",
+          "code": "CITIZEN",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "68e6496a-d4f0-42cb-8098-dd357eafc98c",
+        "position": 1,
+        "designation": "DESIG_01",
+        "department": "DEPT_08",
+        "fromDate": 1776662994098,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776662997404,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "37e5046b-3c2d-47eb-b052-4b6610077356",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776662997404,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "EMP-KE_NAIROBI-000089",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Nairobi Admin",
+      "userName": "EMP-KE_NAIROBI-000089",
+      "roles": [
+        {
+          "name": "Complainant",
+          "code": "CSR",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Super User",
+          "code": "SUPERUSER",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "MDMS ADMIN",
+          "code": "MDMS_ADMIN",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "HRMS Admin",
+          "code": "HRMS_ADMIN",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "PGR Viewer",
+          "code": "PGR_VIEWER",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "3662973c-81bd-49fd-ab06-fb91a0763d54",
+        "position": 94,
+        "designation": "DESIG_01",
+        "department": "DEPT_07",
+        "fromDate": 1745107200000,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776779021221,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "b20b1f1f-0fba-4928-b93f-8de4c1e557d5",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdDate": 1776779021221,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "KANAV_TEST_TWO",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Kanav Test Two",
+      "userName": "KANAV_TEST_TWO",
+      "roles": [
+        {
+          "name": "Complainant",
+          "code": "CSR",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "34692ed3-a3bc-49be-bacf-b67733f4bc42",
+        "position": 119,
+        "designation": "DESIG_03",
+        "department": "DEPT_01",
+        "fromDate": 1777364781835,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777364799187,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "9261825a-31bc-4443-a5e6-fda8a7c0c486",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "County",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+          "createdDate": 1777364799187,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "EMP-KE_NAIROBI-000019",
+    "employeeStatus": "EMPLOYED",
+    "employeeType": "PERMANENT",
+    "tenantId": "ke.nairobi",
+    "user": {
+      "name": "Nancy Kiruri",
+      "userName": "EMP-KE_NAIROBI-000019",
+      "roles": [
+        {
+          "name": "Complaint Assessor",
+          "code": "GRO",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Employee",
+          "code": "EMPLOYEE",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        },
+        {
+          "name": "Complaint Resolver",
+          "code": "PGR_LME",
+          "description": null,
+          "tenantId": "ke.nairobi"
+        }
+      ],
+      "type": "EMPLOYEE",
+      "active": true
+    },
+    "assignments": [
+      {
+        "id": "1c875910-03aa-4a80-95de-9778365edc0c",
+        "position": 19,
+        "designation": "DESIG_01",
+        "department": "DEPT_03",
+        "fromDate": 1776662994098,
+        "toDate": null,
+        "govtOrderNumber": null,
+        "tenantid": "ke.nairobi",
+        "reportingTo": null,
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776663001358,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isHOD": false,
+        "isCurrentAssignment": true
+      }
+    ],
+    "jurisdictions": [
+      {
+        "id": "949a2766-2f8c-4a63-8dd4-cf23adbfced0",
+        "hierarchy": "ADMIN",
+        "boundary": "NAIROBI_CITY",
+        "boundaryType": "City",
+        "tenantId": "ke.nairobi",
+        "auditDetails": {
+          "createdBy": "0d2024dc-bfe7-4e5f-a84f-a7b0b92a3084",
+          "createdDate": 1776663001358,
+          "lastModifiedBy": null,
+          "lastModifiedDate": 0
+        },
+        "isActive": true
+      }
+    ]
   }
 ]

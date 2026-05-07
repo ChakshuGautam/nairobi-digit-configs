@@ -1,0 +1,1115 @@
+[
+  {
+    "id": "6cf54068-287c-4fae-b30a-0821a0e12505",
+    "uniqueIdentifier": "WnSConnectionPlumberDecrypDisabled",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "WnSConnectionPlumberDecrypDisabled",
+      "attributes": [
+        {
+          "name": "sample",
+          "jsonPath": "sample",
+          "patternId": null,
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "applicationNo",
+        "jsonPath": "/applicationNo"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "6ad18200-e51b-4ee9-bef8-ae19afd82c06",
+    "uniqueIdentifier": "WnSConnectionPlumber",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "WnSConnectionPlumber",
+      "attributes": [
+        {
+          "name": "sample",
+          "jsonPath": "sample",
+          "patternId": null,
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "applicationNo",
+        "jsonPath": "/applicationNo"
+      },
+      "roleBasedDecryptionPolicy": [
+        {
+          "roles": [
+            "WS_CEMP",
+            "WS_DOC_VERIFIER",
+            "WS_FIELD_INSPECTOR",
+            "WS_APPROVER",
+            "WS_CLERK",
+            "SW_CEMP",
+            "SW_DOC_VERIFIER",
+            "SW_FIELD_INSPECTOR",
+            "SW_APPROVER",
+            "SW_CLERK"
+          ],
+          "attributeAccessList": []
+        },
+        {
+          "roles": [
+            "REINDEXING_ROLE"
+          ],
+          "attributeAccessList": []
+        }
+      ]
+    },
+    "isActive": true
+  },
+  {
+    "id": "a37fc5ca-5dc6-4183-893f-c8afa0a985c2",
+    "uniqueIdentifier": "TLRenewalPendingReport",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "TLRenewalPendingReport",
+      "attributes": [
+        {
+          "name": "name",
+          "jsonPath": "name",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "mobilenumber",
+          "jsonPath": "mobilenumber",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "uuid",
+        "jsonPath": "/uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "1d1346dd-7980-4ec9-9317-bebd0f25e572",
+    "uniqueIdentifier": "TLRegistryReport",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "TLRegistryReport",
+      "attributes": [
+        {
+          "name": "name",
+          "jsonPath": "name",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "uuid",
+        "jsonPath": "/uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "40d61f5c-4006-4846-bc69-8e67ecc7dc81",
+    "uniqueIdentifier": "TLApplicationStatusReport",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "TLApplicationStatusReport",
+      "attributes": [
+        {
+          "name": "name",
+          "jsonPath": "name",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "currentowner",
+          "jsonPath": "currentowner",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "uuid",
+        "jsonPath": "/uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2d8d59f-28ba-423d-b9a1-22f32fd09aa8",
+    "uniqueIdentifier": "TradeLicenseDailyCollectionReport",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "TradeLicenseDailyCollectionReport",
+      "attributes": [
+        {
+          "name": "name",
+          "jsonPath": "name",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "username",
+          "jsonPath": "username",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "uuid",
+        "jsonPath": "/uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "7fd3cdfd-d7a4-4531-a455-f6057b2ec8b3",
+    "uniqueIdentifier": "StateLevelTradeLicenseRegistryReport",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "StateLevelTradeLicenseRegistryReport",
+      "attributes": [
+        {
+          "name": "name",
+          "jsonPath": "name",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "uuid",
+        "jsonPath": "/uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "6df87093-6036-4e1b-a803-de202a60f0c7",
+    "uniqueIdentifier": "TradeLicenseCancelledRegistryReport",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "TradeLicenseCancelledRegistryReport",
+      "attributes": [
+        {
+          "name": "name",
+          "jsonPath": "name",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "uuid",
+        "jsonPath": "/uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "f9afca82-0b96-4ba2-86af-91bc8b0d5b68",
+    "uniqueIdentifier": "StateTradeLicenseCancelledRegistryReport",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "StateTradeLicenseCancelledRegistryReport",
+      "attributes": [
+        {
+          "name": "name",
+          "jsonPath": "name",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "uuid",
+        "jsonPath": "/uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "7d2348f3-7a72-4a52-960c-0f81fdebfc02",
+    "uniqueIdentifier": "TradeLicenseRegistryReport",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "TradeLicenseRegistryReport",
+      "attributes": [
+        {
+          "name": "name",
+          "jsonPath": "name",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "uuid",
+        "jsonPath": "/uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "973dba61-4c7b-4339-a164-14cb13a679b6",
+    "uniqueIdentifier": "WnSConnectionOwnerDecrypDisabled",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "WnSConnectionOwnerDecrypDisabled",
+      "attributes": [
+        {
+          "name": "sample",
+          "jsonPath": "sample",
+          "patternId": null,
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "uuid",
+        "jsonPath": "/uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "0fb7a240-0a30-443e-904b-cace469fd145",
+    "uniqueIdentifier": "WnSConnectionDecrypDisabled",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "WnSConnectionDecrypDisabled",
+      "attributes": [
+        {
+          "name": "sample",
+          "jsonPath": "sample",
+          "patternId": null,
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "uuid",
+        "jsonPath": "/connectionHolders/0/uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "a3580244-c133-49ad-97ec-12356435d845",
+    "uniqueIdentifier": "PropertyDecrypDisabled",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "PropertyDecrypDisabled",
+      "attributes": [
+        {
+          "name": "sample",
+          "jsonPath": "sample",
+          "patternId": null,
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "propertyId",
+        "jsonPath": "/propertyId"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "9a744d1e-35d8-4cf0-86d0-ccb44a9b360a",
+    "uniqueIdentifier": "DefaulterReport",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "DefaulterReport",
+      "attributes": [
+        {
+          "name": "name",
+          "jsonPath": "name",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "user_uuid",
+        "jsonPath": "/user_uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "5d78de5c-9635-4c65-ba44-ebde637ca91c",
+    "uniqueIdentifier": "PTCollectionReport",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "PTCollectionReport",
+      "attributes": [
+        {
+          "name": "name",
+          "jsonPath": "name",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "user_uuid",
+        "jsonPath": "/user_uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "3148623f-9f47-411b-8b6f-7c1ea75f1050",
+    "uniqueIdentifier": "PTReceiptRegister",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "PTReceiptRegister",
+      "attributes": [
+        {
+          "name": "name",
+          "jsonPath": "name",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "user_uuid",
+        "jsonPath": "/user_uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "20f1a7fe-83ab-4389-944a-94b9042d3d91",
+    "uniqueIdentifier": "InboxWnS",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "InboxWnS",
+      "attributes": [
+        {
+          "name": "sample",
+          "jsonPath": "sample",
+          "patternId": null,
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "applicationNo",
+        "jsonPath": "applicationNo"
+      },
+      "roleBasedDecryptionPolicy": [
+        {
+          "roles": [
+            "WS_CEMP",
+            "WS_DOC_VERIFIER",
+            "WS_FIELD_INSPECTOR",
+            "WS_APPROVER",
+            "WS_CLERK",
+            "SW_CEMP",
+            "SW_DOC_VERIFIER",
+            "SW_FIELD_INSPECTOR",
+            "SW_APPROVER",
+            "SW_CLERK"
+          ],
+          "attributeAccessList": []
+        }
+      ]
+    },
+    "isActive": true
+  },
+  {
+    "id": "b86a728c-5805-4b59-9f0f-503dbb41a6d6",
+    "uniqueIdentifier": "WnsDefaulterReport",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "WnsDefaulterReport",
+      "attributes": [
+        {
+          "name": "name",
+          "jsonPath": "name",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "uuid",
+        "jsonPath": "/uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "f7048323-f521-40e9-8193-e02d18a016f2",
+    "uniqueIdentifier": "WnsCollectionRegisterReport",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "WnsCollectionRegisterReport",
+      "attributes": [
+        {
+          "name": "name",
+          "jsonPath": "name",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "uuid",
+        "jsonPath": "/uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "bf22d6bc-1163-41ce-9821-d413928942ba",
+    "uniqueIdentifier": "WnsReceiptRegisterReport",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "WnsReceiptRegisterReport",
+      "attributes": [
+        {
+          "name": "name",
+          "jsonPath": "name",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "uuid",
+        "jsonPath": "/uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "7f79ac4f-27c9-4cef-b739-d1121b31b51f",
+    "uniqueIdentifier": "ObpsDailyCollectionReport",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "ObpsDailyCollectionReport",
+      "attributes": [
+        {
+          "name": "name",
+          "jsonPath": "name",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "uuid",
+        "jsonPath": "/uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "48979f12-32a9-40e1-b72d-e6e264bb9224",
+    "uniqueIdentifier": "ObpsApplicationStatusReport",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "ObpsApplicationStatusReport",
+      "attributes": [
+        {
+          "name": "name",
+          "jsonPath": "name",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "currentowner",
+          "jsonPath": "currentowner",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "uuid",
+        "jsonPath": "/uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "870fe928-0353-48e2-ab84-c4ddb8e70c88",
+    "uniqueIdentifier": "WnSConnectionOwner",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "WnSConnectionOwner",
+      "attributes": [
+        {
+          "name": "sample",
+          "jsonPath": "sample",
+          "patternId": null,
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "uuid",
+        "jsonPath": "/uuid"
+      },
+      "roleBasedDecryptionPolicy": [
+        {
+          "roles": [
+            "WS_CEMP",
+            "WS_DOC_VERIFIER",
+            "WS_FIELD_INSPECTOR",
+            "WS_APPROVER",
+            "WS_CLERK",
+            "SW_CEMP",
+            "SW_DOC_VERIFIER",
+            "SW_FIELD_INSPECTOR",
+            "SW_APPROVER",
+            "SW_CLERK"
+          ],
+          "attributeAccessList": []
+        },
+        {
+          "roles": [
+            "REINDEXING_ROLE"
+          ],
+          "attributeAccessList": []
+        }
+      ]
+    },
+    "isActive": true
+  },
+  {
+    "id": "797e111c-ef15-4710-90fc-95304411f6e8",
+    "uniqueIdentifier": "WnSConnection",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "WnSConnection",
+      "attributes": [
+        {
+          "name": "sample",
+          "jsonPath": "sample",
+          "patternId": null,
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "uuid",
+        "jsonPath": "/connectionHolders/0/uuid"
+      },
+      "roleBasedDecryptionPolicy": [
+        {
+          "roles": [
+            "WS_CEMP",
+            "WS_DOC_VERIFIER",
+            "WS_FIELD_INSPECTOR",
+            "WS_APPROVER",
+            "WS_CLERK",
+            "SW_CEMP",
+            "SW_DOC_VERIFIER",
+            "SW_FIELD_INSPECTOR",
+            "SW_APPROVER",
+            "SW_CLERK"
+          ],
+          "attributeAccessList": []
+        },
+        {
+          "roles": [
+            "REINDEXING_ROLE"
+          ],
+          "attributeAccessList": []
+        }
+      ]
+    },
+    "isActive": true
+  },
+  {
+    "id": "be9a1148-e001-4a49-9637-d7340f2f6824",
+    "uniqueIdentifier": "Property",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "Property",
+      "attributes": [
+        {
+          "name": "sample",
+          "jsonPath": "sample",
+          "patternId": null,
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "uuid",
+        "jsonPath": "/owners/0/uuid"
+      },
+      "roleBasedDecryptionPolicy": [
+        {
+          "roles": [
+            "WS_CEMP",
+            "WS_DOC_VERIFIER",
+            "WS_FIELD_INSPECTOR",
+            "WS_APPROVER",
+            "WS_CLERK",
+            "SW_CEMP",
+            "SW_DOC_VERIFIER",
+            "SW_FIELD_INSPECTOR",
+            "SW_APPROVER",
+            "SW_CLERK",
+            "PT_APPROVER",
+            "PT_CEMP",
+            "PT_COLLECTION_EMP",
+            "PT_FIELD_INSPECTOR",
+            "PT_DOC_VERIFIER"
+          ],
+          "attributeAccessList": []
+        },
+        {
+          "roles": [
+            "REINDEXING_ROLE"
+          ],
+          "attributeAccessList": []
+        }
+      ]
+    },
+    "isActive": true
+  },
+  {
+    "id": "8b07cea4-b110-4c7f-8149-72abeb982d68",
+    "uniqueIdentifier": "GROPerformanceReport",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "GROPerformanceReport",
+      "attributes": [
+        {
+          "name": "employee",
+          "jsonPath": "employee",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "user_uuid",
+        "jsonPath": "/user_uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "0e3f5e0a-8328-4e03-9e87-aaa6b27ad931",
+    "uniqueIdentifier": "LMEPerformanceReport",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "LMEPerformanceReport",
+      "attributes": [
+        {
+          "name": "employee",
+          "jsonPath": "employee",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "user_uuid",
+        "jsonPath": "/user_uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "301e00f4-86da-404c-b2bc-ce4da69d7a2e",
+    "uniqueIdentifier": "DescriptionReport",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "DescriptionReport",
+      "attributes": [
+        {
+          "name": "name",
+          "jsonPath": "name",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "user_uuid",
+        "jsonPath": "/user_uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "19138749-e9cf-4317-9f10-88b1dddbae36",
+    "uniqueIdentifier": "waterOpenSearch",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "waterOpenSearch",
+      "attributes": [
+        {
+          "name": "name",
+          "jsonPath": "name",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "uuid",
+        "jsonPath": "/uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "983f1520-9c38-4657-a781-056d819653db",
+    "uniqueIdentifier": "EmployeeReport",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "EmployeeReport",
+      "attributes": [
+        {
+          "name": "name",
+          "jsonPath": "name",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "uuid",
+        "jsonPath": "/uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "769bb706-1cd5-44b0-98c0-7cc9e986ab3d",
+    "uniqueIdentifier": "UserSelf",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "UserSelf",
+      "attributes": [
+        {
+          "name": "name",
+          "jsonPath": "name",
+          "patternId": null,
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "mobileNumber",
+          "jsonPath": "mobileNumber",
+          "patternId": null,
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "emailId",
+          "jsonPath": "emailId",
+          "patternId": null,
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "username",
+          "jsonPath": "username",
+          "patternId": null,
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "altContactNumber",
+          "jsonPath": "altContactNumber",
+          "patternId": null,
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "alternatemobilenumber",
+          "jsonPath": "alternatemobilenumber",
+          "patternId": null,
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "pan",
+          "jsonPath": "pan",
+          "patternId": null,
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "aadhaarNumber",
+          "jsonPath": "aadhaarNumber",
+          "patternId": null,
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "guardian",
+          "jsonPath": "guardian",
+          "patternId": null,
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "permanentAddress",
+          "jsonPath": "permanentAddress/address",
+          "patternId": null,
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "correspondenceAddress",
+          "jsonPath": "correspondenceAddress/address",
+          "patternId": null,
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "fatherOrHusbandName",
+          "jsonPath": "fatherOrHusbandName",
+          "patternId": null,
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "uuid",
+        "jsonPath": "/uuid"
+      },
+      "roleBasedDecryptionPolicy": []
+    },
+    "isActive": true
+  },
+  {
+    "id": "6aa6d08c-b76c-433d-a280-5698dbf06f70",
+    "uniqueIdentifier": "User",
+    "schemaCode": "DataSecurity.SecurityPolicy",
+    "data": {
+      "model": "User",
+      "attributes": [
+        {
+          "name": "name",
+          "jsonPath": "name",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "mobileNumber",
+          "jsonPath": "mobileNumber",
+          "patternId": "001",
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "emailId",
+          "jsonPath": "emailId",
+          "patternId": "004",
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "username",
+          "jsonPath": "username",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "altContactNumber",
+          "jsonPath": "altContactNumber",
+          "patternId": "001",
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "alternatemobilenumber",
+          "jsonPath": "alternatemobilenumber",
+          "patternId": "001",
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "pan",
+          "jsonPath": "pan",
+          "patternId": "001",
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "aadhaarNumber",
+          "jsonPath": "aadhaarNumber",
+          "patternId": "001",
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "guardian",
+          "jsonPath": "guardian",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "permanentAddress",
+          "jsonPath": "permanentAddress/address",
+          "patternId": "005",
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "correspondenceAddress",
+          "jsonPath": "correspondenceAddress/address",
+          "patternId": "005",
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "fatherOrHusbandName",
+          "jsonPath": "fatherOrHusbandName",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        },
+        {
+          "name": "searchUsername",
+          "jsonPath": "userName",
+          "patternId": "002",
+          "defaultVisibility": "PLAIN"
+        }
+      ],
+      "uniqueIdentifier": {
+        "name": "uuid",
+        "jsonPath": "/uuid"
+      },
+      "roleBasedDecryptionPolicy": [
+        {
+          "roles": [
+            "REINDEXING_ROLE"
+          ],
+          "attributeAccessList": []
+        },
+        {
+          "roles": [
+            "WS_CEMP",
+            "WS_DOC_VERIFIER",
+            "WS_FIELD_INSPECTOR",
+            "WS_APPROVER",
+            "WS_CLERK",
+            "SW_CEMP",
+            "SW_DOC_VERIFIER",
+            "SW_FIELD_INSPECTOR",
+            "SW_APPROVER",
+            "SW_CLERK"
+          ],
+          "attributeAccessList": []
+        },
+        {
+          "roles": [
+            "INTERNAL_MICROSERVICE_ROLE"
+          ],
+          "attributeAccessList": [
+            {
+              "attribute": "mobileNumber",
+              "firstLevelVisibility": "PLAIN",
+              "secondLevelVisibility": "PLAIN"
+            },
+            {
+              "attribute": "fatherOrHusbandName",
+              "firstLevelVisibility": "PLAIN",
+              "secondLevelVisibility": "PLAIN"
+            },
+            {
+              "attribute": "correspondenceAddress",
+              "firstLevelVisibility": "PLAIN",
+              "secondLevelVisibility": "PLAIN"
+            },
+            {
+              "attribute": "name",
+              "firstLevelVisibility": "PLAIN",
+              "secondLevelVisibility": "PLAIN"
+            },
+            {
+              "attribute": "emailId",
+              "firstLevelVisibility": "PLAIN",
+              "secondLevelVisibility": "PLAIN"
+            },
+            {
+              "attribute": "permanentAddress",
+              "firstLevelVisibility": "PLAIN",
+              "secondLevelVisibility": "PLAIN"
+            },
+            {
+              "attribute": "username",
+              "firstLevelVisibility": "PLAIN",
+              "secondLevelVisibility": "PLAIN"
+            },
+            {
+              "attribute": "altContactNumber",
+              "firstLevelVisibility": "PLAIN",
+              "secondLevelVisibility": "PLAIN"
+            },
+            {
+              "attribute": "alternatemobilenumber",
+              "firstLevelVisibility": "PLAIN",
+              "secondLevelVisibility": "PLAIN"
+            },
+            {
+              "attribute": "pan",
+              "firstLevelVisibility": "PLAIN",
+              "secondLevelVisibility": "PLAIN"
+            },
+            {
+              "attribute": "aadhaarNumber",
+              "firstLevelVisibility": "PLAIN",
+              "secondLevelVisibility": "PLAIN"
+            },
+            {
+              "attribute": "guardian",
+              "firstLevelVisibility": "PLAIN",
+              "secondLevelVisibility": "PLAIN"
+            }
+          ]
+        },
+        {
+          "roles": [
+            "EMPLOYEE",
+            "GRO",
+            "PGR_LME",
+            "DGRO",
+            "CSR",
+            "SUPERUSER",
+            "PGR_VIEWER",
+            "MDMS_ADMIN"
+          ],
+          "attributeAccessList": [
+            {
+              "attribute": "name",
+              "firstLevelVisibility": "PLAIN",
+              "secondLevelVisibility": "PLAIN"
+            },
+            {
+              "attribute": "mobileNumber",
+              "firstLevelVisibility": "PLAIN",
+              "secondLevelVisibility": "PLAIN"
+            },
+            {
+              "attribute": "emailId",
+              "firstLevelVisibility": "PLAIN",
+              "secondLevelVisibility": "PLAIN"
+            },
+            {
+              "attribute": "username",
+              "firstLevelVisibility": "PLAIN",
+              "secondLevelVisibility": "PLAIN"
+            },
+            {
+              "attribute": "correspondenceAddress",
+              "firstLevelVisibility": "PLAIN",
+              "secondLevelVisibility": "PLAIN"
+            },
+            {
+              "attribute": "guardian",
+              "firstLevelVisibility": "PLAIN",
+              "secondLevelVisibility": "PLAIN"
+            },
+            {
+              "attribute": "fatherOrHusbandName",
+              "firstLevelVisibility": "PLAIN",
+              "secondLevelVisibility": "PLAIN"
+            }
+          ]
+        }
+      ]
+    },
+    "isActive": true
+  }
+]

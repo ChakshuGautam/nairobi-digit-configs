@@ -1,0 +1,42 @@
+{
+  "id": "a10cbba8-eef9-49f7-9376-005627d7f1c3",
+  "tenantId": "ke",
+  "code": "Workflow.AutoEscalationStatesToIgnore",
+  "description": "Workflow.AutoEscalationStatesToIgnore",
+  "definition": {
+    "type": "object",
+    "title": "Generated schema for Root",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "required": [
+      "businessService",
+      "module",
+      "state"
+    ],
+    "x-unique": [
+      "businessService"
+    ],
+    "properties": {
+      "state": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "module": {
+        "type": "string"
+      },
+      "businessService": {
+        "type": "string"
+      }
+    },
+    "x-ref-schema": [],
+    "additionalProperties": false
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "lastModifiedBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "createdTime": 1776034414290,
+    "lastModifiedTime": 1776034414290
+  }
+}

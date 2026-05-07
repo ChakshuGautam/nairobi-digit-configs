@@ -1,0 +1,42 @@
+[
+  {
+    "id": "dd2e134d-4831-47d9-9d20-0a793e96ce1b",
+    "uniqueIdentifier": "OTHERS",
+    "schemaCode": "common-masters.GenderType",
+    "data": {
+      "code": "OTHERS",
+      "active": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "3e8f3c45-2967-4b55-829f-bfedaf753d8e",
+    "uniqueIdentifier": "MALE",
+    "schemaCode": "common-masters.GenderType",
+    "data": {
+      "code": "MALE",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "24fd137c-7841-4301-bcf5-1dd430b033f2",
+    "uniqueIdentifier": "TRANSGENDER",
+    "schemaCode": "common-masters.GenderType",
+    "data": {
+      "code": "TRANSGENDER",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "7a16b6eb-3203-4186-9e0a-6fb06b3c4553",
+    "uniqueIdentifier": "FEMALE",
+    "schemaCode": "common-masters.GenderType",
+    "data": {
+      "code": "FEMALE",
+      "active": true
+    },
+    "isActive": true
+  }
+]

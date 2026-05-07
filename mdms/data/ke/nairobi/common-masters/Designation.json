@@ -1,0 +1,350 @@
+[
+  {
+    "id": "a0c0d9af-7fe2-45ec-8441-158b7dc5052e",
+    "uniqueIdentifier": "DESIG_29",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_29",
+      "name": "ADMINISTRATION OFFICER",
+      "active": true,
+      "description": "ADMINISTRATION OFFICER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b60f3ac1-afc2-452d-af76-d0079d7c23ec",
+    "uniqueIdentifier": "DESIG_28",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_28",
+      "name": "DISASTER MANAGEMENT OFFICER",
+      "active": true,
+      "description": "DISASTER MANAGEMENT OFFICER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c932c341-b4c9-45f6-aa53-9f84f6ccb3b6",
+    "uniqueIdentifier": "DESIG_27",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_27",
+      "name": "WORKS ENGINEER",
+      "active": true,
+      "description": "WORKS ENGINEER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "8d2ec519-7a52-414d-b085-bb506a8db70a",
+    "uniqueIdentifier": "DESIG_26",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_26",
+      "name": "MOBILITY OFFICER",
+      "active": true,
+      "description": "MOBILITY OFFICER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "8d924aa6-133c-45e9-9f7c-cc6ca0216c02",
+    "uniqueIdentifier": "DESIG_25",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_25",
+      "name": "ICT INFRASTRUCTURE OFFICER",
+      "active": true,
+      "description": "ICT INFRASTRUCTURE OFFICER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "6f837179-fe22-4d6f-985f-905145102dc5",
+    "uniqueIdentifier": "DESIG_24",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_24",
+      "name": "DIGITAL ECONOMY OFFICER",
+      "active": true,
+      "description": "DIGITAL ECONOMY OFFICER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b74c7eee-29b1-4c59-a5b4-86421b89ac42",
+    "uniqueIdentifier": "DESIG_23",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_23",
+      "name": "COUNTY ATTORNEY",
+      "active": true,
+      "description": "COUNTY ATTORNEY"
+    },
+    "isActive": true
+  },
+  {
+    "id": "26eefe26-a516-4181-847c-7230336ae297",
+    "uniqueIdentifier": "DESIG_22",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_22",
+      "name": "SPORTS OFFICER",
+      "active": true,
+      "description": "SPORTS OFFICER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "d1f9c28d-1a25-457d-894c-4b0c6df91387",
+    "uniqueIdentifier": "DESIG_21",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_21",
+      "name": "YOUTH OFFICER",
+      "active": true,
+      "description": "YOUTH OFFICER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "7f90d4af-fa5d-4cb4-9c72-0e3c9d00e36b",
+    "uniqueIdentifier": "DESIG_20",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_20",
+      "name": "ICT OFFICER",
+      "active": true,
+      "description": "ICT OFFICER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "cfead036-9dc8-4b22-9b2a-8968189aae48",
+    "uniqueIdentifier": "DESIG_19",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_19",
+      "name": "VOCATIONAL TRAINER",
+      "active": true,
+      "description": "VOCATIONAL TRAINER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "6472daf3-0554-4a3e-ad52-2c5a44edeb89",
+    "uniqueIdentifier": "DESIG_18",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_18",
+      "name": "ECD TRAINER",
+      "active": true,
+      "description": "ECD TRAINER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "83ae4bb8-a7f3-46ee-82c1-271c1739d9d8",
+    "uniqueIdentifier": "DESIG_17",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_17",
+      "name": "MARKETS OFFICER",
+      "active": true,
+      "description": "MARKETS OFFICER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "230ae5c0-15cf-403c-b2fc-c4eab0e0314d",
+    "uniqueIdentifier": "DESIG_16",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_16",
+      "name": "SUB COUNTY ADMINISTRATOR",
+      "active": true,
+      "description": "SUB COUNTY ADMINISTRATOR"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c01a271e-b3d5-4481-bb37-cc3b8a125992",
+    "uniqueIdentifier": "DESIG_15",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_15",
+      "name": "COMPLIANCE OFFICER",
+      "active": true,
+      "description": "COMPLIANCE OFFICER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "95c3ac79-dc3d-4012-b1a7-328adaecd86a",
+    "uniqueIdentifier": "DESIG_14",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_14",
+      "name": "LANDS OFFICER",
+      "active": true,
+      "description": "LANDS OFFICER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "614fe001-bc50-4791-8633-4c21584c6783",
+    "uniqueIdentifier": "DESIG_13",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_13",
+      "name": "WATER AND FOOD OFFICER",
+      "active": true,
+      "description": "WATER AND FOOD OFFICER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "294332c6-bd49-4778-ade6-a81d0a5a3f1c",
+    "uniqueIdentifier": "DESIG_12",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_12",
+      "name": "ENVIRONMENT OFFICER",
+      "active": true,
+      "description": "ENVIRONMENT OFFICER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "e8b5eec6-43d7-4463-8ca8-f67c606a19d9",
+    "uniqueIdentifier": "DESIG_11",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_11",
+      "name": "REGISTRY OFFICER",
+      "active": true,
+      "description": "REGISTRY OFFICER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "5057d25e-310b-432a-9493-281974f2dc7e",
+    "uniqueIdentifier": "DESIG_10",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_10",
+      "name": "URBAN PLANNER",
+      "active": true,
+      "description": "URBAN PLANNER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "2b2d388d-f1a1-476e-8066-a7c67f79ed39",
+    "uniqueIdentifier": "DESIG_09",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_09",
+      "name": "PERSONNEL OFFICER",
+      "active": true,
+      "description": "PERSONNEL OFFICER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "5d43cba8-aaff-4dc0-a23d-70d3e7204470",
+    "uniqueIdentifier": "DESIG_08",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_08",
+      "name": "BOROUGH ADMINISTRATOR",
+      "active": true,
+      "description": "BOROUGH ADMINISTRATOR"
+    },
+    "isActive": true
+  },
+  {
+    "id": "2c456294-890d-479e-802c-e756152b69a0",
+    "uniqueIdentifier": "DESIG_07",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_07",
+      "name": "CUSTOMER SERVICE OFFICER",
+      "active": true,
+      "description": "CUSTOMER SERVICE OFFICER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "4525d10e-6dcb-4a0b-a3fb-c249acb9af8f",
+    "uniqueIdentifier": "DESIG_06",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_06",
+      "name": "LAND RATES OFFICER",
+      "active": true,
+      "description": "LAND RATES OFFICER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c058e1a0-33f5-4c12-a385-d2232dd8c891",
+    "uniqueIdentifier": "DESIG_05",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_05",
+      "name": "PARKING OFFICER",
+      "active": true,
+      "description": "PARKING OFFICER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "5287c436-5d06-429e-b2b3-ef7329d84c11",
+    "uniqueIdentifier": "DESIG_04",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_04",
+      "name": "REVENUE ADMINISTRATION OFFICER",
+      "active": true,
+      "description": "REVENUE ADMINISTRATION OFFICER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "3a437ec1-4a09-4381-95ae-1652dfeb660a",
+    "uniqueIdentifier": "DESIG_03",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_03",
+      "name": "SENIOR ENGINEER",
+      "active": true,
+      "description": "SENIOR ENGINEER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "5e46c643-a406-47ae-87ec-f9012155296e",
+    "uniqueIdentifier": "DESIG_02",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_02",
+      "name": "SEWERAGE OFFICER",
+      "active": true,
+      "description": "SEWERAGE OFFICER"
+    },
+    "isActive": true
+  },
+  {
+    "id": "54f4d5f3-7423-4ef6-9292-199a633485f8",
+    "uniqueIdentifier": "DESIG_01",
+    "schemaCode": "common-masters.Designation",
+    "data": {
+      "code": "DESIG_01",
+      "name": "DIRECTOR",
+      "active": true,
+      "description": "DIRECTOR"
+    },
+    "isActive": true
+  }
+]

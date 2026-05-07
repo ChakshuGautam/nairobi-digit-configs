@@ -1,18 +1,269 @@
 {
-  "county": "Nairobi City",
-  "subCounties": {
-    "Makadara": [
-      "Harambee",
-      "Maringo/Hamza",
-      "Makongeni",
-      "Viwandani"
-    ],
-    "Kibra": [
-      "Sarang'ombe",
-      "Makina",
-      "Laini Saba",
-      "Silanga",
-      "Mashimoni"
+    "ResponseInfo": {
+        "apiId": "Rainmaker",
+        "ver": ".01",
+        "ts": null,
+        "resMsgId": "uief87324",
+        "msgId": "20170310130900|en_IN",
+        "status": "successful"
+    },
+    "TenantBoundary": [
+        {
+            "tenantId": "ke.nairobi",
+            "hierarchyType": "ADMIN",
+            "boundary": [
+                {
+                    "id": "1a62161f-9f7e-43a1-9a40-3424a7500a30",
+                    "code": "NAIROBI_CITY",
+                    "boundaryType": "County",
+                    "children": [
+                        {
+                            "id": "c108fc12-6c58-4dc1-a2fb-3bcab68f01f8",
+                            "code": "NAIROBI_CITY_MAKADARA",
+                            "boundaryType": "SubCounty",
+                            "children": [
+                                {
+                                    "id": "9c8e2e4a-f154-4f15-8452-70176b872dcc",
+                                    "code": "NAIROBI_CITY_VIWANDANI",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "570d0d31-ef55-4525-afec-a3c7a75e3125",
+                                    "code": "NAIROBI_CITY_HARAMBEE",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "0778bca6-b01b-450e-a349-e4721815f484",
+                                    "code": "NAIROBI_CITY_MARINGO_HAMZA",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "9d3a9f50-c948-4b38-bceb-e95b7331b3e5",
+                                    "code": "NAIROBI_CITY_MAKONGENI",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "9c8e2e4a-f154-4f15-8452-70176b872dcc",
+                                    "code": "NAIROBI_CITY_VIWANDANI",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "570d0d31-ef55-4525-afec-a3c7a75e3125",
+                                    "code": "NAIROBI_CITY_HARAMBEE",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "0778bca6-b01b-450e-a349-e4721815f484",
+                                    "code": "NAIROBI_CITY_MARINGO_HAMZA",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "9d3a9f50-c948-4b38-bceb-e95b7331b3e5",
+                                    "code": "NAIROBI_CITY_MAKONGENI",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "5e5375f3-aabb-416e-8514-657c98db86f4",
+                            "code": "NAIROBI_CITY_KIBRA",
+                            "boundaryType": "SubCounty",
+                            "children": [
+                                {
+                                    "id": "4bd3821c-58bb-49d9-80cd-19535685c289",
+                                    "code": "NAIROBI_CITY_SILANGA",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "eee73f73-a45b-4d32-8e1a-fb503895e2e6",
+                                    "code": "NAIROBI_CITY_MASHIMONI",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "472cffbd-bb58-4475-8dd6-f892585931e8",
+                                    "code": "NAIROBI_CITY_SARANGOMBE",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "33cbce1c-0598-4367-a406-13db2c7c6702",
+                                    "code": "NAIROBI_CITY_MAKINA",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "3579d9a9-05e1-47fb-a7e8-89e7d10f5391",
+                                    "code": "NAIROBI_CITY_LAINI_SABA",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "4bd3821c-58bb-49d9-80cd-19535685c289",
+                                    "code": "NAIROBI_CITY_SILANGA",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "eee73f73-a45b-4d32-8e1a-fb503895e2e6",
+                                    "code": "NAIROBI_CITY_MASHIMONI",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "472cffbd-bb58-4475-8dd6-f892585931e8",
+                                    "code": "NAIROBI_CITY_SARANGOMBE",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "33cbce1c-0598-4367-a406-13db2c7c6702",
+                                    "code": "NAIROBI_CITY_MAKINA",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "3579d9a9-05e1-47fb-a7e8-89e7d10f5391",
+                                    "code": "NAIROBI_CITY_LAINI_SABA",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "c108fc12-6c58-4dc1-a2fb-3bcab68f01f8",
+                            "code": "NAIROBI_CITY_MAKADARA",
+                            "boundaryType": "SubCounty",
+                            "children": [
+                                {
+                                    "id": "9c8e2e4a-f154-4f15-8452-70176b872dcc",
+                                    "code": "NAIROBI_CITY_VIWANDANI",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "570d0d31-ef55-4525-afec-a3c7a75e3125",
+                                    "code": "NAIROBI_CITY_HARAMBEE",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "0778bca6-b01b-450e-a349-e4721815f484",
+                                    "code": "NAIROBI_CITY_MARINGO_HAMZA",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "9d3a9f50-c948-4b38-bceb-e95b7331b3e5",
+                                    "code": "NAIROBI_CITY_MAKONGENI",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "9c8e2e4a-f154-4f15-8452-70176b872dcc",
+                                    "code": "NAIROBI_CITY_VIWANDANI",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "570d0d31-ef55-4525-afec-a3c7a75e3125",
+                                    "code": "NAIROBI_CITY_HARAMBEE",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "0778bca6-b01b-450e-a349-e4721815f484",
+                                    "code": "NAIROBI_CITY_MARINGO_HAMZA",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "9d3a9f50-c948-4b38-bceb-e95b7331b3e5",
+                                    "code": "NAIROBI_CITY_MAKONGENI",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "5e5375f3-aabb-416e-8514-657c98db86f4",
+                            "code": "NAIROBI_CITY_KIBRA",
+                            "boundaryType": "SubCounty",
+                            "children": [
+                                {
+                                    "id": "4bd3821c-58bb-49d9-80cd-19535685c289",
+                                    "code": "NAIROBI_CITY_SILANGA",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "eee73f73-a45b-4d32-8e1a-fb503895e2e6",
+                                    "code": "NAIROBI_CITY_MASHIMONI",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "472cffbd-bb58-4475-8dd6-f892585931e8",
+                                    "code": "NAIROBI_CITY_SARANGOMBE",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "33cbce1c-0598-4367-a406-13db2c7c6702",
+                                    "code": "NAIROBI_CITY_MAKINA",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "3579d9a9-05e1-47fb-a7e8-89e7d10f5391",
+                                    "code": "NAIROBI_CITY_LAINI_SABA",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "4bd3821c-58bb-49d9-80cd-19535685c289",
+                                    "code": "NAIROBI_CITY_SILANGA",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "eee73f73-a45b-4d32-8e1a-fb503895e2e6",
+                                    "code": "NAIROBI_CITY_MASHIMONI",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "472cffbd-bb58-4475-8dd6-f892585931e8",
+                                    "code": "NAIROBI_CITY_SARANGOMBE",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "33cbce1c-0598-4367-a406-13db2c7c6702",
+                                    "code": "NAIROBI_CITY_MAKINA",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                },
+                                {
+                                    "id": "3579d9a9-05e1-47fb-a7e8-89e7d10f5391",
+                                    "code": "NAIROBI_CITY_LAINI_SABA",
+                                    "boundaryType": "Ward",
+                                    "children": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
     ]
-  }
 }

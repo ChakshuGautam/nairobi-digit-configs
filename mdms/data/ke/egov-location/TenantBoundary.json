@@ -1,0 +1,89 @@
+[
+  {
+    "id": "89b79978-6e53-4c22-a202-efc889b68af7",
+    "uniqueIdentifier": "ADMIN",
+    "schemaCode": "egov-location.TenantBoundary",
+    "data": {
+      "boundary": {
+        "code": "ke.nairobi",
+        "name": "Nairobi City",
+        "label": "County",
+        "children": [
+          {
+            "code": "NAIROBI_CITY_MAKADARA",
+            "name": "Makadara",
+            "label": "SubCounty",
+            "children": [
+              {
+                "code": "NAIROBI_CITY_HARAMBEE",
+                "name": "Harambee",
+                "label": "Ward",
+                "children": {}
+              },
+              {
+                "code": "NAIROBI_CITY_MARINGO_HAMZA",
+                "name": "Maringo/Hamza",
+                "label": "Ward",
+                "children": {}
+              },
+              {
+                "code": "NAIROBI_CITY_MAKONGENI",
+                "name": "Makongeni",
+                "label": "Ward",
+                "children": {}
+              },
+              {
+                "code": "NAIROBI_CITY_VIWANDANI",
+                "name": "Viwandani",
+                "label": "Ward",
+                "children": {}
+              }
+            ]
+          },
+          {
+            "code": "NAIROBI_CITY_KIBRA",
+            "name": "Kibra",
+            "label": "SubCounty",
+            "children": [
+              {
+                "code": "NAIROBI_CITY_SARANGOMBE",
+                "name": "Sarang'ombe",
+                "label": "Ward",
+                "children": {}
+              },
+              {
+                "code": "NAIROBI_CITY_MAKINA",
+                "name": "Makina",
+                "label": "Ward",
+                "children": {}
+              },
+              {
+                "code": "NAIROBI_CITY_LAINI_SABA",
+                "name": "Laini Saba",
+                "label": "Ward",
+                "children": {}
+              },
+              {
+                "code": "NAIROBI_CITY_SILANGA",
+                "name": "Silanga",
+                "label": "Ward",
+                "children": {}
+              },
+              {
+                "code": "NAIROBI_CITY_MASHIMONI",
+                "name": "Mashimoni",
+                "label": "Ward",
+                "children": {}
+              }
+            ]
+          }
+        ]
+      },
+      "hierarchyType": {
+        "code": "ADMIN",
+        "name": "ADMIN"
+      }
+    },
+    "isActive": true
+  }
+]

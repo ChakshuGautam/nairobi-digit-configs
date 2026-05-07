@@ -1,0 +1,13 @@
+{
+    "ResponseInfo": null,
+    "Errors": [
+        {
+            "id": "NullPointerException",
+            "parentId": null,
+            "code": "An unhandled exception occurred on the server",
+            "message": "Cannot invoke \"String.contains(java.lang.CharSequence)\" because \"tenantId\" is null",
+            "description": null,
+            "params": null
+        }
+    ]
+}

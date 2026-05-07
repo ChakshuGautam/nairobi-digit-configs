@@ -1,0 +1,244 @@
+[
+  {
+    "id": "e370b5b3-d8df-46fa-bd91-a96010e3aac6",
+    "uniqueIdentifier": "MDMS_ADMIN",
+    "schemaCode": "ACCESSCONTROL-ROLES.roles",
+    "data": {
+      "code": "MDMS_ADMIN",
+      "name": "MDMS ADMIN",
+      "description": "MDMS User that can create and search schema"
+    },
+    "isActive": true
+  },
+  {
+    "id": "937cb1a9-7bf3-4c9f-b432-90882aedb2a3",
+    "uniqueIdentifier": "TICKET_REPORT_VIEWER",
+    "schemaCode": "ACCESSCONTROL-ROLES.roles",
+    "data": {
+      "code": "TICKET_REPORT_VIEWER",
+      "name": "Report Viewer",
+      "description": "One who will view the reports of tickets"
+    },
+    "isActive": true
+  },
+  {
+    "id": "ac3cddc0-f77e-4b85-8fdc-2aa1f990fbaf",
+    "uniqueIdentifier": "INTERNAL_MICROSERVICE_ROLE",
+    "schemaCode": "ACCESSCONTROL-ROLES.roles",
+    "data": {
+      "code": "INTERNAL_MICROSERVICE_ROLE",
+      "name": "Internal Microservice Role",
+      "description": "Internal role for plain access"
+    },
+    "isActive": true
+  },
+  {
+    "id": "326b1162-720b-46de-9c3c-925fd24b738a",
+    "uniqueIdentifier": "EMPLOYEE",
+    "schemaCode": "ACCESSCONTROL-ROLES.roles",
+    "data": {
+      "code": "EMPLOYEE",
+      "name": "Employee",
+      "description": "Default role for all employees"
+    },
+    "isActive": true
+  },
+  {
+    "id": "fca62341-33d7-4c1e-8a7b-e2ed93f26f51",
+    "uniqueIdentifier": "CITIZEN",
+    "schemaCode": "ACCESSCONTROL-ROLES.roles",
+    "data": {
+      "code": "CITIZEN",
+      "name": "Citizen",
+      "description": "Citizen who can raise complaint"
+    },
+    "isActive": true
+  },
+  {
+    "id": "22f70275-35f9-4105-baf0-00715bfd2b56",
+    "uniqueIdentifier": "SUPERUSER",
+    "schemaCode": "ACCESSCONTROL-ROLES.roles",
+    "data": {
+      "code": "SUPERUSER",
+      "name": "Super User",
+      "description": "System Administrator. Can change all master data and has access to all the system screens."
+    },
+    "isActive": true
+  },
+  {
+    "id": "14197a16-1925-4e55-888c-3b2a8e360560",
+    "uniqueIdentifier": "AUTO_ESCALATE",
+    "schemaCode": "ACCESSCONTROL-ROLES.roles",
+    "data": {
+      "code": "AUTO_ESCALATE",
+      "name": "Auto Escalation Employee",
+      "description": "Auto Escalation Employee"
+    },
+    "isActive": true
+  },
+  {
+    "id": "44e0494a-faa2-49a7-a301-841757a334fe",
+    "uniqueIdentifier": "GRO",
+    "schemaCode": "ACCESSCONTROL-ROLES.roles",
+    "data": {
+      "code": "GRO",
+      "name": "Complaint Assessor",
+      "description": "One who will assess & assign complaints"
+    },
+    "isActive": true
+  },
+  {
+    "id": "317fe05b-413a-46d3-a337-e46301f7fae6",
+    "uniqueIdentifier": "COMMON_EMPLOYEE",
+    "schemaCode": "ACCESSCONTROL-ROLES.roles",
+    "data": {
+      "code": "COMMON_EMPLOYEE",
+      "name": "Basic employee roles",
+      "description": "Basic employee roles"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a658fc22-4d97-4044-86ae-50686ae36136",
+    "uniqueIdentifier": "WORKFLOW_ADMIN",
+    "schemaCode": "ACCESSCONTROL-ROLES.roles",
+    "data": {
+      "code": "WORKFLOW_ADMIN",
+      "name": "WORKFLOW ADMIN",
+      "description": "WORKFLOW User that can create and search Workflow"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c9d21698-9404-48ed-b752-8d710d206bcd",
+    "uniqueIdentifier": "QA_AUTOMATION",
+    "schemaCode": "ACCESSCONTROL-ROLES.roles",
+    "data": {
+      "code": "QA_AUTOMATION",
+      "name": "QA Automation",
+      "description": "QA Automation"
+    },
+    "isActive": true
+  },
+  {
+    "id": "7b0872fc-122b-47f2-85f9-775e3eca17aa",
+    "uniqueIdentifier": "LOC_ADMIN",
+    "schemaCode": "ACCESSCONTROL-ROLES.roles",
+    "data": {
+      "code": "LOC_ADMIN",
+      "name": "Localisation admin",
+      "description": "LOC_ADMIN"
+    },
+    "isActive": true
+  },
+  {
+    "id": "1571fadb-61e3-40ec-81aa-e78cd8023cc2",
+    "uniqueIdentifier": "PGR_LME",
+    "schemaCode": "ACCESSCONTROL-ROLES.roles",
+    "data": {
+      "code": "PGR_LME",
+      "name": "Complaint Resolver",
+      "description": "One who will resolve complaints"
+    },
+    "isActive": true
+  },
+  {
+    "id": "12c00cd8-d95b-4920-a79d-9808bbc9daf3",
+    "uniqueIdentifier": "ANONYMOUS",
+    "schemaCode": "ACCESSCONTROL-ROLES.roles",
+    "data": {
+      "code": "ANONYMOUS",
+      "name": "Anonymous User",
+      "description": "Anonymous User to be used in case of no auth"
+    },
+    "isActive": true
+  },
+  {
+    "id": "7e205601-95d0-41cb-825f-36f59a21790f",
+    "uniqueIdentifier": "SYSTEM",
+    "schemaCode": "ACCESSCONTROL-ROLES.roles",
+    "data": {
+      "code": "SYSTEM",
+      "name": "System user",
+      "description": "System user role"
+    },
+    "isActive": true
+  },
+  {
+    "id": "159ff803-2966-4340-aed9-00ae4f885ba9",
+    "uniqueIdentifier": "HRMS_ADMIN",
+    "schemaCode": "ACCESSCONTROL-ROLES.roles",
+    "data": {
+      "code": "HRMS_ADMIN",
+      "name": "HRMS Admin",
+      "description": "HRMS Admin"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a51fedf0-3863-4cf5-93d9-9e1c5bb2b1f5",
+    "uniqueIdentifier": "CSR",
+    "schemaCode": "ACCESSCONTROL-ROLES.roles",
+    "data": {
+      "code": "CSR",
+      "name": "Complainant",
+      "description": "One who will create complaints"
+    },
+    "isActive": true
+  },
+  {
+    "id": "3dfecaef-639c-4ed8-aa9f-06214dde8341",
+    "uniqueIdentifier": "REINDEXING_ROLE",
+    "schemaCode": "ACCESSCONTROL-ROLES.roles",
+    "data": {
+      "code": "REINDEXING_ROLE",
+      "name": "Reindexing Role",
+      "description": "Role for reindexing for encrypted data access"
+    },
+    "isActive": true
+  },
+  {
+    "id": "752171aa-7fe6-4c8d-b94c-8472e2a56dbb",
+    "uniqueIdentifier": "DGRO",
+    "schemaCode": "ACCESSCONTROL-ROLES.roles",
+    "data": {
+      "code": "DGRO",
+      "name": "Department GRO",
+      "description": "Department Grievance Routing Officer"
+    },
+    "isActive": true
+  },
+  {
+    "id": "24add713-5de2-442c-a243-7ffb3cd7b76c",
+    "uniqueIdentifier": "SUPERVISOR",
+    "schemaCode": "ACCESSCONTROL-ROLES.roles",
+    "data": {
+      "code": "SUPERVISOR",
+      "name": "Supervisor",
+      "description": "Auto Escalation Supervisor"
+    },
+    "isActive": true
+  },
+  {
+    "id": "133f226c-3f23-4df0-a6d4-296188cc0839",
+    "uniqueIdentifier": "PGR_VIEWER",
+    "schemaCode": "ACCESSCONTROL-ROLES.roles",
+    "data": {
+      "code": "PGR_VIEWER",
+      "name": "PGR Viewer",
+      "description": "PGR Viewer role"
+    },
+    "isActive": true
+  },
+  {
+    "id": "78f31a22-5e18-4980-aee5-7f5b96a6ab8b",
+    "uniqueIdentifier": "CFC",
+    "schemaCode": "ACCESSCONTROL-ROLES.roles",
+    "data": {
+      "code": "CFC",
+      "name": "CFC",
+      "description": "CFC"
+    },
+    "isActive": true
+  }
+]

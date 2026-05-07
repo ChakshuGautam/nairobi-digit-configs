@@ -1,0 +1,13 @@
+[
+  {
+    "id": "ae930f0a-e858-4050-90d9-4bceda060b4e",
+    "uniqueIdentifier": "true",
+    "schemaCode": "Workflow.BusinessServiceMasterConfig",
+    "data": {
+      "active": "true",
+      "isStatelevel": "true",
+      "businessService": "Incident"
+    },
+    "isActive": true
+  }
+]

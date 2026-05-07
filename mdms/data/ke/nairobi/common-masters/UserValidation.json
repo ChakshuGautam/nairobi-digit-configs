@@ -1,0 +1,28 @@
+[
+  {
+    "id": "4340e37d-2ff9-4ae0-88d4-3265ba0be1ec",
+    "uniqueIdentifier": "mobile",
+    "schemaCode": "common-masters.UserValidation",
+    "data": {
+      "id": "mobile",
+      "rules": {
+        "pattern": "^0?[17][0-9]{8}$",
+        "maxLength": 10,
+        "minLength": 9,
+        "errorMessage": "Please enter a valid Kenyan mobile number (9 digits, optionally with leading 0)",
+        "allowedStartingCharacters": [
+          "0",
+          "1",
+          "7"
+        ]
+      },
+      "default": true,
+      "isActive": true,
+      "fieldType": "mobile",
+      "attributes": {
+        "prefix": "+254"
+      }
+    },
+    "isActive": true
+  }
+]

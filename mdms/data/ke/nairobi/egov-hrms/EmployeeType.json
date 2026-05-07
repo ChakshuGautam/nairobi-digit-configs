@@ -1,0 +1,52 @@
+[
+  {
+    "id": "0ee8a2ff-d9ca-4c0c-88ed-f70b59fed85e",
+    "uniqueIdentifier": "CONTRACT",
+    "schemaCode": "egov-hrms.EmployeeType",
+    "data": {
+      "code": "CONTRACT",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "6e6a2af6-e586-4faf-b0a5-7b4418caf321",
+    "uniqueIdentifier": "TEMPORARY",
+    "schemaCode": "egov-hrms.EmployeeType",
+    "data": {
+      "code": "TEMPORARY",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "a24774bb-75e6-47a9-86e1-1f9f8df004a0",
+    "uniqueIdentifier": "DEPUTATION",
+    "schemaCode": "egov-hrms.EmployeeType",
+    "data": {
+      "code": "DEPUTATION",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "adb12bc8-581e-4666-b20e-27bd60f7aa85",
+    "uniqueIdentifier": "DAILYWAGES",
+    "schemaCode": "egov-hrms.EmployeeType",
+    "data": {
+      "code": "DAILYWAGES",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "40ab3e5f-ea84-454c-afba-27f148e7fa9c",
+    "uniqueIdentifier": "PERMANENT",
+    "schemaCode": "egov-hrms.EmployeeType",
+    "data": {
+      "code": "PERMANENT",
+      "active": true
+    },
+    "isActive": true
+  }
+]

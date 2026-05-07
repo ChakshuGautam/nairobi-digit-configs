@@ -1,0 +1,343 @@
+[
+  {
+    "id": "c6e8dbfe-a663-48be-a895-39e9cc2ad631",
+    "uniqueIdentifier": "DEPT_CARE_CLINICAL",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_CARE_CLINICAL",
+      "name": "CARE_CLINICAL",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "e88c31fa-264c-40e2-b713-8ad63aff6078",
+    "uniqueIdentifier": "DEPT_18",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_18",
+      "name": "ADMINISTRATION",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "b159c35b-122f-41a3-b861-8409d3f157c3",
+    "uniqueIdentifier": "DEPT_17",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_17",
+      "name": "DISASTER MANAGEMENT",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "d02d76f7-6441-4f46-9e23-473fa01421ba",
+    "uniqueIdentifier": "DEPT_16",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_16",
+      "name": "MOBILITY AND WORKS",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "96b8c887-c6fd-4c46-8560-c9f44855c51e",
+    "uniqueIdentifier": "DEPT_15",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_15",
+      "name": "INNOVATION AND DIGITAL ECONOMY",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "648990e2-5dd1-4afe-97ab-a504295234a0",
+    "uniqueIdentifier": "DEPT_14",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_14",
+      "name": "OFFICE OF THE COUNTY ATTORNEY",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "950bc1f8-24fc-40c8-aace-b9cb2273b365",
+    "uniqueIdentifier": "DEPT_12",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_12",
+      "name": "ICT LAB",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "1d3ead25-5e4f-43f7-bc63-52091de3c273",
+    "uniqueIdentifier": "DEPT_11",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_11",
+      "name": "ECD AND VOCATIONAL TRAINING",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "bb5f3fab-54fd-4c85-b6b3-49057df97dff",
+    "uniqueIdentifier": "DEPT_09",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_09",
+      "name": "SECURITY AND COMPLIANCE",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "f138ef5e-89e8-48b4-a133-ee87fb164c0c",
+    "uniqueIdentifier": "DEPT_08",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_08",
+      "name": "LANDS",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "4d87d01d-22ee-440b-a3bb-b3d05c45e3e6",
+    "uniqueIdentifier": "DEPT_07",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_07",
+      "name": "ENVIRONMENT",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "50576aa2-27a0-479e-877c-2d18479cc804",
+    "uniqueIdentifier": "DEPT_06",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_06",
+      "name": "URBAN DEVELOPMENT AND PLANNING",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "da5c7220-92cc-46f2-9c26-e76594d41e29",
+    "uniqueIdentifier": "DEPT_05",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_05",
+      "name": "PUBLIC SERVICE",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "3d5597fc-650c-4386-978b-aee5ee691a91",
+    "uniqueIdentifier": "DEPT_04",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_04",
+      "name": "CUSTOMER SERVICE CENTRE",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "b6c5ff6c-d68e-4b2f-ad98-efe45857ff99",
+    "uniqueIdentifier": "DEPT_03",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_03",
+      "name": "FINANCE AND REVENUE",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "bca53d03-fabd-4e94-9dcc-bf70f5dcada8",
+    "uniqueIdentifier": "DEPT_02",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_02",
+      "name": "ELECTRICITY",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "7ec640e2-0182-41f0-9aa5-d84047f76c97",
+    "uniqueIdentifier": "DEPT_01",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_01",
+      "name": "WATER AND SEWERAGE",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "9a519283-4ca9-4cf9-a0cc-9002f14803bc",
+    "uniqueIdentifier": "DEPT_36",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_36",
+      "name": "HealthServices",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "a56f2219-b32d-4852-a424-981daf383ed1",
+    "uniqueIdentifier": "DEPT_1",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_1",
+      "name": "Street Lights",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "9d5f8b73-c437-4936-8cab-1d1bb5cb041c",
+    "uniqueIdentifier": "DEPT_2",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_2",
+      "name": "Building & Roads",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "0e1713ee-f48d-4548-99c6-470fbaa0e0f6",
+    "uniqueIdentifier": "DEPT_3",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_3",
+      "name": "Health & Sanitation",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "45a63f99-bf1e-4e9b-a919-87ee374deeef",
+    "uniqueIdentifier": "DEPT_4",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_4",
+      "name": "Operation & Maintenance",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "0d094e11-6998-4053-a48b-db47573744bd",
+    "uniqueIdentifier": "DEPT_5",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_5",
+      "name": "Horticulture",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "d9544fdf-013c-47b9-8496-25d5541476d2",
+    "uniqueIdentifier": "DEPT_6",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_6",
+      "name": "Building Branch",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "41964294-e2c6-4f36-9a70-bc091d934c10",
+    "uniqueIdentifier": "DEPT_7",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_7",
+      "name": "Citizen service desk",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "960906a4-d52e-4f08-aa59-bdc4bfba5133",
+    "uniqueIdentifier": "DEPT_8",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_8",
+      "name": "Complaint Cell",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "737cffd3-92da-45e6-bdb7-d5f7f8fcb26c",
+    "uniqueIdentifier": "DEPT_9",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_9",
+      "name": "Executive Branch",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "18a1d134-3562-4098-b390-5ce40e0a01c8",
+    "uniqueIdentifier": "DEPT_10",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_10",
+      "name": "Others",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "6f1a8d45-83ca-46c3-bd4a-f4f46462620d",
+    "uniqueIdentifier": "DEPT_13",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_13",
+      "name": "Tax Branch",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "463d68d6-5780-4317-a0bb-2a70afd304b1",
+    "uniqueIdentifier": "DEPT_25",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_25",
+      "name": "Accounts Branch",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "8cf33ee7-ef99-465f-8519-6b0cd331dd09",
+    "uniqueIdentifier": "DEPT_35",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_35",
+      "name": "Works Branch",
+      "active": true
+    },
+    "isActive": true
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "id": "846e799e-a050-43e1-9cdb-248a43b206a6",
+    "uniqueIdentifier": "kenya-green",
+    "schemaCode": "common-masters.ThemeConfig",
+    "data": {
+      "id": "kenya-green",
+      "code": "kenya-green",
+      "name": "Kenya Green",
+      "colors": {
+        "grey": {
+          "bg": "#E6E6E6",
+          "mid": "#EEEEEE",
+          "dark": "#787878",
+          "light": "#FAFAFA",
+          "lighter": "#F2F2F2",
+          "disabled": "#C5C5C5"
+        },
+        "link": {
+          "hover": "#204F37",
+          "normal": "#204F37"
+        },
+        "text": {
+          "muted": "#787878",
+          "heading": "#204F37",
+          "primary": "#1D2433",
+          "secondary": "#5F5C62"
+        },
+        "error": "#E02D3A",
+        "border": "#D6D5D4",
+        "digitv2": {
+          "chart-1": "#204F37",
+          "chart-2": "#FEC931",
+          "chart-3": "#2A5084",
+          "chart-4": "#E02D3C",
+          "chart-5": "#128F21",
+          "alert-info": "#2A5084",
+          "primary-bg": "#FFF4D6",
+          "alert-info-bg": "#EAF1F5",
+          "alert-error-bg": "#FEF1F2",
+          "header-sidenav": "#204F37",
+          "alert-success-bg": "#E0F2E1",
+          "text-color-disabled": "#B1B4B6"
+        },
+        "primary": {
+          "dark": "#204F37",
+          "main": "#FEC931",
+          "light": "#FFF4D6",
+          "accent": "#204F37",
+          "selected-bg": "#FFF4D6"
+        },
+        "success": "#128F21",
+        "info-dark": "#2A5084",
+        "secondary": "#1D2433",
+        "error-dark": "#8B0000",
+        "input-border": "#E1E6EF",
+        "warning-dark": "#9E5F00"
+      },
+      "_mdmsId": "846e799e-a050-43e1-9cdb-248a43b206a6",
+      "version": "1",
+      "_isActive": true,
+      "_schemaCode": "common-masters.ThemeConfig",
+      "_auditDetails": {
+        "createdBy": "fbb36cdb-e24c-4e51-84f1-af0c0c1a3842",
+        "createdTime": 1776754626878,
+        "lastModifiedBy": "b17bbf72-44cf-41af-95c7-05420cca895f",
+        "lastModifiedTime": 1777308005170
+      },
+      "_uniqueIdentifier": "kenya-green"
+    },
+    "isActive": true
+  }
+]

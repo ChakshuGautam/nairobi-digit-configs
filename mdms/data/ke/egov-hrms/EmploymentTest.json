@@ -1,0 +1,32 @@
+[
+  {
+    "id": "6d740db6-1a01-4b8f-9755-a2689f73768f",
+    "uniqueIdentifier": "MAINS",
+    "schemaCode": "egov-hrms.EmploymentTest",
+    "data": {
+      "code": "MAINS",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "d7ddc606-1652-4b10-917b-e6957b2555db",
+    "uniqueIdentifier": "APTITUDETEST",
+    "schemaCode": "egov-hrms.EmploymentTest",
+    "data": {
+      "code": "APTITUDETEST",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "d3aa7bf5-e000-4dd8-b264-37db9d3f20d5",
+    "uniqueIdentifier": "PRELIMS",
+    "schemaCode": "egov-hrms.EmploymentTest",
+    "data": {
+      "code": "PRELIMS",
+      "active": true
+    },
+    "isActive": true
+  }
+]

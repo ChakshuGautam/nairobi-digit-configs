@@ -1,0 +1,76 @@
+{
+  "id": "a24f2262-9fc0-4848-8065-cc90dc7c36ef",
+  "tenantId": "ke",
+  "code": "DataSecurity.DecryptionABAC",
+  "description": "DataSecurity.DecryptionABAC",
+  "definition": {
+    "type": "object",
+    "title": "Generated schema for Root",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "required": [
+      "key",
+      "roleAttributeAccessList"
+    ],
+    "x-unique": [
+      "key"
+    ],
+    "properties": {
+      "key": {
+        "type": "string"
+      },
+      "roleAttributeAccessList": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "roleCode",
+            "attributeAccessList"
+          ],
+          "properties": {
+            "roleCode": {
+              "type": "string"
+            },
+            "attributeAccessList": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "attribute",
+                  "accessType"
+                ],
+                "properties": {
+                  "attribute": {
+                    "type": "object",
+                    "required": [
+                      "jsonPath"
+                    ],
+                    "properties": {
+                      "jsonPath": {
+                        "type": "string"
+                      },
+                      "maskingTechnique": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "accessType": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "x-ref-schema": [],
+    "additionalProperties": false
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "lastModifiedBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "createdTime": 1776034414318,
+    "lastModifiedTime": 1776034414318
+  }
+}

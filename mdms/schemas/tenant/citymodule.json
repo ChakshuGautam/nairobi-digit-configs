@@ -1,0 +1,58 @@
+{
+  "id": "ef7c34b0-b485-47da-bc74-dbcdebf86e8d",
+  "tenantId": "ke",
+  "code": "tenant.citymodule",
+  "description": "tenant.citymodule",
+  "definition": {
+    "type": "object",
+    "title": "Generated schema for Root",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "required": [
+      "module",
+      "code",
+      "active",
+      "order",
+      "tenants"
+    ],
+    "x-unique": [
+      "code"
+    ],
+    "properties": {
+      "code": {
+        "type": "string"
+      },
+      "order": {
+        "type": "number"
+      },
+      "active": {
+        "type": "boolean"
+      },
+      "module": {
+        "type": "string"
+      },
+      "tenants": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "code"
+          ],
+          "properties": {
+            "code": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "x-ref-schema": [],
+    "additionalProperties": false
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "lastModifiedBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "createdTime": 1776034414272,
+    "lastModifiedTime": 1776034414272
+  }
+}

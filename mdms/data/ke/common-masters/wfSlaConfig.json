@@ -1,0 +1,14 @@
+[
+  {
+    "id": "6b1ba304-20a8-40a6-afca-ca23489c50bd",
+    "uniqueIdentifier": "33",
+    "schemaCode": "common-masters.wfSlaConfig",
+    "data": {
+      "slotPercentage": 33,
+      "middleSlabColor": "#EEA73A",
+      "negativeSlabColor": "#F44336",
+      "positiveSlabColor": "#4CAF50"
+    },
+    "isActive": true
+  }
+]

@@ -1,0 +1,386 @@
+[
+  {
+    "id": "ca8d4092-f45a-4dbf-a6da-55e22ce1432e",
+    "uniqueIdentifier": "ke.pwt36598871",
+    "schemaCode": "tenant.tenants",
+    "data": {
+      "city": {
+        "code": "ke.pwt36598871",
+        "name": "Playwright Test 36598871",
+        "latitude": 0.1,
+        "ulbGrade": "City",
+        "longitude": 0.1,
+        "districtCode": "PWT36598871",
+        "districtName": "Test District",
+        "districtTenantCode": "ke"
+      },
+      "code": "ke.pwt36598871",
+      "name": "Playwright Test 36598871",
+      "type": "City",
+      "logoId": null,
+      "address": "Playwright Test 36598871, Test District",
+      "emailId": "info@ke-pwt36598871.gov.in",
+      "imageId": null,
+      "tenantId": "ke",
+      "domainUrl": "https://ke-pwt36598871.digit.org",
+      "description": "Playwright Test 36598871",
+      "OfficeTimings": {
+        "Mon - Fri": "9:00 AM - 6:00 PM"
+      },
+      "contactNumber": "1800-000-0000"
+    },
+    "isActive": true
+  },
+  {
+    "id": "1e85edc2-e22c-4130-98ac-87ec31186b9c",
+    "uniqueIdentifier": "ke.tgt849696",
+    "schemaCode": "tenant.tenants",
+    "data": {
+      "city": {
+        "code": "ke.tgt849696",
+        "name": "Target 849696",
+        "ulbGrade": "City"
+      },
+      "code": "ke.tgt849696",
+      "name": "Target Tenant 849696",
+      "type": "City",
+      "tenantId": "ke"
+    },
+    "isActive": true
+  },
+  {
+    "id": "41890939-d54c-4889-a603-02e6ecc8ad78",
+    "uniqueIdentifier": "ke.subha",
+    "schemaCode": "tenant.tenants",
+    "data": {
+      "city": {
+        "code": "ke.subha",
+        "name": "Subhashini's City",
+        "latitude": -1.2921,
+        "ulbGrade": "City",
+        "longitude": 36.8219,
+        "districtCode": "SUBHA",
+        "districtName": "Subhashini's District",
+        "districtTenantCode": "ke"
+      },
+      "code": "ke.subha",
+      "name": "Subhashini's Tenant",
+      "type": "City",
+      "logoId": null,
+      "address": "Subhashini's City, Subhashini's District",
+      "emailId": "info@ke-subha.gov.in",
+      "imageId": null,
+      "tenantId": "ke",
+      "domainUrl": "https://ke-subha.digit.org",
+      "description": "Subhashini's Tenant",
+      "OfficeTimings": {
+        "Mon - Fri": "9:00 AM - 6:00 PM"
+      },
+      "contactNumber": "1800-000-0000"
+    },
+    "isActive": true
+  },
+  {
+    "id": "edc158d0-618f-4055-bb5d-8399d8108ce4",
+    "uniqueIdentifier": "ke.care",
+    "schemaCode": "tenant.tenants",
+    "data": {
+      "city": {
+        "code": "ke.care",
+        "name": "Care Support",
+        "latitude": 12.934,
+        "ulbGrade": "City",
+        "longitude": 77.62,
+        "districtCode": "CARE",
+        "districtName": "Care",
+        "districtTenantCode": "ke"
+      },
+      "code": "ke.care",
+      "name": "Care Support",
+      "type": "City",
+      "logoId": "https://ohc.network/logos/10bedicu.png",
+      "address": "Care Support, Care",
+      "emailId": "info@ke-care.gov.in",
+      "imageId": "https://ohc.network/logos/10bedicu.png",
+      "tenantId": "ke",
+      "domainUrl": "https://ke-care.digit.org",
+      "description": "Care Support",
+      "OfficeTimings": {
+        "Mon - Fri": "9:00 AM - 6:00 PM"
+      },
+      "contactNumber": "1800-000-0000"
+    },
+    "isActive": true
+  },
+  {
+    "id": "12f6bee3-3d52-4c21-95fc-04dba89be3e8",
+    "uniqueIdentifier": "Columbia",
+    "schemaCode": "tenant.tenants",
+    "data": {
+      "city": {
+        "code": "Columbia",
+        "name": "My City",
+        "latitude": -1.2921,
+        "ulbGrade": "City",
+        "longitude": 36.8219,
+        "districtCode": "COLUMBIA",
+        "districtName": "My District",
+        "districtTenantCode": "ke"
+      },
+      "code": "Columbia",
+      "name": "Columbia",
+      "type": "City",
+      "logoId": null,
+      "address": "My City, My District",
+      "emailId": "info@columbia.gov.in",
+      "imageId": null,
+      "tenantId": "ke",
+      "domainUrl": "https://columbia.digit.org",
+      "description": "Columbia",
+      "OfficeTimings": {
+        "Mon - Fri": "9:00 AM - 6:00 PM"
+      },
+      "contactNumber": "1800-000-0000"
+    },
+    "isActive": true
+  },
+  {
+    "id": "16c3da47-222c-4784-adfa-6d5c95085643",
+    "uniqueIdentifier": "ke.mycity",
+    "schemaCode": "tenant.tenants",
+    "data": {
+      "city": {
+        "code": "ke.mycity",
+        "name": "My City",
+        "latitude": -1.2921,
+        "ulbGrade": "City",
+        "longitude": 36.8219,
+        "districtCode": "MYCITY",
+        "districtName": "My District",
+        "districtTenantCode": "ke"
+      },
+      "code": "ke.mycity",
+      "name": "My City Council",
+      "type": "City",
+      "logoId": null,
+      "address": "My City, My District",
+      "emailId": "info@ke-mycity.gov.in",
+      "imageId": null,
+      "tenantId": "ke",
+      "domainUrl": "https://ke-mycity.digit.org",
+      "description": "My City Council",
+      "OfficeTimings": {
+        "Mon - Fri": "9:00 AM - 6:00 PM"
+      },
+      "contactNumber": "1800-000-0000"
+    },
+    "isActive": true
+  },
+  {
+    "id": "ef85a688-99b4-45aa-a581-4e9ffd8a20bc",
+    "uniqueIdentifier": "ke.eldoret",
+    "schemaCode": "tenant.tenants",
+    "data": {
+      "city": {
+        "code": "ke.eldoret",
+        "name": "Eldoret",
+        "latitude": 32.8878,
+        "ulbGrade": "City",
+        "longitude": 23.7872,
+        "districtCode": "ELDORET",
+        "districtName": "North District",
+        "districtTenantCode": "ke"
+      },
+      "code": "ke.eldoret",
+      "name": "Nakuru",
+      "type": "City",
+      "logoId": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mombasa_County_Coat_of_Arms.png",
+      "address": "Eldoret, North District",
+      "emailId": "info@ke-eldoret.gov.in",
+      "imageId": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mombasa_County_Coat_of_Arms.png",
+      "tenantId": "ke",
+      "domainUrl": "https://ke-eldoret.digit.org",
+      "description": "Nakuru",
+      "OfficeTimings": {
+        "Mon - Fri": "9:00 AM - 6:00 PM"
+      },
+      "contactNumber": "1800-000-0000"
+    },
+    "isActive": true
+  },
+  {
+    "id": "ad188fcc-e8ef-4d8c-9ad3-61cb583f39e4",
+    "uniqueIdentifier": "ke.nakuru",
+    "schemaCode": "tenant.tenants",
+    "data": {
+      "city": {
+        "code": "ke.nakuru",
+        "name": "Nakuru",
+        "latitude": 32.8878,
+        "ulbGrade": "City",
+        "longitude": 23.7872,
+        "districtCode": "NAKURU",
+        "districtName": "North District",
+        "districtTenantCode": "ke"
+      },
+      "code": "ke.nakuru",
+      "name": "Nakuru",
+      "type": "City",
+      "logoId": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mombasa_County_Coat_of_Arms.png",
+      "address": "Nakuru, North District",
+      "emailId": "info@ke-nakuru.gov.in",
+      "imageId": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mombasa_County_Coat_of_Arms.png",
+      "tenantId": "ke",
+      "domainUrl": "https://ke-nakuru.digit.org",
+      "description": "Nakuru",
+      "OfficeTimings": {
+        "Mon - Fri": "9:00 AM - 6:00 PM"
+      },
+      "contactNumber": "1800-000-0000"
+    },
+    "isActive": true
+  },
+  {
+    "id": "bef177ae-2feb-46c3-9fee-ad56804084c4",
+    "uniqueIdentifier": "ke.kisumu",
+    "schemaCode": "tenant.tenants",
+    "data": {
+      "city": {
+        "code": "ke.kisumu",
+        "name": "Kisumu",
+        "latitude": 32.8878,
+        "ulbGrade": "City",
+        "longitude": 23.7872,
+        "districtCode": "KISUMU",
+        "districtName": "South District",
+        "districtTenantCode": "ke"
+      },
+      "code": "ke.kisumu",
+      "name": "Kisumu",
+      "type": "City",
+      "logoId": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mombasa_County_Coat_of_Arms.png",
+      "address": "Kisumu, South District",
+      "emailId": "info@ke-kisumu.gov.in",
+      "imageId": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mombasa_County_Coat_of_Arms.png",
+      "tenantId": "ke",
+      "domainUrl": "https://ke-kisumu.digit.org",
+      "description": "Kisumu",
+      "OfficeTimings": {
+        "Mon - Fri": "9:00 AM - 6:00 PM"
+      },
+      "contactNumber": "1800-000-0000"
+    },
+    "isActive": true
+  },
+  {
+    "id": "5104ed55-d1ed-46cf-becb-6aab518372ac",
+    "uniqueIdentifier": "ke.mombasa",
+    "schemaCode": "tenant.tenants",
+    "data": {
+      "city": {
+        "code": "ke.mombasa",
+        "name": "Mombasa",
+        "latitude": 28.6139,
+        "ulbGrade": "City",
+        "longitude": 77.209,
+        "districtCode": "MOMBASA",
+        "districtName": "Main District",
+        "districtTenantCode": "ke"
+      },
+      "code": "ke.mombasa",
+      "name": "Mombasa",
+      "type": "City",
+      "logoId": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mombasa_County_Coat_of_Arms.png",
+      "address": "Mombasa, Main District",
+      "emailId": "info@ke-mombasa.gov.in",
+      "imageId": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mombasa_County_Coat_of_Arms.png",
+      "tenantId": "ke",
+      "domainUrl": "https://ke-mombasa.digit.org",
+      "description": "Mombasa",
+      "OfficeTimings": {
+        "Mon - Fri": "9:00 AM - 6:00 PM"
+      },
+      "contactNumber": "1800-000-0000"
+    },
+    "isActive": true
+  },
+  {
+    "id": "9113a591-5255-441f-b7cf-3c6eb940154d",
+    "uniqueIdentifier": "ke.nairobi",
+    "schemaCode": "tenant.tenants",
+    "data": {
+      "city": {
+        "code": "KE_NAIROBI",
+        "name": "Nairobi City",
+        "districtName": "Nairobi City"
+      },
+      "code": "ke.nairobi",
+      "name": "Nairobi City",
+      "type": "CITY",
+      "pincode": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        502,
+        503,
+        511,
+        517,
+        518,
+        520,
+        600,
+        603,
+        604,
+        605,
+        606,
+        608,
+        609,
+        610,
+        611,
+        612,
+        613,
+        614,
+        615,
+        616,
+        617,
+        618,
+        619,
+        620,
+        621,
+        622,
+        623,
+        625,
+        628,
+        629,
+        700,
+        800,
+        801,
+        900,
+        902
+      ],
+      "tenantId": "ke.nairobi"
+    },
+    "isActive": true
+  },
+  {
+    "id": "21cde9ed-d847-48e1-992e-3df90748c76a",
+    "uniqueIdentifier": "ke",
+    "schemaCode": "tenant.tenants",
+    "data": {
+      "city": {
+        "code": "KE",
+        "name": "Ke",
+        "latitude": 0.0236,
+        "longitude": 37.9062,
+        "districtCode": "KE",
+        "districtName": "Ke"
+      },
+      "code": "ke",
+      "name": "Kenya",
+      "tenantId": "ke",
+      "description": "State tenant root: ke"
+    },
+    "isActive": true
+  }
+]

@@ -1,0 +1,4644 @@
+[
+  {
+    "id": "e6f90488-d805-47d8-9b7c-0ed95ed97c91",
+    "uniqueIdentifier": "256",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 256,
+      "url": "/boundarys/{code}",
+      "code": "null",
+      "name": "Get Boundaries by Code",
+      "path": "Location.Get Boundaries by Code",
+      "enabled": false,
+      "displayName": "Get Boundaries by Code",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "116e215c-4590-41c9-8db8-6b7ff5bbb40d",
+    "uniqueIdentifier": "2005",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2005,
+      "url": "/egov-searcher/locality/noc-services/_get",
+      "code": "null",
+      "name": "Locality searcher endpoint for Noc Servcies",
+      "path": "",
+      "enabled": false,
+      "displayName": "Noc locality searcher",
+      "orderNumber": 0,
+      "serviceCode": "egov-searcher"
+    },
+    "isActive": true
+  },
+  {
+    "id": "5c908e2f-abe8-49d5-8df7-df975804dbff",
+    "uniqueIdentifier": "254",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 254,
+      "url": "/egov-location/boundarys/childLocationsByBoundaryId",
+      "code": "null",
+      "name": "Get Child locations by Boundary",
+      "path": "Location.Get Child locations by Boundary",
+      "enabled": false,
+      "displayName": "Get Child locations by Boundary",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b5b7e850-325e-470c-81a8-a96720bfedad",
+    "uniqueIdentifier": "1806",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1806,
+      "url": "url",
+      "name": "PropertyTax",
+      "path": "Property Tax",
+      "enabled": false,
+      "leftIcon": "communication:business",
+      "rightIcon": "",
+      "displayName": "Property Tax",
+      "orderNumber": 1,
+      "queryParams": "",
+      "serviceCode": "",
+      "parentModule": "",
+      "navigationURL": "/digit-ui/citizen"
+    },
+    "isActive": true
+  },
+  {
+    "id": "981b5e54-056d-4b9e-bfb2-cf59ab7e3bda",
+    "uniqueIdentifier": "1577",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1577,
+      "url": "url",
+      "name": "Assess New Property",
+      "path": "Property Tax.Assess New Property",
+      "enabled": false,
+      "leftIcon": "communication:business",
+      "tenantId": "pg",
+      "createdBy": null,
+      "rightIcon": "",
+      "createdDate": null,
+      "displayName": "Assess New Property",
+      "orderNumber": 1,
+      "queryParams": "",
+      "serviceCode": "",
+      "parentModule": "",
+      "navigationURL": "/digit-ui/employee/pt/inbox",
+      "lastModifiedBy": null,
+      "lastModifiedDate": null
+    },
+    "isActive": true
+  },
+  {
+    "id": "d024a150-aa5c-4a54-a236-90546ecc2843",
+    "uniqueIdentifier": "1559",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1559,
+      "url": "url",
+      "code": "null",
+      "name": "CreateComplaint",
+      "path": "Complaints.CreateComplaint",
+      "enabled": false,
+      "leftIcon": "content:add",
+      "rightIcon": "",
+      "displayName": "Create Complaint",
+      "orderNumber": 1,
+      "serviceCode": "PGR",
+      "parentModule": "rainmaker-pgr",
+      "navigationURL": "/digit-ui/employee/pgr/complaint/create"
+    },
+    "isActive": true
+  },
+  {
+    "id": "8b4549f8-79bf-4b78-b5bc-f678b004389c",
+    "uniqueIdentifier": "2526",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2526,
+      "url": "url",
+      "code": "null",
+      "name": "MDMS",
+      "path": "9MDMS.tenanttenants",
+      "enabled": false,
+      "leftIcon": "dynamic:ContractIcon",
+      "displayName": "Tenant",
+      "orderNumber": 1,
+      "serviceCode": "MDMS",
+      "parentModule": "",
+      "navigationURL": "/workbench-ui/employee/workbench/mdms-search-v2?moduleName=tenant&masterName=tenants"
+    },
+    "isActive": true
+  },
+  {
+    "id": "5ad658ff-2523-4b93-b467-b687976524a2",
+    "uniqueIdentifier": "1814",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1814,
+      "url": "card",
+      "code": "",
+      "name": "rainmaker-citizen-complaints",
+      "path": "",
+      "enabled": false,
+      "leftIcon": "custom:account-alert",
+      "rightIcon": "",
+      "displayName": "Complaints",
+      "orderNumber": 2,
+      "queryParams": "",
+      "serviceCode": "",
+      "parentModule": "",
+      "navigationURL": "/digit-ui/citizen"
+    },
+    "isActive": true
+  },
+  {
+    "id": "5ac50de7-ab4d-43aa-abca-e7b441373ac2",
+    "uniqueIdentifier": "1963",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1963,
+      "url": "/dashboard-ingest/ingest/migrate/collectionsindex-v1/v1",
+      "code": "null",
+      "name": "Dashboard collectionsindex-v1",
+      "path": "",
+      "enabled": false,
+      "displayName": "DSS",
+      "orderNumber": 0,
+      "serviceCode": "DSS",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "ea136239-213a-40d9-a55e-9df4ecb93e74",
+    "uniqueIdentifier": "2086",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2086,
+      "url": "/egov-enc-service/crypto/v1/_encrypt",
+      "code": "null",
+      "name": "Encrypt",
+      "path": "Enc.Encrypt",
+      "enabled": false,
+      "displayName": "Encrypt",
+      "orderNumber": 1,
+      "serviceCode": "Enc"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a71431a7-8bd8-456c-8fb1-6adf4b1c71b2",
+    "uniqueIdentifier": "1939",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1939,
+      "url": "/sw-services/swc/_update",
+      "code": "null",
+      "name": "Update Sewerage Connection",
+      "path": "",
+      "enabled": false,
+      "displayName": "Update Sewerage Connection",
+      "orderNumber": 0,
+      "serviceCode": "sw-services"
+    },
+    "isActive": true
+  },
+  {
+    "id": "59206172-6485-4180-a239-d6dd4cbed569",
+    "uniqueIdentifier": "2012",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2012,
+      "url": "url",
+      "code": "null",
+      "name": "LMEPerformanceReport",
+      "path": "Complaints.PGR Reports.LMEPerformanceReport",
+      "enabled": false,
+      "leftIcon": "action:assignment",
+      "rightIcon": "",
+      "displayName": "LME Performance Report",
+      "orderNumber": 6,
+      "serviceCode": "PGR",
+      "parentModule": "pgr",
+      "navigationURL": "report/pgr/LMEPerformanceReport"
+    },
+    "isActive": true
+  },
+  {
+    "id": "2c808929-96d3-4a4b-96b1-4350ccb2a84b",
+    "uniqueIdentifier": "1678",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1678,
+      "url": "/egov-common-masters/businessDetails/_create",
+      "code": "null",
+      "name": "businessDetails create",
+      "path": "",
+      "enabled": false,
+      "displayName": "",
+      "orderNumber": 0,
+      "serviceCode": "Collections",
+      "parentModule": "",
+      "navigationURL": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "b49e1b08-336a-4470-a2a4-8c4b04041ae4",
+    "uniqueIdentifier": "290",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 290,
+      "url": "/boundarys",
+      "code": "null",
+      "name": "BoundarySearch",
+      "path": "Location.BoundarySearch",
+      "enabled": false,
+      "displayName": "BoundarySearch",
+      "orderNumber": 0,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "d438305b-d112-49be-b438-b0ec54ac8d16",
+    "uniqueIdentifier": "2000",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2000,
+      "url": "/localization/messages/v2/_search",
+      "code": "null",
+      "name": "LocalizationMessagesSearch",
+      "path": "",
+      "enabled": false,
+      "displayName": "Localization Messages Search",
+      "orderNumber": 1,
+      "serviceCode": "localisation search",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "129f2e82-7c25-49c1-ad67-1fba33c5c8ff",
+    "uniqueIdentifier": "2149",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2149,
+      "url": "/egov-hrms/employees/_count",
+      "code": "null",
+      "name": "Employee Count",
+      "path": "",
+      "enabled": false,
+      "displayName": "Employee Count",
+      "orderNumber": 0,
+      "serviceCode": "egov-hrms",
+      "parentModule": "egov-hrms"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c712d8d8-f310-4b60-985e-cd6ab15e7452",
+    "uniqueIdentifier": "727",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 727,
+      "url": "/access/v1/actions/_update",
+      "code": "null",
+      "name": "UpdateActions",
+      "path": "Access Control.UpdateActions",
+      "enabled": false,
+      "displayName": "Update Action",
+      "orderNumber": 1,
+      "serviceCode": "AccessControl"
+    },
+    "isActive": true
+  },
+  {
+    "id": "3025d00e-b3f3-44f4-a8ec-5fa5de330129",
+    "uniqueIdentifier": "261",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 261,
+      "url": "/hierarchytypes",
+      "code": "null",
+      "name": "Get Heirarchy Type",
+      "path": "Location.Get Heirarchy Type",
+      "enabled": false,
+      "displayName": "Get Heirarchy Type",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "31f994a7-8a4c-4643-abc9-5c86db92d8d9",
+    "uniqueIdentifier": "1899",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1899,
+      "url": "/ws-services/wc/_create",
+      "code": "null",
+      "name": "Create Water Connection",
+      "path": "",
+      "enabled": false,
+      "displayName": "Create Water COnnection",
+      "orderNumber": 0,
+      "serviceCode": "ws-services"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a1b5f6ec-5869-43bf-a16a-3c06d8faf38c",
+    "uniqueIdentifier": "1556",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1556,
+      "url": "url",
+      "code": "null",
+      "name": "Home",
+      "path": "Home",
+      "enabled": true,
+      "leftIcon": "action:home",
+      "rightIcon": "",
+      "displayName": "Home",
+      "orderNumber": 1,
+      "serviceCode": "PGR",
+      "parentModule": "rainmaker-pgr",
+      "navigationURL": "/digit-ui/employee"
+    },
+    "isActive": true
+  },
+  {
+    "id": "923446d3-a571-4a86-888e-9650566b502a",
+    "uniqueIdentifier": "2534",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2534,
+      "url": "/mdms-v2/v2/_update/ACCESSCONTROL-ROLES.roles",
+      "code": "null",
+      "name": "MDMS",
+      "path": "",
+      "enabled": false,
+      "displayName": "Update ACCESSCONTROL-ROLES roles",
+      "orderNumber": 1,
+      "serviceCode": "MDMS",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "217502e5-c321-4b18-9aa7-5fd8a4dd2e13",
+    "uniqueIdentifier": "796",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 796,
+      "url": "/egov-common-masters/departments/v1/_search",
+      "code": "null",
+      "name": "Modify Department",
+      "path": "Administration.Department.Modify Department",
+      "enabled": true,
+      "displayName": "Modify Department",
+      "orderNumber": 2,
+      "serviceCode": "DEPT",
+      "parentModule": "273"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b7aa63ae-d296-410d-8a13-11979d0309c7",
+    "uniqueIdentifier": "1981",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1981,
+      "url": "url",
+      "code": "null",
+      "name": "Dishonor Cheque/DD",
+      "path": "Finance.Administration.Dishonor Cheque/DD",
+      "enabled": false,
+      "leftIcon": "editor:insert-chart",
+      "displayName": "Dishonor Cheque/DD",
+      "orderNumber": 1,
+      "serviceCode": "FinanceAdmin",
+      "parentModule": "",
+      "navigationURL": "services/collection/dishonour/cheque/form"
+    },
+    "isActive": true
+  },
+  {
+    "id": "90afbd88-6b3d-4550-a7fc-9c04ecc60407",
+    "uniqueIdentifier": "733",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 733,
+      "url": "/egov-common-masters/modules/_search",
+      "code": "null",
+      "name": "SearchModules",
+      "path": "Employee Management.Employee Masters.SearchModules",
+      "enabled": false,
+      "displayName": "Search Modules",
+      "orderNumber": 1,
+      "serviceCode": "EIS Masters"
+    },
+    "isActive": true
+  },
+  {
+    "id": "38076ebf-328d-4380-bedb-6b9a29959b7d",
+    "uniqueIdentifier": "278",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 278,
+      "url": "/v1/files/tag",
+      "code": "null",
+      "name": "filesearchbytag",
+      "path": "",
+      "enabled": false,
+      "displayName": "filesearchbytag",
+      "orderNumber": 1,
+      "serviceCode": "filesearchbytag",
+      "parentModule": "76"
+    },
+    "isActive": true
+  },
+  {
+    "id": "3c9edcba-68f3-48ed-a9fc-dfb0bea59ea0",
+    "uniqueIdentifier": "1751",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1751,
+      "url": "/egov-hrms/employees/_update",
+      "code": "null",
+      "name": "Employee Update",
+      "path": "",
+      "enabled": false,
+      "displayName": "Employee Update",
+      "orderNumber": 0,
+      "serviceCode": "egov-hrms",
+      "parentModule": "egov-hrms"
+    },
+    "isActive": true
+  },
+  {
+    "id": "6c0e7fc4-a517-4fd3-9a79-fcc81dbfd72c",
+    "uniqueIdentifier": "2568",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2568,
+      "url": "/egov-user-event/v1/events/notifications/_count",
+      "code": "null",
+      "name": "mSeva Event Count",
+      "path": "",
+      "enabled": false,
+      "displayName": "mSeva Event Notification",
+      "orderNumber": 1,
+      "serviceCode": "msea-event-notification"
+    },
+    "isActive": true
+  },
+  {
+    "id": "54654cd3-a3ea-468a-83c4-162408ca5b43",
+    "uniqueIdentifier": "2013",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2013,
+      "url": "url",
+      "code": "null",
+      "name": "GROPerformanceReport",
+      "path": "Complaints.PGR Reports.GROPerformanceReport",
+      "enabled": false,
+      "leftIcon": "action:assignment",
+      "rightIcon": "",
+      "displayName": "GRO Performance Report",
+      "orderNumber": 6,
+      "serviceCode": "PGR",
+      "parentModule": "pgr",
+      "navigationURL": "report/pgr/GROPerformanceReport"
+    },
+    "isActive": true
+  },
+  {
+    "id": "ce05fd1f-594b-4f40-b1ac-55422f20b173",
+    "uniqueIdentifier": "1985",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1985,
+      "url": "/egov-searcher/locality/ws-services/_get",
+      "code": "null",
+      "name": "Locality searcher endpoint for WS",
+      "path": "",
+      "enabled": false,
+      "displayName": "WS-Service locality searcher",
+      "orderNumber": 0,
+      "serviceCode": "egov-searcher"
+    },
+    "isActive": true
+  },
+  {
+    "id": "281610f2-a90c-482f-9e2a-4ac6b34926ec",
+    "uniqueIdentifier": "1961",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1961,
+      "url": "/egov-searcher/bill-genie/seweragebills/_get",
+      "code": "null",
+      "name": "Search Sewerage Bill",
+      "path": "",
+      "enabled": false,
+      "displayName": "Search Sewerage Bill",
+      "orderNumber": 2,
+      "serviceCode": "Searcher"
+    },
+    "isActive": true
+  },
+  {
+    "id": "31842b6e-2f4e-4a07-85dd-2fe96afd7e89",
+    "uniqueIdentifier": "1927",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1927,
+      "url": "quickAction",
+      "code": "",
+      "name": "rainmaker-common-complaints",
+      "path": "",
+      "enabled": false,
+      "leftIcon": "action:announcement",
+      "rightIcon": "",
+      "displayName": "Search Complaints",
+      "orderNumber": 2,
+      "queryParams": "",
+      "serviceCode": "",
+      "parentModule": "",
+      "navigationURL": "/digit-ui/employee/pgr/inbox"
+    },
+    "isActive": true
+  },
+  {
+    "id": "d11dd320-e898-4e88-9377-2f6894be588d",
+    "uniqueIdentifier": "870",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 870,
+      "url": "/access/v1/actions/mdms/_get",
+      "code": "null",
+      "name": "Get Actions from MDMS",
+      "path": "Access Control.Get Actions from MDMS",
+      "enabled": false,
+      "displayName": "Get Actions from mdms",
+      "orderNumber": 1,
+      "serviceCode": "AccessControl",
+      "parentModule": "221"
+    },
+    "isActive": true
+  },
+  {
+    "id": "bcf61699-a817-4160-83ac-b560e9d133f3",
+    "uniqueIdentifier": "1947",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1947,
+      "url": "card",
+      "code": "",
+      "name": "rainmaker-citizen-edcrscrutiny",
+      "path": "",
+      "enabled": false,
+      "leftIcon": "custom:edcr",
+      "rightIcon": "",
+      "displayName": "eDCR Scrutiny",
+      "orderNumber": 1,
+      "queryParams": "",
+      "serviceCode": "",
+      "parentModule": "",
+      "navigationURL": "edcrscrutiny/home"
+    },
+    "isActive": true
+  },
+  {
+    "id": "0eadef51-a8c7-4ec3-8153-5fe7a1e23654",
+    "uniqueIdentifier": "2019",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2019,
+      "url": "/report/pgr/DescriptionReport/_get",
+      "code": "null",
+      "name": "DescriptionReport",
+      "path": "PGR Report",
+      "enabled": false,
+      "displayName": "PGR Report",
+      "orderNumber": 0,
+      "serviceCode": "PGRReports"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c4aa7d85-14c2-4756-a8f0-e645645d7394",
+    "uniqueIdentifier": "1937",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1937,
+      "url": "/ws-calculator/waterCalculator/_calculate",
+      "code": "null",
+      "name": "Calculate Water Bill",
+      "path": "",
+      "enabled": false,
+      "displayName": "Calculate Water Bill",
+      "orderNumber": 0,
+      "serviceCode": "ws-calculator"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c16bc4cb-7df6-4419-90c9-2981a6587726",
+    "uniqueIdentifier": "1993",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1993,
+      "url": "/egov-pdf/download/TL/tlreceipt",
+      "code": "null",
+      "name": "tlreceipt search",
+      "path": "",
+      "enabled": false,
+      "displayName": "tlreceipt search",
+      "orderNumber": 3,
+      "serviceCode": "egov-pdf"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c02938ff-97aa-4098-80b0-5441889b9f54",
+    "uniqueIdentifier": "1969",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1969,
+      "url": "/egov-searcher/locality/pt-services/_get",
+      "code": "null",
+      "name": "Locality searcher endpoint for PT Service",
+      "path": "",
+      "enabled": false,
+      "displayName": "PT locality searcher",
+      "orderNumber": 0,
+      "serviceCode": "egov-searcher"
+    },
+    "isActive": true
+  },
+  {
+    "id": "9f1e2e2f-e89c-417a-b7d2-9c28ff674d67",
+    "uniqueIdentifier": "1971",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1971,
+      "url": "url",
+      "code": "null",
+      "name": "Reopening Closed Period",
+      "path": "Finance.Period End Activities.Close Period",
+      "enabled": false,
+      "leftIcon": "editor:insert-chart",
+      "displayName": "Reopening Closed Period",
+      "orderNumber": 4,
+      "serviceCode": "FinanceMaster",
+      "parentModule": "",
+      "navigationURL": "services/EGF/closedperiod/search/reopen"
+    },
+    "isActive": true
+  },
+  {
+    "id": "59932f54-4814-4ff9-b73d-60158db17dd3",
+    "uniqueIdentifier": "253",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 253,
+      "url": "/egov-location/boundarys/getByBoundaryType",
+      "code": "null",
+      "name": "Get Boundary by Boundary Type",
+      "path": "Location.Get Boundary by Boundary Type",
+      "enabled": false,
+      "displayName": "Get Boundary by Boundary Type",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "e9dd1ea6-8705-4b25-82a4-ecb8b830ed17",
+    "uniqueIdentifier": "1934",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1934,
+      "url": "/egov-searcher/locality/fireNoc/_get",
+      "code": "null",
+      "name": "Locality searcher endpoint for PT",
+      "path": "",
+      "enabled": false,
+      "displayName": "FIRENOC locality searcher",
+      "orderNumber": 0,
+      "serviceCode": "egov-searcher"
+    },
+    "isActive": true
+  },
+  {
+    "id": "04e9e041-7de6-47b5-9c9f-3226035c4ae7",
+    "uniqueIdentifier": "2565",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2565,
+      "url": "digit-ui-card",
+      "code": "",
+      "name": "CS_COMMON_FILE_A_COMPLAINT",
+      "path": "",
+      "enabled": true,
+      "sidebar": "digit-ui-links",
+      "leftIcon": "PGRIcon",
+      "rightIcon": "",
+      "sidebarURL": "/digit-ui/citizen/pgr-home",
+      "displayName": "File a Complaint",
+      "orderNumber": 1,
+      "queryParams": "",
+      "serviceCode": "",
+      "parentModule": "PGR",
+      "navigationURL": "/digit-ui/citizen/pgr/create-complaint/complaint-type"
+    },
+    "isActive": true
+  },
+  {
+    "id": "bab4b970-3ae0-4299-a5ed-8ceb8cb3e4bb",
+    "uniqueIdentifier": "2156",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2156,
+      "url": "/egov-workflow-v2/egov-wf/escalate/_search",
+      "code": "null",
+      "name": "Workflow Escalation search",
+      "path": "",
+      "enabled": false,
+      "displayName": "Workflow Escalation search",
+      "orderNumber": 0,
+      "serviceCode": "egov-workflow-v2",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "f07d49f8-ba8a-40a6-8a26-b2d1f644404a",
+    "uniqueIdentifier": "698",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 698,
+      "url": "/user/profile/_update",
+      "code": "null",
+      "name": "Profile Update",
+      "path": "Administration.Profile Update",
+      "enabled": false,
+      "displayName": "Profile Update",
+      "orderNumber": 1,
+      "serviceCode": "ADMIN"
+    },
+    "isActive": true
+  },
+  {
+    "id": "9488ee6b-d652-47db-930f-03f3ae32425d",
+    "uniqueIdentifier": "798",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 798,
+      "url": "/egov-common-masters/departments/v1/_update",
+      "code": "null",
+      "name": "Update Department",
+      "path": "Administration.Department.Update Department",
+      "enabled": false,
+      "displayName": "Update Department",
+      "orderNumber": 2,
+      "serviceCode": "DEPT",
+      "parentModule": "273"
+    },
+    "isActive": true
+  },
+  {
+    "id": "745709ad-6f8a-4d1a-ad09-78f47e21626c",
+    "uniqueIdentifier": "2017",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2017,
+      "url": "/report/pgr/GROPerformanceReport/metadata/_get",
+      "code": "null",
+      "name": "PGR-GROPerformanceReport-Metadata",
+      "path": "PGR Report",
+      "enabled": false,
+      "displayName": "Rainmaker PGR report",
+      "orderNumber": 1,
+      "serviceCode": "PGRReports",
+      "parentModule": "147"
+    },
+    "isActive": true
+  },
+  {
+    "id": "f715960b-08bb-4835-bed7-8eedabc94604",
+    "uniqueIdentifier": "355",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 355,
+      "url": "/egov-common-masters/relationships/_search",
+      "code": "null",
+      "name": "SearchRelationship",
+      "path": "Employee Management.Employee Masters.SearchRelationship",
+      "enabled": false,
+      "displayName": "SearchRelationship",
+      "orderNumber": 0,
+      "serviceCode": "EIS Masters",
+      "parentModule": "71"
+    },
+    "isActive": true
+  },
+  {
+    "id": "903db35e-ff2e-4cb2-91c0-743085aa2c73",
+    "uniqueIdentifier": "2513",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2513,
+      "url": "/mdms-v2/v2/_search",
+      "code": "null",
+      "name": "MDMS v2 (search v2)",
+      "path": "",
+      "enabled": true,
+      "displayName": "MDMS v2",
+      "orderNumber": 1,
+      "serviceCode": "MDMS v2",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "f1d5e4ca-9e91-423b-9f60-e273508e8434",
+    "uniqueIdentifier": "1959",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1959,
+      "url": "url",
+      "code": "null",
+      "name": "Surrendered Cheque",
+      "path": "Finance.Reports.MIS Reports.Surrendered Cheque",
+      "enabled": false,
+      "leftIcon": "editor:insert-chart",
+      "displayName": "Surrendered Cheque",
+      "orderNumber": 6,
+      "serviceCode": "FinanceReport",
+      "parentModule": "",
+      "navigationURL": "services/EGF/report/cheque/surrendered/form"
+    },
+    "isActive": true
+  },
+  {
+    "id": "24ce2834-5a5e-4bad-9111-bc6614890f79",
+    "uniqueIdentifier": "1523",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1523,
+      "url": "/egov-location/location/v11/tenant/_search",
+      "code": "null",
+      "name": "Resolve Tenant from Lat/Lng",
+      "path": "Location.Search Tenant Resolve",
+      "enabled": false,
+      "displayName": "Tenant Search",
+      "orderNumber": 0,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "dd7c4695-a423-431b-9e41-6e5884d39788",
+    "uniqueIdentifier": "1970",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1970,
+      "url": "/dashboard-ingest/ingest/paymentsindex-v1/v2",
+      "code": "null",
+      "name": "Dashboard Payments-v1",
+      "path": "",
+      "enabled": false,
+      "displayName": "DSS",
+      "orderNumber": 0,
+      "serviceCode": "DSS",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "3d6013d8-91fe-4b72-b469-a2191961ffd9",
+    "uniqueIdentifier": "2085",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2085,
+      "url": "/egov-mdms-service/v1/_get",
+      "code": "null",
+      "name": "MDMS GET",
+      "path": "",
+      "enabled": false,
+      "displayName": "MDMS GET",
+      "orderNumber": 0,
+      "serviceCode": "MDMS GET",
+      "parentModule": "306"
+    },
+    "isActive": true
+  },
+  {
+    "id": "df773c85-d5b4-4cdc-a5c5-66f8c29ae1ce",
+    "uniqueIdentifier": "1943",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1943,
+      "url": "/property-services/assessment/_create",
+      "code": "null",
+      "name": "Create Assessment registry",
+      "path": "",
+      "enabled": false,
+      "displayName": "Create Assessment Registry",
+      "orderNumber": 1,
+      "serviceCode": "property-services"
+    },
+    "isActive": true
+  },
+  {
+    "id": "65a8e2c2-711f-4784-af6d-56b03f06038d",
+    "uniqueIdentifier": "1967",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1967,
+      "url": "/sw-calculator/sewerageCalculator/_estimate",
+      "code": "null",
+      "name": "Calculate Fee For Sewerage Application",
+      "path": "",
+      "enabled": false,
+      "displayName": "Fee Calculation For Sewerage Application",
+      "orderNumber": 0,
+      "serviceCode": "sw-calculator"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c67d3113-e1e0-4f57-b692-7f78a1cc81b6",
+    "uniqueIdentifier": "264",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 264,
+      "url": "/crosshierarchys/{code}",
+      "code": "null",
+      "name": "Get Cross Hierarchy By Code",
+      "path": "Location.Get Cross Hierarchy By Code",
+      "enabled": false,
+      "displayName": "Get Cross Hierarchy By Code",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "cd104cec-76ff-48d3-9285-7058d68cc168",
+    "uniqueIdentifier": "2023",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2023,
+      "url": "/sw-calculator/sewerageCalculator/_applyAdhocTax",
+      "code": "null",
+      "name": "Add adhoc tax to sewerage",
+      "path": "",
+      "enabled": false,
+      "displayName": "Add adhoc tax",
+      "orderNumber": 0,
+      "serviceCode": "sw-calculator"
+    },
+    "isActive": true
+  },
+  {
+    "id": "e1827d1b-d155-4ea1-a6a7-2605a0bd3a72",
+    "uniqueIdentifier": "2509",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2509,
+      "url": "/mdms-v2/schema/v1/_create",
+      "code": "null",
+      "name": "MDMS v2 create",
+      "path": "",
+      "enabled": false,
+      "displayName": "MDMS v2",
+      "orderNumber": 1,
+      "serviceCode": "MDMS v2",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "636bfb82-4310-432b-b3a2-4bd555aedaeb",
+    "uniqueIdentifier": "2026",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2026,
+      "url": "url",
+      "code": "null",
+      "name": "ULBReport",
+      "path": "Complaints.PGR Reports.ULBReport",
+      "enabled": false,
+      "leftIcon": "action:assignment",
+      "rightIcon": "",
+      "displayName": "ULB Report",
+      "orderNumber": 6,
+      "serviceCode": "PGR",
+      "parentModule": "pgr",
+      "navigationURL": "report/pgr/ULBReport"
+    },
+    "isActive": true
+  },
+  {
+    "id": "0cbbed48-3798-4550-9d82-a8afdb5e5927",
+    "uniqueIdentifier": "2028",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2028,
+      "url": "/collection-services/payments/PT/_workflow",
+      "code": "null",
+      "name": "PT Receipt Update",
+      "path": "",
+      "enabled": false,
+      "displayName": "PT Receipt Update",
+      "orderNumber": 1,
+      "serviceCode": "",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "521e7de6-a5fc-426c-aebc-ffcc24d1d11e",
+    "uniqueIdentifier": "2022",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2022,
+      "url": "/ws-calculator/waterCalculator/_applyAdhocTax",
+      "code": "null",
+      "name": "Add adhoc tax",
+      "path": "",
+      "enabled": false,
+      "displayName": "Add adhoc tax",
+      "orderNumber": 0,
+      "serviceCode": "ws-calculator"
+    },
+    "isActive": true
+  },
+  {
+    "id": "3caf2fac-b429-4715-a5af-e854eb998476",
+    "uniqueIdentifier": "1966",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1966,
+      "url": "/ws-calculator/waterCalculator/_estimate",
+      "code": "null",
+      "name": "Calculate Fee For Water Application",
+      "path": "",
+      "enabled": false,
+      "displayName": "Fee Calculation For Water Application",
+      "orderNumber": 0,
+      "serviceCode": "ws-calculator"
+    },
+    "isActive": true
+  },
+  {
+    "id": "6b2fd49e-33fe-4735-8bd5-899227a68b5a",
+    "uniqueIdentifier": "697",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 697,
+      "url": "/user/users/{id}/_updatenovalidate",
+      "code": "null",
+      "name": "UpdateUserWithoutValidation",
+      "path": "Administration.UpdateUserWithoutValidation",
+      "enabled": true,
+      "displayName": "UserRole Mapping",
+      "orderNumber": 1,
+      "serviceCode": "ADMIN"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c74b0317-2fe0-4568-a3d6-843dee6c3aa0",
+    "uniqueIdentifier": "207",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 207,
+      "url": "/egov-common-masters/departments/_search",
+      "code": "null",
+      "name": "CommonDepartmentsSearch",
+      "path": "Employee Management.Employee Masters.CommonDepartmentsSearch",
+      "enabled": false,
+      "displayName": "CommonDepartmentsSearch",
+      "orderNumber": 0,
+      "serviceCode": "EIS Masters",
+      "parentModule": "71"
+    },
+    "isActive": true
+  },
+  {
+    "id": "2b09994e-b145-4d0d-a323-fbce964d69af",
+    "uniqueIdentifier": "1925",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1925,
+      "url": "quickAction",
+      "code": "null",
+      "name": "CreateComplaint",
+      "path": "Complaints.CreateComplaint",
+      "enabled": false,
+      "leftIcon": "content:add",
+      "rightIcon": "",
+      "displayName": "File Complaint",
+      "orderNumber": 1,
+      "quickAction": false,
+      "serviceCode": "PGR",
+      "parentModule": "rainmaker-pgr",
+      "navigationURL": "/digit-ui/employee/pgr/complaint/create"
+    },
+    "isActive": true
+  },
+  {
+    "id": "0be2d63c-ed62-49ab-a80b-3ef59727b17e",
+    "uniqueIdentifier": "2001",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2001,
+      "url": "/noc-services/v1/noc/_create",
+      "code": "null",
+      "name": "NOC Create",
+      "path": "",
+      "enabled": false,
+      "displayName": "Create",
+      "orderNumber": 0,
+      "serviceCode": "NOC"
+    },
+    "isActive": true
+  },
+  {
+    "id": "47187666-5abf-4571-99e1-2720c4402d7d",
+    "uniqueIdentifier": "1950",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1950,
+      "url": "quickAction",
+      "name": "search BPA application",
+      "path": "Building Plan Approval.Search Application",
+      "enabled": false,
+      "leftIcon": "communication:business",
+      "tenantId": "pg",
+      "createdBy": null,
+      "rightIcon": "",
+      "createdDate": null,
+      "displayName": "Search Application",
+      "orderNumber": 1,
+      "queryParams": "",
+      "quickAction": false,
+      "serviceCode": "",
+      "parentModule": "",
+      "navigationURL": "egov-bpa/search",
+      "lastModifiedBy": null,
+      "lastModifiedDate": null
+    },
+    "isActive": true
+  },
+  {
+    "id": "c6f2650b-e603-4410-814b-ff29629376ca",
+    "uniqueIdentifier": "1530",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1530,
+      "url": "/localization/messages/v1/_update",
+      "code": "null",
+      "name": "LocalizationMessagesUpdate",
+      "path": "",
+      "enabled": false,
+      "displayName": "Localization Messages Update",
+      "orderNumber": 1,
+      "serviceCode": "filestore url",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "9f096acf-ead1-409d-b8a0-9bccff28fedf",
+    "uniqueIdentifier": "2527",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2527,
+      "url": "/mdms-v2/v2/_create/tenant.tenants",
+      "code": "null",
+      "name": "MDMS",
+      "path": "",
+      "enabled": false,
+      "displayName": "Create tenant tenants",
+      "orderNumber": 1,
+      "serviceCode": "MDMS",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "320ab494-0540-4e81-a4f5-0d1e33456e86",
+    "uniqueIdentifier": "724",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 724,
+      "url": "/access/v1/actions/_search",
+      "code": "null",
+      "name": "SearchActions",
+      "path": "Access Control.SearchActions",
+      "enabled": false,
+      "displayName": "Search Actions",
+      "orderNumber": 1,
+      "serviceCode": "AccessControl"
+    },
+    "isActive": true
+  },
+  {
+    "id": "bb0a5aeb-3085-4901-9577-aefc4e0f0845",
+    "uniqueIdentifier": "1529",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1529,
+      "url": "/localization/messages/v1/_create",
+      "code": "null",
+      "name": "LocalizationMessagesCreate",
+      "path": "",
+      "enabled": false,
+      "displayName": "Localization Messages Create",
+      "orderNumber": 1,
+      "serviceCode": "filestore url",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "caa842a2-dd80-4054-9678-6923e20fd043",
+    "uniqueIdentifier": "883",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 883,
+      "url": "/egov-location/crosshierarchys/_search",
+      "code": "null",
+      "name": "Search Cross Hierarchy",
+      "path": "Location.Search Cross Hierarchy",
+      "enabled": false,
+      "displayName": "Search Cross Hierarchys",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b0070317-f6ca-4df2-a542-b8312e4bc36a",
+    "uniqueIdentifier": "1779",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1779,
+      "url": "card",
+      "code": "",
+      "name": "rainmaker-common-hrms",
+      "path": "",
+      "enabled": false,
+      "leftIcon": "social:people",
+      "rightIcon": "",
+      "displayName": "HRMS",
+      "orderNumber": 2,
+      "queryParams": "",
+      "serviceCode": "",
+      "parentModule": "",
+      "navigationURL": "/digit-ui/employee/hrms/inbox"
+    },
+    "isActive": true
+  },
+  {
+    "id": "17d3ec0a-fba8-481f-a840-ad9ff6d8e963",
+    "uniqueIdentifier": "700",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 700,
+      "url": "/user/password/nologin/_update",
+      "code": "null",
+      "name": "UpdatePasswordForNonLoggedInUser",
+      "path": "Administration.UpdatePasswordForNonLoggedInUser",
+      "enabled": false,
+      "displayName": "UpdatePassword For NonLogged InUser",
+      "orderNumber": 1,
+      "serviceCode": "ADMIN"
+    },
+    "isActive": true
+  },
+  {
+    "id": "f3aaa887-bcef-402b-9df7-5701c1b620e8",
+    "uniqueIdentifier": "1975",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1975,
+      "url": "/egov-searcher/locality/bpa-services/_get",
+      "code": "null",
+      "name": "Locality searcher endpoint for BPA",
+      "path": "",
+      "enabled": false,
+      "displayName": "BPA locality searcher",
+      "orderNumber": 0,
+      "serviceCode": "egov-searcher"
+    },
+    "isActive": true
+  },
+  {
+    "id": "8a5dae03-be2e-44bc-bac4-f4926e36fe64",
+    "uniqueIdentifier": "1743",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1743,
+      "url": "/egov-workflow-v2/egov-wf/businessservice/_search",
+      "code": "null",
+      "name": "BusinessService Search",
+      "path": "",
+      "enabled": false,
+      "displayName": "BusinessService Search",
+      "orderNumber": 0,
+      "serviceCode": "egov-workflow-v2",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "9d64dcaa-53f2-43bc-8fc3-b64adc7e767a",
+    "uniqueIdentifier": "728",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 728,
+      "url": "/access/v1/role-actions/_create",
+      "code": "null",
+      "name": "CreateRoleActions",
+      "path": "Access Control.CreateRoleActions",
+      "enabled": false,
+      "displayName": "Create Role actions",
+      "orderNumber": 1,
+      "serviceCode": "AccessControl"
+    },
+    "isActive": true
+  },
+  {
+    "id": "53614128-4f6d-4930-bbee-98b0169f6ffc",
+    "uniqueIdentifier": "2550",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2550,
+      "url": "/im-services/v2/request/_search",
+      "code": "null",
+      "name": "",
+      "path": "",
+      "enabled": true,
+      "displayName": "Im Search",
+      "orderNumber": 1,
+      "serviceCode": "rainmaker-im",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "602ae525-b217-4569-afe6-b679a32805b7",
+    "uniqueIdentifier": "1834",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1834,
+      "url": "/pdf-service/v1/_create",
+      "code": "null",
+      "name": "Pdf Generator create",
+      "path": "",
+      "enabled": false,
+      "displayName": "Pdf Generator create",
+      "orderNumber": 1,
+      "serviceCode": "pdf-generator-create"
+    },
+    "isActive": true
+  },
+  {
+    "id": "686dddba-1f57-4cf1-b6e3-6cb8ff54a345",
+    "uniqueIdentifier": "977",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 977,
+      "url": "/egov-location/boundarytypes/{code}",
+      "code": "null",
+      "name": "Update BoundaryType",
+      "path": "Location.Update BoundaryType",
+      "enabled": false,
+      "displayName": "Update BoundaryType",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "034fae5d-b5d9-4c99-aa41-eaa418ba6852",
+    "uniqueIdentifier": "2558",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2558,
+      "url": "/inbox/v2/video/upload",
+      "code": "null",
+      "name": "Inbox Search for UI",
+      "path": "",
+      "enabled": false,
+      "displayName": "Inbox v2 video upload",
+      "orderNumber": 0,
+      "serviceCode": "inbox"
+    },
+    "isActive": true
+  },
+  {
+    "id": "7ca1ef50-2b18-48db-b302-fc0469f2af02",
+    "uniqueIdentifier": "2554",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2554,
+      "url": "url",
+      "code": "null",
+      "name": "New Ticket",
+      "path": "IM.New Ticket",
+      "enabled": true,
+      "leftIcon": "action:announcement",
+      "rightIcon": "",
+      "displayName": "New Ticket",
+      "orderNumber": 1,
+      "serviceCode": "PGR",
+      "parentModule": "rainmaker-pgr",
+      "navigationURL": "/digit-ui/employee/im/incident/create"
+    },
+    "isActive": true
+  },
+  {
+    "id": "57bb1e7c-fc7d-424d-9dbb-9433a4f0b3ca",
+    "uniqueIdentifier": "1519",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1519,
+      "url": "/filestore/v1/files/metadata",
+      "code": "null",
+      "name": "Uploaded File MetaData",
+      "path": "",
+      "enabled": false,
+      "displayName": "Uploaded File MetaData",
+      "orderNumber": 1,
+      "queryParams": null,
+      "serviceCode": "FILE_METADATA",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "f0d2bbb4-7739-45a1-a23c-49c0b9a3f893",
+    "uniqueIdentifier": "2516",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2516,
+      "url": "/mdms-v2/v2/_update/TradeLicense.Usagee",
+      "code": "null",
+      "name": "MDMS v2 update data2",
+      "path": "",
+      "enabled": false,
+      "displayName": "MDMS v2",
+      "orderNumber": 1,
+      "serviceCode": "MDMS v2",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "e6a57e09-1a6d-4df7-8c23-a179f99044bc",
+    "uniqueIdentifier": "1676",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1676,
+      "url": "/egov-common-masters/businessDetails/_search",
+      "code": "null",
+      "name": "businessDetails search",
+      "path": "",
+      "enabled": false,
+      "displayName": "",
+      "orderNumber": 0,
+      "serviceCode": "Collections",
+      "parentModule": "",
+      "navigationURL": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "03303d03-961a-48a1-af2d-6db11b7c662d",
+    "uniqueIdentifier": "1775",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1775,
+      "url": "card",
+      "code": "",
+      "name": "rainmaker-common-complaints",
+      "path": "",
+      "enabled": false,
+      "leftIcon": "action:announcement",
+      "rightIcon": "",
+      "displayName": "Complaints",
+      "orderNumber": 2,
+      "queryParams": "",
+      "serviceCode": "",
+      "parentModule": "",
+      "navigationURL": "/digit-ui/employee/pgr/inbox"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c9b41a02-79f7-4dcd-97a4-ae2273607e09",
+    "uniqueIdentifier": "947",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 947,
+      "url": "/egov-location/boundarys",
+      "code": "null",
+      "name": "Create Boundary",
+      "path": "Location.Create Boundary",
+      "enabled": false,
+      "displayName": "Create Boundary",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "fd74994f-cd45-45e4-8dfa-0b8a4585520c",
+    "uniqueIdentifier": "1964",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1964,
+      "url": "/dashboard-ingest/ingest/upload",
+      "code": "null",
+      "name": "Dashboard Static Upload",
+      "path": "",
+      "enabled": false,
+      "displayName": "DSS",
+      "orderNumber": 0,
+      "serviceCode": "DSS",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "d03be63b-f8a9-400a-9cc3-66c75799dbde",
+    "uniqueIdentifier": "1990",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1990,
+      "url": "/land-services/v1/land/_search",
+      "code": "null",
+      "name": "BPA-Land-Search",
+      "path": "",
+      "enabled": false,
+      "displayName": "Land Search",
+      "orderNumber": 0,
+      "serviceCode": "BPA"
+    },
+    "isActive": true
+  },
+  {
+    "id": "17a1185e-7dd6-4c43-afde-cfef45b6fce2",
+    "uniqueIdentifier": "1528",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1528,
+      "url": "/filestore/v1/files/url",
+      "code": "null",
+      "name": "FilestoreUrl",
+      "path": "",
+      "enabled": false,
+      "displayName": "Filestore Url",
+      "orderNumber": 1,
+      "serviceCode": "filestore url",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "20eb94a1-0d03-418c-afb5-d386a224e7e4",
+    "uniqueIdentifier": "1773",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1773,
+      "url": "url",
+      "code": "null",
+      "name": "HRMS",
+      "path": "HRMS.Search",
+      "enabled": false,
+      "leftIcon": "social:people",
+      "displayName": "Search Employee",
+      "orderNumber": 2,
+      "serviceCode": "HRMS",
+      "parentModule": "",
+      "navigationURL": "/digit-ui/employee/hrms/inbox"
+    },
+    "isActive": true
+  },
+  {
+    "id": "ca3c22f6-68c1-4f54-bcb7-22a7793a4810",
+    "uniqueIdentifier": "2025",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2025,
+      "url": "url",
+      "code": "null",
+      "name": "DescriptionReport",
+      "path": "Complaints.PGR Reports.DescriptionReport",
+      "enabled": false,
+      "leftIcon": "action:assignment",
+      "rightIcon": "",
+      "displayName": "Description Report",
+      "orderNumber": 6,
+      "serviceCode": "PGR",
+      "parentModule": "pgr",
+      "navigationURL": "report/pgr/DescriptionReport"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a93c87e4-1e6d-48c1-afc6-bf180a37177d",
+    "uniqueIdentifier": "693",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 693,
+      "url": "/otp/v1/_search",
+      "code": "null",
+      "name": "SearchOtp",
+      "path": "Otp.SearchOtp",
+      "enabled": false,
+      "displayName": "Search Otp",
+      "orderNumber": 1,
+      "serviceCode": "OTP",
+      "parentModule": "247"
+    },
+    "isActive": true
+  },
+  {
+    "id": "14d62b0b-7b03-40b3-b441-e51ab85c72af",
+    "uniqueIdentifier": "2561",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2561,
+      "url": "/boundary-service/boundary/_create",
+      "code": "null",
+      "name": "Create boundary entity",
+      "path": "",
+      "enabled": false,
+      "displayName": "Create boundary entity",
+      "orderNumber": 0,
+      "serviceCode": "boundary-hierarchy"
+    },
+    "isActive": true
+  },
+  {
+    "id": "d83e7400-f2db-4fe3-b810-78ebd83cd662",
+    "uniqueIdentifier": "1991",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1991,
+      "url": "/egov-pdf/download/PAYMENT/consolidatedreceipt",
+      "code": "null",
+      "name": "consolidatedreceipt search",
+      "path": "",
+      "enabled": false,
+      "displayName": "consolidatedreceipt search",
+      "orderNumber": 1,
+      "serviceCode": "egov-pdf"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b840cf2d-4f26-448a-a99b-19007d953e53",
+    "uniqueIdentifier": "1940",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1940,
+      "url": "/sw-services/swc/_search",
+      "code": "null",
+      "name": "Search Sewerage Connection",
+      "path": "",
+      "enabled": false,
+      "displayName": "Search Sewerage Connection",
+      "orderNumber": 0,
+      "serviceCode": "sw-services"
+    },
+    "isActive": true
+  },
+  {
+    "id": "9493cb22-6d28-4f4d-bbf6-d978c513b295",
+    "uniqueIdentifier": "2540",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2540,
+      "url": "/mdms-v2/v2/_update/ACCESSCONTROL-ROLES.rolesroles",
+      "code": "null",
+      "name": "MDMS",
+      "path": "",
+      "enabled": false,
+      "displayName": "Update ACCESSCONTROL-ROLES rolesroles",
+      "orderNumber": 1,
+      "serviceCode": "MDMS",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "08ce3210-7b47-4c92-b0d1-9ede53a93566",
+    "uniqueIdentifier": "1729",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1729,
+      "url": "/egov-workflow-v2/egov-wf/process/_transition",
+      "code": "null",
+      "name": "Workflow transition",
+      "path": "",
+      "enabled": false,
+      "displayName": "Workflow transition",
+      "orderNumber": 0,
+      "serviceCode": "egov-workflow-v2",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "f5271f91-0dba-4357-8636-1805730de037",
+    "uniqueIdentifier": "2551",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2551,
+      "url": "/im-services/v2/request/_count",
+      "code": "null",
+      "name": "Search IM Request",
+      "path": "",
+      "enabled": false,
+      "displayName": "Count IM Request",
+      "orderNumber": 0,
+      "serviceCode": "im-services",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "8931422e-5219-4af2-aadd-3f2a2f7113d1",
+    "uniqueIdentifier": "1942",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1942,
+      "url": "/egov-searcher/locality/BPAREG/_get",
+      "code": "null",
+      "name": "Locality searcher endpoint for BPA Reg",
+      "path": "",
+      "enabled": false,
+      "displayName": "BPA locality searcher",
+      "orderNumber": 0,
+      "serviceCode": "egov-searcher"
+    },
+    "isActive": true
+  },
+  {
+    "id": "df73e16b-b841-46fb-b1fe-4246a2d8133e",
+    "uniqueIdentifier": "2529",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2529,
+      "url": "url",
+      "code": "null",
+      "name": "MDMS",
+      "path": "9MDMS.ACCESSCONTROL-ACTIONS-TESTactions-test",
+      "enabled": false,
+      "leftIcon": "dynamic:ContractIcon",
+      "displayName": "Actions test",
+      "orderNumber": 1,
+      "serviceCode": "MDMS",
+      "parentModule": "",
+      "navigationURL": "/workbench-ui/employee/workbench/mdms-search-v2?moduleName=ACCESSCONTROL-ACTIONS-TEST&masterName=actions-test"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a9a0d809-1ef5-44a2-b208-9ae8a7b947a8",
+    "uniqueIdentifier": "1531",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1531,
+      "url": "/localization/messages/v1/_search",
+      "code": "null",
+      "name": "LocalizationMessagesSearch",
+      "path": "",
+      "enabled": false,
+      "displayName": "Localization Messages Search",
+      "orderNumber": 1,
+      "serviceCode": "filestore url",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "f37301c5-8ad4-4cd5-86f0-82f6e130ede8",
+    "uniqueIdentifier": "1933",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1933,
+      "url": "/egov-searcher/locality/tl-services/_get",
+      "code": "null",
+      "name": "Locality searcher endpoint for TL",
+      "path": "",
+      "enabled": false,
+      "displayName": "TL locality searcher",
+      "orderNumber": 0,
+      "serviceCode": "egov-searcher"
+    },
+    "isActive": true
+  },
+  {
+    "id": "87b4bda5-b620-4508-9eaa-5ca8c33c6c29",
+    "uniqueIdentifier": "1980",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1980,
+      "url": "url",
+      "code": "",
+      "name": "rainmaker-localization-screen",
+      "path": "Localization",
+      "enabled": false,
+      "leftIcon": "places:business-center",
+      "rightIcon": "",
+      "displayName": "Localization",
+      "orderNumber": 5,
+      "queryParams": "",
+      "serviceCode": "",
+      "parentModule": "",
+      "navigationURL": "integration/ui-localisation/localization"
+    },
+    "isActive": true
+  },
+  {
+    "id": "7230119a-7e8b-470a-8621-96e9b913ad3d",
+    "uniqueIdentifier": "1983",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1983,
+      "url": "url",
+      "code": "null",
+      "name": "Remittance Pending Report",
+      "path": "Finance.Reports.Revenue Reports.Remittance Pending Report",
+      "enabled": false,
+      "leftIcon": "editor:insert-chart",
+      "displayName": "Remittance Pending Report",
+      "orderNumber": 6,
+      "serviceCode": "FinanceReport",
+      "parentModule": "",
+      "navigationURL": "services/EGF/report/remittance/pending/form"
+    },
+    "isActive": true
+  },
+  {
+    "id": "ebeafffc-ea7f-4ee8-98ca-07ac9f8691af",
+    "uniqueIdentifier": "2016",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2016,
+      "url": "/report/pgr/LMEPerformanceReport/metadata/_get",
+      "code": "null",
+      "name": "PGR-LMEPerformanceReport-Metadata",
+      "path": "PGR Report",
+      "enabled": false,
+      "displayName": "Rainmaker PGR report",
+      "orderNumber": 1,
+      "serviceCode": "PGRReports",
+      "parentModule": "147"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b76bfe1d-ab14-4462-973b-c44d4bd78c2b",
+    "uniqueIdentifier": "694",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 694,
+      "url": "/user/citizen/_create",
+      "code": "null",
+      "name": "Create Citizen",
+      "path": "Administration.Create Citizen",
+      "enabled": false,
+      "displayName": "Create Citizen",
+      "orderNumber": 1,
+      "serviceCode": "ADMIN"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a9c9d484-9d52-409f-86f9-52e486008e29",
+    "uniqueIdentifier": "797",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 797,
+      "url": "/egov-common-masters/departments/v1/_search",
+      "code": "null",
+      "name": "View Department",
+      "path": "Administration.Department.View Department",
+      "enabled": true,
+      "displayName": "View Department",
+      "orderNumber": 3,
+      "serviceCode": "DEPT",
+      "parentModule": "273"
+    },
+    "isActive": true
+  },
+  {
+    "id": "92eff0a1-6e70-45f2-8df3-efa43abd6906",
+    "uniqueIdentifier": "2528",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2528,
+      "url": "/mdms-v2/v2/_update/tenant.tenants",
+      "code": "null",
+      "name": "MDMS",
+      "path": "",
+      "enabled": false,
+      "displayName": "Update tenant tenants",
+      "orderNumber": 1,
+      "serviceCode": "MDMS",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "65273e5d-fc42-4ac6-9163-7b7d0e9a9d3b",
+    "uniqueIdentifier": "2020",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2020,
+      "url": "/report/pgr/LMEPerformanceReport/_get",
+      "code": "null",
+      "name": "LMEPerformanceReport",
+      "path": "PGR Report",
+      "enabled": false,
+      "displayName": "PGR Report",
+      "orderNumber": 0,
+      "serviceCode": "PGRReports"
+    },
+    "isActive": true
+  },
+  {
+    "id": "7bfe5a69-e741-42a1-9675-c8a9d5f99d7a",
+    "uniqueIdentifier": "1928",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1928,
+      "url": "quickAction",
+      "code": "",
+      "name": "rainmaker-common-tradelicence",
+      "path": "",
+      "enabled": false,
+      "leftIcon": "places:business-center",
+      "rightIcon": "",
+      "displayName": "Search TL",
+      "orderNumber": 2,
+      "queryParams": "",
+      "serviceCode": "",
+      "parentModule": "",
+      "navigationURL": "/digit-ui/employee/tl/inbox"
+    },
+    "isActive": true
+  },
+  {
+    "id": "74f27725-960c-49fe-b3b1-90c026bf8324",
+    "uniqueIdentifier": "729",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 729,
+      "url": "/access/v1/roles/_search",
+      "code": "null",
+      "name": "SearchRoles",
+      "path": "Access Control.SearchRoles",
+      "enabled": false,
+      "displayName": "Search Roles",
+      "orderNumber": 1,
+      "serviceCode": "AccessControl"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b4906920-9831-4cf9-9315-37af665786c3",
+    "uniqueIdentifier": "1944",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1944,
+      "url": "/property-services/assessment/_update",
+      "code": "null",
+      "name": "Update Assessment registry",
+      "path": "",
+      "enabled": false,
+      "displayName": "Update Assessment Registry",
+      "orderNumber": 1,
+      "serviceCode": "property-services"
+    },
+    "isActive": true
+  },
+  {
+    "id": "7c65cd63-38e6-4156-8f7f-92f88e6e2177",
+    "uniqueIdentifier": "1954",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1954,
+      "url": "/pt-calculator-v2/billingslab/mutation/_create",
+      "code": "null",
+      "name": "MutationBillingSlabCreate",
+      "path": "",
+      "enabled": false,
+      "displayName": "Draft Search",
+      "orderNumber": 1,
+      "serviceCode": "pt-calculator-v2",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "415a7121-f43c-4476-aa56-d001329d3ab8",
+    "uniqueIdentifier": "1989",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1989,
+      "url": "/land-services/v1/land/_update",
+      "code": "null",
+      "name": "BPA-Land-Update",
+      "path": "",
+      "enabled": false,
+      "displayName": "Land Update",
+      "orderNumber": 0,
+      "serviceCode": "BPA"
+    },
+    "isActive": true
+  },
+  {
+    "id": "2425ac01-5761-4a89-aa90-439c9eed5627",
+    "uniqueIdentifier": "2002",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2002,
+      "url": "/noc-services/v1/noc/_search",
+      "code": "null",
+      "name": "NOC Search",
+      "path": "",
+      "enabled": false,
+      "displayName": "Search",
+      "orderNumber": 0,
+      "serviceCode": "NOC"
+    },
+    "isActive": true
+  },
+  {
+    "id": "1fa7ae7a-391f-49d0-9724-dfbc2059c5a2",
+    "uniqueIdentifier": "1936",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1936,
+      "url": "/ws-calculator/meterConnection/_search",
+      "code": "null",
+      "name": "Search Meter Reading",
+      "path": "",
+      "enabled": false,
+      "displayName": "Search Meter Reading",
+      "orderNumber": 0,
+      "serviceCode": "ws-calculator"
+    },
+    "isActive": true
+  },
+  {
+    "id": "f9e56e8a-fe7b-4309-bd29-15dbe682ddf2",
+    "uniqueIdentifier": "2533",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2533,
+      "url": "/mdms-v2/v2/_create/ACCESSCONTROL-ROLES.roles",
+      "code": "null",
+      "name": "MDMS",
+      "path": "",
+      "enabled": false,
+      "displayName": "Create ACCESSCONTROL-ROLES roles",
+      "orderNumber": 1,
+      "serviceCode": "MDMS",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "e3084be4-fca5-41ec-8747-54c0fca06310",
+    "uniqueIdentifier": "2031",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2031,
+      "url": "card",
+      "code": "",
+      "name": "ReceiptCancellation",
+      "path": "receipts",
+      "enabled": false,
+      "leftIcon": "action:receipt",
+      "rightIcon": "",
+      "displayName": "ReceiptCancellation",
+      "orderNumber": 25,
+      "queryParams": "",
+      "serviceCode": "",
+      "parentModule": "",
+      "navigationURL": "receipts/search"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b32ec22b-2bf8-49ec-a211-19e2a09cdbc7",
+    "uniqueIdentifier": "1741",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1741,
+      "url": "/egov-workflow-v2/egov-wf/businessservice/_create",
+      "code": "null",
+      "name": "BusinessService Create",
+      "path": "",
+      "enabled": false,
+      "displayName": "BusinessService Create",
+      "orderNumber": 0,
+      "serviceCode": "egov-workflow-v2",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "a2b60f56-cf59-4ab2-99e0-96812e9393de",
+    "uniqueIdentifier": "1941",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1941,
+      "url": "/sw-calculator/sewerageCalculator/_calculate",
+      "code": "null",
+      "name": "Sewerage Calculation",
+      "path": "",
+      "enabled": false,
+      "displayName": "Sewerage Calculation",
+      "orderNumber": 0,
+      "serviceCode": "sw-calculator"
+    },
+    "isActive": true
+  },
+  {
+    "id": "7d6ea5e9-d021-4801-bb8c-e05bc0ac04e4",
+    "uniqueIdentifier": "1978",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1978,
+      "url": "/property-services/property/_migration",
+      "code": "null",
+      "name": "Migrate Property v1 to v2",
+      "path": "",
+      "enabled": false,
+      "displayName": "Migrate Property v1 to v2",
+      "orderNumber": 5,
+      "serviceCode": "property-services"
+    },
+    "isActive": true
+  },
+  {
+    "id": "fa2257f0-bf0e-42ff-8fa1-685039883b8b",
+    "uniqueIdentifier": "2559",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2559,
+      "url": "/boundary-service/boundary-hierarchy-definition/_create",
+      "code": "null",
+      "name": "Create boundary hierarchy",
+      "path": "",
+      "enabled": false,
+      "displayName": "Create boundary hierarchy",
+      "orderNumber": 0,
+      "serviceCode": "boundary-hierarchy"
+    },
+    "isActive": true
+  },
+  {
+    "id": "bd9c5144-53e4-40f1-b3ef-19f35ed93b64",
+    "uniqueIdentifier": "731",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 731,
+      "url": "/access/v1/roles/_update",
+      "code": "null",
+      "name": "updateRoles",
+      "path": "Access Control.updateRoles",
+      "enabled": false,
+      "displayName": "Update Roles",
+      "orderNumber": 1,
+      "serviceCode": "AccessControl"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c5c208e4-7d31-432f-9cfc-caef6ad99dd7",
+    "uniqueIdentifier": "2014",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2014,
+      "url": "/report/pgr/DescriptionReport/metadata/_get",
+      "code": "null",
+      "name": "PGR-DescriptionReport-Metadata",
+      "path": "PGR Report",
+      "enabled": false,
+      "displayName": "Rainmaker PGR report",
+      "orderNumber": 1,
+      "serviceCode": "PGRReports",
+      "parentModule": "147"
+    },
+    "isActive": true
+  },
+  {
+    "id": "4965e68b-14d0-4967-a9db-a222890719f7",
+    "uniqueIdentifier": "2560",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2560,
+      "url": "/boundary-service/boundary-hierarchy-definition/_search",
+      "code": "null",
+      "name": "Search boundary hierarchy",
+      "path": "",
+      "enabled": false,
+      "displayName": "Search boundary hierarchy",
+      "orderNumber": 0,
+      "serviceCode": "boundary-hierarchy"
+    },
+    "isActive": true
+  },
+  {
+    "id": "883b1d2a-a5b5-4b8c-b1fd-61ba55137072",
+    "uniqueIdentifier": "1968",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1968,
+      "url": "/egov-searcher/locality/PT/_get",
+      "code": "null",
+      "name": "Locality searcher endpoint for PT",
+      "path": "",
+      "enabled": false,
+      "displayName": "PT locality searcher",
+      "orderNumber": 0,
+      "serviceCode": "egov-searcher"
+    },
+    "isActive": true
+  },
+  {
+    "id": "dd5b3f8d-0ae2-4aef-b4ff-4db454a09745",
+    "uniqueIdentifier": "2029",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2029,
+      "url": "/collection-services/payments/PT/_search",
+      "code": "null",
+      "name": "PT Payment search",
+      "path": "",
+      "enabled": false,
+      "displayName": "PT Payment search",
+      "orderNumber": 1,
+      "serviceCode": "",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "ceef10ea-4f9e-4e9d-883e-0aad2d1b2eea",
+    "uniqueIdentifier": "1901",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1901,
+      "url": "/ws-services/wc/_update",
+      "code": "null",
+      "name": "Update Water Connection",
+      "path": "",
+      "enabled": false,
+      "displayName": "Update Water COnnection",
+      "orderNumber": 0,
+      "serviceCode": "ws-services"
+    },
+    "isActive": true
+  },
+  {
+    "id": "940b4942-5438-4885-aa1f-6ab98670243c",
+    "uniqueIdentifier": "2007",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2007,
+      "url": "/pgr-services/v2/request/_update",
+      "code": "null",
+      "name": "Update PGR Request",
+      "path": "",
+      "enabled": false,
+      "displayName": "Update PGR Request",
+      "orderNumber": 0,
+      "serviceCode": "pgr-services",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "0f71ef42-7c47-4f1d-9e61-bedb23d88005",
+    "uniqueIdentifier": "1935",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1935,
+      "url": "/ws-calculator/meterConnection/_create",
+      "code": "null",
+      "name": "Enter Meter Reading",
+      "path": "",
+      "enabled": false,
+      "displayName": "Enter Meter Reading",
+      "orderNumber": 0,
+      "serviceCode": "ws-calculator"
+    },
+    "isActive": true
+  },
+  {
+    "id": "e5547d20-c5f8-4bee-894b-dcf4e25b3147",
+    "uniqueIdentifier": "353",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 353,
+      "url": "/egov-common-masters/genders/_search",
+      "code": "null",
+      "name": "SearchGender",
+      "path": "Employee Management.Employee Masters.SearchGender",
+      "enabled": false,
+      "displayName": "SearchGender",
+      "orderNumber": 0,
+      "serviceCode": "EIS Masters",
+      "parentModule": "71"
+    },
+    "isActive": true
+  },
+  {
+    "id": "59f204e7-d0b1-4e44-b0aa-c42d94b8138a",
+    "uniqueIdentifier": "2557",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2557,
+      "url": "/inbox/v2/_search",
+      "code": "null",
+      "name": "Inbox Search for UI",
+      "path": "",
+      "enabled": true,
+      "displayName": "Inbox v2 Search",
+      "orderNumber": 0,
+      "serviceCode": "inbox"
+    },
+    "isActive": true
+  },
+  {
+    "id": "4e206a36-84ae-4f4a-a384-3402f920a3cf",
+    "uniqueIdentifier": "1948",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1948,
+      "url": "/dashboard-analytics/dashboard/getDashboardConfig/overview",
+      "code": "null",
+      "name": "DSS Dashboard Config Overview",
+      "path": "",
+      "enabled": false,
+      "displayName": "DSS",
+      "orderNumber": 0,
+      "serviceCode": "DSS",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "529bc9f9-1f72-4b17-a8cf-2412995c6352",
+    "uniqueIdentifier": "948",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 948,
+      "url": "/egov-location/hierarchytypes",
+      "code": "null",
+      "name": "Create HierarchyType",
+      "path": "Location.Create HierarchyType",
+      "enabled": false,
+      "displayName": "Create HierarchyType",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "70dbfe27-7e45-4589-995a-0a19cedcc972",
+    "uniqueIdentifier": "582",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 582,
+      "url": "/egov-common-masters/categories/_search",
+      "code": "null",
+      "name": "SearchCategories",
+      "path": "Employee Management.Employee Masters.Category.SearchCategories",
+      "enabled": false,
+      "displayName": "Search Categories",
+      "orderNumber": 0,
+      "serviceCode": "Category"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c85c242e-78d3-44a2-a2d0-9b32be25e414",
+    "uniqueIdentifier": "1700",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1700,
+      "url": "/user/users/_updatenovalidate",
+      "code": "null",
+      "name": "updateUsernovalidate",
+      "path": "",
+      "enabled": false,
+      "displayName": "Update User novalidate",
+      "orderNumber": 1,
+      "serviceCode": "ADMIN"
+    },
+    "isActive": true
+  },
+  {
+    "id": "07e12c76-ebcd-4c09-a9ba-842968c7520d",
+    "uniqueIdentifier": "1900",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1900,
+      "url": "/ws-services/wc/_search",
+      "code": "null",
+      "name": "Search Water Connection",
+      "path": "",
+      "enabled": false,
+      "displayName": "Search Water COnnection",
+      "orderNumber": 0,
+      "serviceCode": "ws-services"
+    },
+    "isActive": true
+  },
+  {
+    "id": "5f69ffd1-6f87-464b-a745-0e8ef2c6a427",
+    "uniqueIdentifier": "1557",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1557,
+      "url": "url",
+      "code": "null",
+      "name": "OpenComplaints",
+      "path": "Complaints.MyComplaints",
+      "enabled": false,
+      "leftIcon": "action:announcement",
+      "rightIcon": "",
+      "displayName": "Open Complaints",
+      "orderNumber": 1,
+      "serviceCode": "PGR",
+      "parentModule": "rainmaker-pgr",
+      "navigationURL": "/digit-ui/employee/pgr/inbox"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b07c3632-c171-40da-a9e3-b7d0c36c5c1b",
+    "uniqueIdentifier": "2535",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2535,
+      "url": "url",
+      "code": "null",
+      "name": "MDMS",
+      "path": "9MDMS.ACCESSCONTROL-ROLEACTIONSroleactions",
+      "enabled": false,
+      "leftIcon": "dynamic:ContractIcon",
+      "displayName": "Roleactions",
+      "orderNumber": 1,
+      "serviceCode": "MDMS",
+      "parentModule": "",
+      "navigationURL": "/workbench-ui/employee/workbench/mdms-search-v2?moduleName=ACCESSCONTROL-ROLEACTIONS&masterName=roleactions"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a4727aaa-4df8-491c-a293-0b270e693652",
+    "uniqueIdentifier": "2564",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2564,
+      "url": "/boundary-service/boundary-relationships/_search",
+      "code": "null",
+      "name": "Search boundary relationship",
+      "path": "",
+      "enabled": false,
+      "displayName": "Search boundary relationship",
+      "orderNumber": 0,
+      "serviceCode": "boundary-hierarchy"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c248e03d-95c5-46b8-81c6-ebc8b18b3770",
+    "uniqueIdentifier": "1992",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1992,
+      "url": "/egov-pdf/download/BILL/consolidatedbill",
+      "code": "null",
+      "name": "consolidatedbill search",
+      "path": "",
+      "enabled": false,
+      "displayName": "consolidatedbill search",
+      "orderNumber": 2,
+      "serviceCode": "egov-pdf"
+    },
+    "isActive": true
+  },
+  {
+    "id": "23c91672-81a2-45de-bfd8-47cadc450c59",
+    "uniqueIdentifier": "1977",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1977,
+      "url": "/dashboard-ingest/ingest/migrate/paymentsindex-v1/v2",
+      "code": "null",
+      "name": "Dashboard Payments-v1",
+      "path": "",
+      "enabled": false,
+      "displayName": "DSS",
+      "orderNumber": 0,
+      "serviceCode": "DSS",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "efc138be-c9a3-4d9d-9377-8751cd1fd2d2",
+    "uniqueIdentifier": "1734",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1734,
+      "url": "/localization/messages/v1/_upsert",
+      "code": "null",
+      "name": "LocalizationMessagesUpsert",
+      "path": "",
+      "enabled": false,
+      "displayName": "Localization Messages Upsert",
+      "orderNumber": 1,
+      "serviceCode": "filestore url",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "c133ef00-a7ec-486f-9ddd-3182b62e8f6f",
+    "uniqueIdentifier": "954",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 954,
+      "url": "/egov-mdms-service/v1/_search",
+      "code": "null",
+      "name": "MDMS Search",
+      "path": "",
+      "enabled": false,
+      "displayName": "MDMS Search",
+      "orderNumber": 0,
+      "serviceCode": "MDMS Search",
+      "parentModule": "306"
+    },
+    "isActive": true
+  },
+  {
+    "id": "1bdd66c7-3906-4e8e-ac5c-daabb38954af",
+    "uniqueIdentifier": "2536",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2536,
+      "url": "/mdms-v2/v2/_create/ACCESSCONTROL-ROLEACTIONS.roleactions",
+      "code": "null",
+      "name": "MDMS",
+      "path": "",
+      "enabled": false,
+      "displayName": "Create ACCESSCONTROL-ROLEACTIONS roleactions",
+      "orderNumber": 1,
+      "serviceCode": "MDMS",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "58c538ee-deec-4376-9f12-4cf7a0d71e36",
+    "uniqueIdentifier": "2003",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2003,
+      "url": "/noc-services/v1/noc/_update",
+      "code": "null",
+      "name": "NOC Update",
+      "path": "",
+      "enabled": false,
+      "displayName": "Update",
+      "orderNumber": 0,
+      "serviceCode": "NOC"
+    },
+    "isActive": true
+  },
+  {
+    "id": "6818cd24-d850-456c-af64-b92f1aeb5af6",
+    "uniqueIdentifier": "2567",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2567,
+      "url": "/egov-user-event/v1/events/_search",
+      "code": "null",
+      "name": "mSeva Event Search",
+      "path": "",
+      "enabled": false,
+      "displayName": "mSeva Event Notification",
+      "orderNumber": 1,
+      "serviceCode": "msea-event-notification"
+    },
+    "isActive": true
+  },
+  {
+    "id": "e8b157f7-9054-439a-82d2-0e3c10182b08",
+    "uniqueIdentifier": "692",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 692,
+      "url": "/otp/v1/_validate",
+      "code": "null",
+      "name": "ValidateOtp",
+      "path": "Otp.ValidateOtp",
+      "enabled": false,
+      "displayName": "Validate Otp",
+      "orderNumber": 1,
+      "serviceCode": "OTP",
+      "parentModule": "247"
+    },
+    "isActive": true
+  },
+  {
+    "id": "0b938764-85ee-4815-b9fe-0c4c28cb9695",
+    "uniqueIdentifier": "1555",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1555,
+      "url": "url",
+      "code": "null",
+      "name": "AllComplaints",
+      "path": "AllComplaints",
+      "enabled": false,
+      "leftIcon": "custom:open-complaints",
+      "rightIcon": "",
+      "displayName": "All Complaints",
+      "orderNumber": 1,
+      "serviceCode": "PGR",
+      "parentModule": "rainmaker-pgr",
+      "navigationURL": "/digit-ui/employee/pgr/inbox"
+    },
+    "isActive": true
+  },
+  {
+    "id": "ebba2d35-3e0d-4416-bff5-d969adf97ed4",
+    "uniqueIdentifier": "1805",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1805,
+      "url": "url",
+      "code": "null",
+      "name": "Complaints",
+      "path": "Complaints",
+      "enabled": false,
+      "leftIcon": "custom:account-alert",
+      "rightIcon": "",
+      "displayName": "Complaints",
+      "orderNumber": 1,
+      "serviceCode": "PGR",
+      "parentModule": "rainmaker-pgr",
+      "navigationURL": "/digit-ui/citizen/pgr/complaints"
+    },
+    "isActive": true
+  },
+  {
+    "id": "43e0afe4-edae-4675-8da3-6363022018e8",
+    "uniqueIdentifier": "257",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 257,
+      "url": "/egov-location/boundarytypes",
+      "code": "null",
+      "name": "Get Boundary Type",
+      "path": "Location.Get Boundary Type",
+      "enabled": false,
+      "displayName": "Get Boundary Type",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "5bed7d44-af42-42f9-afda-03fa40f525ef",
+    "uniqueIdentifier": "2532",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2532,
+      "url": "url",
+      "code": "null",
+      "name": "MDMS",
+      "path": "9MDMS.ACCESSCONTROL-ROLESroles",
+      "enabled": false,
+      "leftIcon": "dynamic:ContractIcon",
+      "displayName": "Roles",
+      "orderNumber": 1,
+      "serviceCode": "MDMS",
+      "parentModule": "",
+      "navigationURL": "/workbench-ui/employee/workbench/mdms-search-v2?moduleName=ACCESSCONTROL-ROLES&masterName=roles"
+    },
+    "isActive": true
+  },
+  {
+    "id": "2bb6e961-8d94-437f-98f9-25846b3bcd58",
+    "uniqueIdentifier": "726",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 726,
+      "url": "/access/v1/actions/_create",
+      "code": "null",
+      "name": "CreateActions",
+      "path": "Access Control.CreateActions",
+      "enabled": false,
+      "displayName": "Create Action",
+      "orderNumber": 1,
+      "serviceCode": "AccessControl"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b5d19e33-691b-4101-9865-a2a262909923",
+    "uniqueIdentifier": "1690",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1690,
+      "url": "url",
+      "code": "null",
+      "name": "TradeLicenseSearch",
+      "path": "TradeLicense.Search",
+      "enabled": false,
+      "leftIcon": "places:business-center",
+      "displayName": "Search",
+      "orderNumber": 13,
+      "serviceCode": "TradeLicense",
+      "parentModule": "",
+      "navigationURL": "/digit-ui/employee/tl/inbox"
+    },
+    "isActive": true
+  },
+  {
+    "id": "f1bea5ab-c516-4830-89da-69d215c7402c",
+    "uniqueIdentifier": "623",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 623,
+      "url": "/egov-idgen/id/_generate",
+      "code": "null",
+      "name": "GenerateNumber",
+      "path": "Administration.GenerateNumber",
+      "enabled": false,
+      "displayName": "Generate Number",
+      "orderNumber": 1,
+      "serviceCode": "ADMIN"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b7e6b56b-75a4-4a91-9ae4-9832c94713c8",
+    "uniqueIdentifier": "789",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 789,
+      "url": "/egov-common-masters/businessDetails/_getBusinessTypes",
+      "code": "null",
+      "name": "GetBusinessTypes",
+      "path": "Collection.Collection Masters.GetBusinessTypes",
+      "enabled": false,
+      "leftIcon": "editor:collections",
+      "displayName": "Business Types",
+      "orderNumber": 1,
+      "serviceCode": "COLLECTION-MASTERS"
+    },
+    "isActive": true
+  },
+  {
+    "id": "dc061e5f-c867-47ac-b8c6-d22881f371e1",
+    "uniqueIdentifier": "1984",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1984,
+      "url": "/egov-searcher/locality/sw-services/_get",
+      "code": "null",
+      "name": "Locality searcher endpoint for SW",
+      "path": "",
+      "enabled": false,
+      "displayName": "SW-Service locality searcher",
+      "orderNumber": 0,
+      "serviceCode": "egov-searcher"
+    },
+    "isActive": true
+  },
+  {
+    "id": "4e0ccf58-f67f-485a-bb41-9f0265f7fa82",
+    "uniqueIdentifier": "979",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 979,
+      "url": "/egov-location/hierarchytypes/{code}",
+      "code": "null",
+      "name": "Update HierarchyType",
+      "path": "Location.Update HierarchyType",
+      "enabled": false,
+      "displayName": "Update HierarchyType",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "6ac05ba6-506c-47f6-8bda-fe11058188bd",
+    "uniqueIdentifier": "2530",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2530,
+      "url": "/mdms-v2/v2/_create/ACCESSCONTROL-ACTIONS-TEST.actions-test",
+      "code": "null",
+      "name": "MDMS",
+      "path": "",
+      "enabled": false,
+      "displayName": "Create ACCESSCONTROL-ACTIONS-TEST actions-test",
+      "orderNumber": 1,
+      "serviceCode": "MDMS",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "b22fad07-e173-4761-b86a-5df8ef7f70ce",
+    "uniqueIdentifier": "2006",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2006,
+      "url": "/pgr-services/v2/request/_create",
+      "code": "null",
+      "name": "Create PGR Request",
+      "path": "",
+      "enabled": false,
+      "displayName": "Create PGR Request",
+      "orderNumber": 0,
+      "serviceCode": "pgr-services",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "d81120a2-e4db-44bd-8734-f321c426e274",
+    "uniqueIdentifier": "1923",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1923,
+      "url": "url",
+      "code": "null",
+      "name": "Dashboard PGR",
+      "path": "Dashboard.PGR",
+      "enabled": false,
+      "leftIcon": "places:business-center",
+      "rightIcon": "",
+      "displayName": "PGR",
+      "orderNumber": 6,
+      "serviceCode": "DSS",
+      "parentModule": "dss-dashboard",
+      "navigationURL": "integration/dss/pgr"
+    },
+    "isActive": true
+  },
+  {
+    "id": "70d81d62-2118-4fcc-9807-528b0da8a951",
+    "uniqueIdentifier": "2033",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2033,
+      "url": "/collection-services/payments/PT.MUTATION/_search",
+      "code": "null",
+      "name": "PT Payment search",
+      "path": "",
+      "enabled": false,
+      "displayName": "PT Payment search",
+      "orderNumber": 1,
+      "serviceCode": "",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "e068e2dd-d096-4b2b-a04e-a384e9925fad",
+    "uniqueIdentifier": "2035",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2035,
+      "url": "/collection-services/payments/FIRENOC/_search",
+      "code": "null",
+      "name": "FIRENOC Payment search",
+      "path": "",
+      "enabled": false,
+      "displayName": "FIRENOC Payment search",
+      "orderNumber": 1,
+      "serviceCode": "",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "c7d2d2ba-7bac-472b-bc7f-ee22a5bec903",
+    "uniqueIdentifier": "2562",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2562,
+      "url": "/boundary-service/boundary/_search",
+      "code": "null",
+      "name": "Search boundary entity",
+      "path": "",
+      "enabled": false,
+      "displayName": "Search boundary entity",
+      "orderNumber": 0,
+      "serviceCode": "boundary-hierarchy"
+    },
+    "isActive": true
+  },
+  {
+    "id": "0d8ecdb3-a289-4bf0-92d1-c6342400dbbc",
+    "uniqueIdentifier": "1960",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1960,
+      "url": "/egov-searcher/bill-genie/waterbills/_get",
+      "code": "null",
+      "name": "Search Water Bill",
+      "path": "",
+      "enabled": false,
+      "displayName": "Search Water Bill",
+      "orderNumber": 1,
+      "serviceCode": "Searcher"
+    },
+    "isActive": true
+  },
+  {
+    "id": "e1c22ca8-b660-478a-aed6-20df53723a31",
+    "uniqueIdentifier": "873",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 873,
+      "url": "/egov-location/boundarytypes/_search",
+      "code": "null",
+      "name": "SearchBoundaryType",
+      "path": "Location.SearchBoundaryType",
+      "enabled": false,
+      "displayName": "Search BoundaryType",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "1d91ec5d-b6d0-40d5-8907-e4c29db11dc0",
+    "uniqueIdentifier": "795",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 795,
+      "url": "/egov-common-masters/departments/v1/_create",
+      "code": "null",
+      "name": "Create Department",
+      "path": "Administration.Department.Create Department",
+      "enabled": true,
+      "displayName": "Create Department",
+      "orderNumber": 1,
+      "serviceCode": "DEPT",
+      "parentModule": "273"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a3fb1b67-ba82-4e9f-901f-a29c5c581140",
+    "uniqueIdentifier": "2538",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2538,
+      "url": "url",
+      "code": "null",
+      "name": "MDMS",
+      "path": "9MDMS.ACCESSCONTROL-ROLESrolesroles",
+      "enabled": false,
+      "leftIcon": "dynamic:ContractIcon",
+      "displayName": "Roleactions Roles",
+      "orderNumber": 1,
+      "serviceCode": "MDMS",
+      "parentModule": "",
+      "navigationURL": "/workbench-ui/employee/workbench/mdms-search-v2?moduleName=ACCESSCONTROL-ROLES&masterName=rolesroles"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c1171c39-69c8-4b17-895c-301f23bcc75c",
+    "uniqueIdentifier": "2537",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2537,
+      "url": "/mdms-v2/v2/_update/ACCESSCONTROL-ROLEACTIONS.roleactions",
+      "code": "null",
+      "name": "MDMS",
+      "path": "",
+      "enabled": false,
+      "displayName": "Update ACCESSCONTROL-ROLEACTIONS roleactions",
+      "orderNumber": 1,
+      "serviceCode": "MDMS",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "90dd882e-82cc-4ef1-9265-ee9e72f47cfc",
+    "uniqueIdentifier": "1982",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1982,
+      "url": "url",
+      "code": "null",
+      "name": "Dishonored Cheque Report ",
+      "path": "Finance.Reports.MIS Reports.Dishonored Cheque Report",
+      "enabled": false,
+      "leftIcon": "editor:insert-chart",
+      "displayName": "Dishonored Cheque Report ",
+      "orderNumber": 7,
+      "serviceCode": "FinanceReport",
+      "parentModule": "",
+      "navigationURL": "services/collection/report/dishonouredcheque/searchform"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c694c117-5ed2-4479-8e82-ce674257748d",
+    "uniqueIdentifier": "2531",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2531,
+      "url": "/mdms-v2/v2/_update/ACCESSCONTROL-ACTIONS-TEST.actions-test",
+      "code": "null",
+      "name": "MDMS",
+      "path": "",
+      "enabled": false,
+      "displayName": "Update ACCESSCONTROL-ACTIONS-TEST actions-test",
+      "orderNumber": 1,
+      "serviceCode": "MDMS",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "99b39925-20c3-41a2-8ae9-9d9e7f310805",
+    "uniqueIdentifier": "2549",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2549,
+      "url": "/im-services/v2/request/_update",
+      "code": "null",
+      "name": "",
+      "path": "",
+      "enabled": true,
+      "displayName": "Im Update",
+      "orderNumber": 1,
+      "serviceCode": "rainmaker-im",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "76fb2134-f595-4501-8e4d-4abb28a70e34",
+    "uniqueIdentifier": "1648",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1648,
+      "url": "url",
+      "name": "Home",
+      "path": "0Home",
+      "enabled": true,
+      "leftIcon": "Home",
+      "rightIcon": "",
+      "displayName": "Home",
+      "orderNumber": 1,
+      "queryParams": "",
+      "serviceCode": "workbench",
+      "parentModule": "workbench",
+      "navigationURL": "/digit-ui/employee/"
+    },
+    "isActive": true
+  },
+  {
+    "id": "6ee01a9f-9d04-4796-86f9-67735011c32f",
+    "uniqueIdentifier": "2024",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2024,
+      "url": "url",
+      "code": "null",
+      "name": "BillAmendment",
+      "path": "",
+      "enabled": false,
+      "leftIcon": "action:receipt",
+      "displayName": "BillAmendment",
+      "orderNumber": 23,
+      "serviceCode": "",
+      "parentModule": "",
+      "navigationURL": "bill-amend/search"
+    },
+    "isActive": true
+  },
+  {
+    "id": "931a0ab0-9d1e-4935-9be9-07a43eec4926",
+    "uniqueIdentifier": "266",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 266,
+      "url": "/boundarys/boundariesByBndryTypeNameAndHierarchyTypeName",
+      "code": "null",
+      "name": "Get Boundaries by boundarytype and hierarchy Type",
+      "path": "Location.Get Boundaries by boundarytype and hierarchy Type",
+      "enabled": false,
+      "displayName": "Get Boundaries by boundarytype and hierarchy Type",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "0b6ecf4e-ace8-4a1b-8125-5e41e22d05c6",
+    "uniqueIdentifier": "725",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 725,
+      "url": "/access/v1/actions/_validate",
+      "code": "null",
+      "name": "ValidateAction",
+      "path": "Access Control.ValidateAction",
+      "enabled": false,
+      "displayName": "Validate Action",
+      "orderNumber": 1,
+      "serviceCode": "AccessControl"
+    },
+    "isActive": true
+  },
+  {
+    "id": "d2734f74-097d-45d0-b393-c0c8ff1a7722",
+    "uniqueIdentifier": "1677",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1677,
+      "url": "/egov-common-masters/businessCategory/_create",
+      "code": "null",
+      "name": "business category create",
+      "path": "",
+      "enabled": false,
+      "displayName": "business category search",
+      "orderNumber": 0,
+      "serviceCode": "Collections",
+      "parentModule": "",
+      "navigationURL": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "eb468046-6fd3-4cb0-9021-149a49ae43b0",
+    "uniqueIdentifier": "2030",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2030,
+      "url": "url",
+      "code": "null",
+      "name": "ReceiptCancellation",
+      "path": "",
+      "enabled": false,
+      "leftIcon": "action:receipt",
+      "displayName": "ReceiptCancellation",
+      "orderNumber": 24,
+      "serviceCode": "",
+      "parentModule": "",
+      "navigationURL": "receipts/search"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a94bf999-7df9-4614-aae1-7d43cca54dd5",
+    "uniqueIdentifier": "1835",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1835,
+      "url": "/pdf-service/v1/_search",
+      "code": "null",
+      "name": "Pdf Generator search",
+      "path": "",
+      "enabled": false,
+      "displayName": "Pdf Generator search",
+      "orderNumber": 2,
+      "serviceCode": "pdf-generator-search"
+    },
+    "isActive": true
+  },
+  {
+    "id": "6f037f25-e9a9-41d0-9267-49bde287434e",
+    "uniqueIdentifier": "263",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 263,
+      "url": "/egov-location/crosshierarchys",
+      "code": "null",
+      "name": "Cross Hierarchys",
+      "path": "Location.Cross Hierarchys",
+      "enabled": false,
+      "displayName": "Cross Hierarchys",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "4f69296d-5a46-4f3e-b920-842304ca4120",
+    "uniqueIdentifier": "2317",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2317,
+      "url": "/filestore/v1/files",
+      "code": "null",
+      "name": "FilestoreUrl",
+      "path": "",
+      "enabled": false,
+      "displayName": "Filestore Url",
+      "orderNumber": 1,
+      "serviceCode": "filestore url",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "e7880481-4159-4f48-b6f6-2415b3e97722",
+    "uniqueIdentifier": "1976",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1976,
+      "url": "/egov-searcher/locality/BPAREG/_get",
+      "code": "null",
+      "name": "Locality searcher endpoint for BPA",
+      "path": "",
+      "enabled": false,
+      "displayName": "BPA locality searcher",
+      "orderNumber": 0,
+      "serviceCode": "egov-searcher"
+    },
+    "isActive": true
+  },
+  {
+    "id": "42f5284e-6c73-4735-9b5f-c87369559a34",
+    "uniqueIdentifier": "2563",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2563,
+      "url": "/boundary-service/boundary-relationships/_create",
+      "code": "null",
+      "name": "Create boundary relationship",
+      "path": "",
+      "enabled": false,
+      "displayName": "Create boundary relationship",
+      "orderNumber": 0,
+      "serviceCode": "boundary-hierarchy"
+    },
+    "isActive": true
+  },
+  {
+    "id": "7c27cd42-a39a-457b-abee-bd7a2ea5e030",
+    "uniqueIdentifier": "2510",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2510,
+      "url": "/mdms-v2/schema/v1/_search",
+      "code": "null",
+      "name": "MDMS v2 Search",
+      "path": "",
+      "enabled": false,
+      "displayName": "MDMS v2",
+      "orderNumber": 1,
+      "serviceCode": "MDMS v2",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "8835f531-e3e6-4981-9059-62afa6363b3a",
+    "uniqueIdentifier": "1429",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1429,
+      "url": "/egov-location/location/v11/boundarys/_search",
+      "code": "null",
+      "name": "Search Boundaries With Mdms",
+      "path": "Location.Search Boundary",
+      "enabled": false,
+      "displayName": "Boundaries Mdms Search",
+      "orderNumber": 3,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "8bb7c7ae-e334-4145-bb56-1cac39d95c8e",
+    "uniqueIdentifier": "1872",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1872,
+      "url": "/pdf-service/v1/_createnosave",
+      "code": "null",
+      "name": "Pdf Generator createnosave",
+      "path": "",
+      "enabled": false,
+      "displayName": "Pdf Generator createnosave",
+      "orderNumber": 3,
+      "serviceCode": "pdf-generator-createnosave"
+    },
+    "isActive": true
+  },
+  {
+    "id": "4ce99ab9-04b9-4dcc-a86b-9bdf4a73ff79",
+    "uniqueIdentifier": "1522",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1522,
+      "url": "/egov-location/location/v11/geography/_search",
+      "code": "null",
+      "name": "Get GeoJSON and other geographical data of requested tenant",
+      "path": "Location.Search Geography GeoJSON",
+      "enabled": false,
+      "displayName": "Geographical Search",
+      "orderNumber": 0,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "acb0a765-2bfd-430a-9f35-5805196242b4",
+    "uniqueIdentifier": "1675",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1675,
+      "url": "/egov-common-masters/businessCategory/_search",
+      "code": "null",
+      "name": "business category search",
+      "path": "",
+      "enabled": false,
+      "displayName": "business category search",
+      "orderNumber": 0,
+      "serviceCode": "Collections",
+      "parentModule": "",
+      "navigationURL": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "ee18075a-92db-4369-904e-3f9f3f5d879d",
+    "uniqueIdentifier": "1938",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1938,
+      "url": "/sw-services/swc/_create",
+      "code": "null",
+      "name": "Create Sewerage Connection",
+      "path": "",
+      "enabled": false,
+      "displayName": "Create Sewerage Connection",
+      "orderNumber": 0,
+      "serviceCode": "sw-services"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a08724a6-f48b-4501-b4b7-c2fba12dd4ba",
+    "uniqueIdentifier": "2566",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2566,
+      "url": "digit-ui-card",
+      "code": "",
+      "name": "CS_HOME_MY_COMPLAINTS",
+      "path": "",
+      "enabled": true,
+      "sidebar": "digit-ui-links",
+      "leftIcon": "PGRIcon",
+      "rightIcon": "",
+      "sidebarURL": "/digit-ui/citizen/pgr-home",
+      "displayName": "My Complaints",
+      "orderNumber": 2,
+      "queryParams": "",
+      "serviceCode": "",
+      "parentModule": "PGR",
+      "navigationURL": "/digit-ui/citizen/pgr/complaints"
+    },
+    "isActive": true
+  },
+  {
+    "id": "2044df7e-1a3c-4323-b3dc-7b0dfac27781",
+    "uniqueIdentifier": "262",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 262,
+      "url": "/hierarchytypes/{code}",
+      "code": "null",
+      "name": "Get Heirarchy Type By Code",
+      "path": "Location.Get Heirarchy Type By Code",
+      "enabled": false,
+      "displayName": "Get Heirarchy Type By Code",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "16024694-170c-416b-8938-caeecaa1c5af",
+    "uniqueIdentifier": "1752",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1752,
+      "url": "/egov-hrms/employees/_search",
+      "code": "null",
+      "name": "Employee Search",
+      "path": "",
+      "enabled": false,
+      "displayName": "Employee Search",
+      "orderNumber": 0,
+      "serviceCode": "egov-hrms",
+      "parentModule": "egov-hrms"
+    },
+    "isActive": true
+  },
+  {
+    "id": "55baa787-6cc0-4c33-89c6-097ac4a2e98b",
+    "uniqueIdentifier": "2004",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2004,
+      "url": "quickAction",
+      "name": "search NOC application",
+      "path": "Noc.Search NOC Application",
+      "enabled": false,
+      "leftIcon": "communication:business",
+      "tenantId": "pg",
+      "createdBy": null,
+      "rightIcon": "",
+      "createdDate": null,
+      "displayName": "Search NOC Application",
+      "orderNumber": 1,
+      "queryParams": "",
+      "quickAction": false,
+      "serviceCode": "",
+      "parentModule": "",
+      "navigationURL": "noc/search",
+      "lastModifiedBy": null,
+      "lastModifiedDate": null
+    },
+    "isActive": true
+  },
+  {
+    "id": "15e1e542-4e89-4965-acb5-c7b8be26f83d",
+    "uniqueIdentifier": "2034",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2034,
+      "url": "/collection-services/payments/TL/_search",
+      "code": "null",
+      "name": "TL Payment search",
+      "path": "",
+      "enabled": false,
+      "displayName": "TL Payment search",
+      "orderNumber": 1,
+      "serviceCode": "",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "5789799b-7fa4-47ba-a49f-8fb2f38e4e3e",
+    "uniqueIdentifier": "1965",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1965,
+      "url": "/dashboard-ingest/update/publish",
+      "code": "null",
+      "name": "Dashboard Api W&S to update",
+      "path": "",
+      "enabled": false,
+      "displayName": "DSS",
+      "orderNumber": 0,
+      "serviceCode": "DSS",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "4674e90d-4e4b-4e42-95b2-481b76f9f327",
+    "uniqueIdentifier": "14",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 14,
+      "url": "/filestore/v1/files/id",
+      "code": "null",
+      "name": "Get File by FileStoreId",
+      "path": "PGR.Get File by FileStoreId",
+      "enabled": false,
+      "displayName": "Get File by FileStoreId",
+      "orderNumber": 0,
+      "queryParams": "fileStoreId=",
+      "serviceCode": "PGR",
+      "parentModule": "PGR"
+    },
+    "isActive": true
+  },
+  {
+    "id": "808a86b8-ff9f-4d4b-85d7-11be99a67c9e",
+    "uniqueIdentifier": "1807",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1807,
+      "url": "url",
+      "code": "null",
+      "name": "TradeLicense",
+      "path": "TradeLicense",
+      "enabled": false,
+      "leftIcon": "places:business-center",
+      "rightIcon": "",
+      "displayName": "Trade License",
+      "orderNumber": 13,
+      "serviceCode": "TradeLicense",
+      "parentModule": "",
+      "navigationURL": "/digit-ui/citizen/"
+    },
+    "isActive": true
+  },
+  {
+    "id": "16e346ec-abc9-4ccd-ac9b-0ecd5171b502",
+    "uniqueIdentifier": "730",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 730,
+      "url": "/access/v1/roles/_create",
+      "code": "null",
+      "name": "CreateRoles",
+      "path": "Access Control.CreateRoles",
+      "enabled": false,
+      "displayName": "Create Roles",
+      "orderNumber": 1,
+      "serviceCode": "AccessControl"
+    },
+    "isActive": true
+  },
+  {
+    "id": "e3b11406-bfe6-44fe-b371-7d65bcffb84d",
+    "uniqueIdentifier": "978",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 978,
+      "url": "/egov-location/crosshierarchys/{code}",
+      "code": "null",
+      "name": "Update CrossHierarchy",
+      "path": "Location.Update CrossHierarchy",
+      "enabled": false,
+      "displayName": "Update CrossHierarchy",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "6a3b39f0-8b62-453a-ba4f-bf3931127090",
+    "uniqueIdentifier": "2548",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2548,
+      "url": "/im-services/v2/request/_create",
+      "code": "null",
+      "name": "",
+      "path": "",
+      "enabled": true,
+      "displayName": "Im Create",
+      "orderNumber": 1,
+      "serviceCode": "rainmaker-im",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "4a32cd64-7910-4699-935f-e28d48a65521",
+    "uniqueIdentifier": "276",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 276,
+      "url": "/v1/files",
+      "code": "null",
+      "name": "uploadfiles",
+      "path": "",
+      "enabled": false,
+      "displayName": "uploadfiles",
+      "orderNumber": 1,
+      "serviceCode": "uploadfiles",
+      "parentModule": "76"
+    },
+    "isActive": true
+  },
+  {
+    "id": "6e7e5e9a-2c24-4305-9907-0a88ca7a79f0",
+    "uniqueIdentifier": "2556",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2556,
+      "url": "/inbox/v2/_search",
+      "code": "null",
+      "name": "Inbox Search for UI",
+      "path": "",
+      "enabled": false,
+      "displayName": "Inbox Search",
+      "orderNumber": 0,
+      "serviceCode": "inbox"
+    },
+    "isActive": true
+  },
+  {
+    "id": "fb82e243-7120-42ce-a811-050292696b21",
+    "uniqueIdentifier": "1956",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1956,
+      "url": "/pt-calculator-v2/billingslab/mutation/_update",
+      "code": "null",
+      "name": "MutationBillingSlabUpdate",
+      "path": "",
+      "enabled": false,
+      "displayName": "Mutation Billing Slab Update",
+      "orderNumber": 1,
+      "serviceCode": "pt-calculator-v2",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "6d9ab96f-1c67-4217-bee9-eed9e80111bc",
+    "uniqueIdentifier": "2032",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2032,
+      "url": "/collection-services/payments/BPA.LOW_RISK_PERMIT_FEE/_search",
+      "code": "null",
+      "name": "BPA LOW Payment search",
+      "path": "",
+      "enabled": false,
+      "displayName": "BPA LOW Payment search",
+      "orderNumber": 1,
+      "serviceCode": "",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "43846b83-8982-4ed3-a59d-8de886209f01",
+    "uniqueIdentifier": "2539",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2539,
+      "url": "/mdms-v2/v2/_create/ACCESSCONTROL-ROLES.rolesroles",
+      "code": "null",
+      "name": "MDMS",
+      "path": "",
+      "enabled": false,
+      "displayName": "Create AACCESSCONTROL-ROLES rolesroles",
+      "orderNumber": 1,
+      "serviceCode": "MDMS",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "6b6c54b4-ca06-4c42-b414-b023db6c392f",
+    "uniqueIdentifier": "2015",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2015,
+      "url": "/report/pgr/ULBReport/metadata/_get",
+      "code": "null",
+      "name": "PGR-ULBReport-Metadata",
+      "path": "PGR Report",
+      "enabled": false,
+      "displayName": "Rainmaker PGR report",
+      "orderNumber": 1,
+      "serviceCode": "PGRReports",
+      "parentModule": "147"
+    },
+    "isActive": true
+  },
+  {
+    "id": "e443575d-4faf-4c27-af02-1c09f9fff541",
+    "uniqueIdentifier": "701",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 701,
+      "url": "/user/_logout",
+      "code": "null",
+      "name": "Delete Token",
+      "path": "Administration.Delete Token",
+      "enabled": false,
+      "displayName": "Delete Token",
+      "orderNumber": 1,
+      "serviceCode": "ADMIN"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c16fe697-09c4-464b-a498-92edcb3032c6",
+    "uniqueIdentifier": "695",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 695,
+      "url": "/user/v1/_search",
+      "code": "null",
+      "name": "Search User Details",
+      "path": "Administration.Search User Details",
+      "enabled": false,
+      "displayName": "Search User Details",
+      "orderNumber": 1,
+      "serviceCode": "ADMIN"
+    },
+    "isActive": true
+  },
+  {
+    "id": "9595bb27-a9a5-44b8-b21f-042357864c6b",
+    "uniqueIdentifier": "255",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 255,
+      "url": "/boundarys/getLocationByLocationName",
+      "code": "null",
+      "name": "Get Location by Location Name",
+      "path": "Location.Get Location by Location Name",
+      "enabled": false,
+      "displayName": "Get Location by Location Name",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "9431d878-cc97-4c11-95ad-2cc8c473a477",
+    "uniqueIdentifier": "1750",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1750,
+      "url": "/egov-hrms/employees/_create",
+      "code": "null",
+      "name": "Employee Create",
+      "path": "",
+      "enabled": false,
+      "displayName": "Employee Create",
+      "orderNumber": 0,
+      "serviceCode": "egov-hrms",
+      "parentModule": "egov-hrms"
+    },
+    "isActive": true
+  },
+  {
+    "id": "f70f17c3-cdfd-46b4-9192-2db592d17dba",
+    "uniqueIdentifier": "2555",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2555,
+      "url": "/egov-workflow-v2/egov-wf/auto/Incident/_escalate",
+      "code": "null",
+      "name": "IM Workflow Escalation Update",
+      "path": "",
+      "enabled": false,
+      "displayName": "IM Workflow Escalation Update",
+      "orderNumber": 1,
+      "serviceCode": "egov-workflow-v2",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "1a412fa3-11a9-4442-9233-0fe9a5d54eb8",
+    "uniqueIdentifier": "1730",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1730,
+      "url": "/egov-workflow-v2/egov-wf/process/_search",
+      "code": "null",
+      "name": "Workflow search",
+      "path": "",
+      "enabled": false,
+      "displayName": "Workflow search",
+      "orderNumber": 0,
+      "serviceCode": "egov-workflow-v2",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "7631b0bb-8655-4d17-a065-45e619126c29",
+    "uniqueIdentifier": "1994",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1994,
+      "url": "/egov-pdf/download/TL/tlcertificate",
+      "code": "null",
+      "name": "tlcertificate search",
+      "path": "",
+      "enabled": false,
+      "displayName": "tlcertificate search",
+      "orderNumber": 4,
+      "serviceCode": "egov-pdf"
+    },
+    "isActive": true
+  },
+  {
+    "id": "0ec8923e-0e9b-4c1d-9856-06a0581be2c6",
+    "uniqueIdentifier": "2027",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2027,
+      "url": "/egov-workflow-v2/egov-wf/process/_count",
+      "code": "null",
+      "name": "WorkflowProcessCount",
+      "path": "",
+      "enabled": false,
+      "displayName": "Workflow Count",
+      "orderNumber": 1,
+      "serviceCode": "",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "a368b6c5-9f3e-4b43-b737-b3e0f7f7c575",
+    "uniqueIdentifier": "604",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 604,
+      "url": "/user/_search",
+      "code": "null",
+      "name": "SearchUser",
+      "path": "Administration.SearchUser",
+      "enabled": false,
+      "displayName": "Search User",
+      "orderNumber": 1,
+      "serviceCode": "ADMIN"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a82d3827-92e5-44bf-8378-026442aff828",
+    "uniqueIdentifier": "260",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 260,
+      "url": "/city/getCitybyCityRequest",
+      "code": "null",
+      "name": "Get City By City Request",
+      "path": "Location.Get City By City Request",
+      "enabled": false,
+      "displayName": "Get City By City Request",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "bdbe6429-f7a7-4694-857a-36046abcbe3f",
+    "uniqueIdentifier": "732",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 732,
+      "url": "/egov-location/boundarys/isshapefileexist",
+      "code": "null",
+      "name": "isShapeFileExist",
+      "path": "Location.isShapeFileExist",
+      "enabled": false,
+      "displayName": "Is ShapeFile ExistOrNot",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "f5ec9b40-b035-4c88-b207-676dec8cda16",
+    "uniqueIdentifier": "2021",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2021,
+      "url": "/report/pgr/GROPerformanceReport/_get",
+      "code": "null",
+      "name": "GROPerformanceReport",
+      "path": "PGR Report",
+      "enabled": false,
+      "displayName": "PGR Report",
+      "orderNumber": 0,
+      "serviceCode": "PGRReports"
+    },
+    "isActive": true
+  },
+  {
+    "id": "cf26ea37-be8a-42f2-818a-5dd5b20ef9ee",
+    "uniqueIdentifier": "1929",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1929,
+      "url": "quickAction",
+      "code": "null",
+      "name": "TradeLicenseApplication",
+      "path": "TradeLicense.Apply",
+      "enabled": false,
+      "leftIcon": "places:business-center",
+      "displayName": "Apply TL",
+      "orderNumber": 13,
+      "serviceCode": "TradeLicense",
+      "parentModule": "",
+      "navigationURL": "/digit-ui/employee/tl/new-application"
+    },
+    "isActive": true
+  },
+  {
+    "id": "0ea55474-f3a6-4f7d-acc8-e7ba07073147",
+    "uniqueIdentifier": "2036",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2036,
+      "url": "/collection-services/payments/WS/_search",
+      "code": "null",
+      "name": "WS Payment search",
+      "path": "",
+      "enabled": false,
+      "displayName": "WS Payment search",
+      "orderNumber": 1,
+      "serviceCode": "",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "e6292984-0718-438d-abd8-af93ac0de941",
+    "uniqueIdentifier": "605",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 605,
+      "url": "/user/users/_createnovalidate",
+      "code": "null",
+      "name": "CreateUsernovalidate",
+      "path": "Administration.CreateUsernovalidate",
+      "enabled": false,
+      "displayName": "Create User novalidate",
+      "orderNumber": 1,
+      "serviceCode": "ADMIN"
+    },
+    "isActive": true
+  },
+  {
+    "id": "35d794f3-d4cd-4331-a606-2ead2e6fd270",
+    "uniqueIdentifier": "1998",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1998,
+      "url": "/egov-pdf/download/PT/ptbill",
+      "code": "null",
+      "name": "ptbill search",
+      "path": "",
+      "enabled": false,
+      "displayName": "ptbill search",
+      "orderNumber": 8,
+      "serviceCode": "egov-pdf"
+    },
+    "isActive": true
+  },
+  {
+    "id": "33fb8088-1022-443a-bb60-4d0dfe938d07",
+    "uniqueIdentifier": "265",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 265,
+      "url": "/boundarytype/create",
+      "code": "null",
+      "name": "Create Boundary Type",
+      "path": "Location.Create Boundary Type",
+      "enabled": false,
+      "displayName": "Create Boundary Type",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "6bfa638a-9dd4-4b48-bc76-d53e301bd105",
+    "uniqueIdentifier": "1997",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1997,
+      "url": "/egov-pdf/download/PT/ptmutationcertificate",
+      "code": "null",
+      "name": "ptmutationcertificate search",
+      "path": "",
+      "enabled": false,
+      "displayName": "ptmutationcertificate search",
+      "orderNumber": 7,
+      "serviceCode": "egov-pdf"
+    },
+    "isActive": true
+  },
+  {
+    "id": "dfbebbfa-93ad-4b8f-9d18-4ed91ccbf533",
+    "uniqueIdentifier": "1955",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1955,
+      "url": "/pt-calculator-v2/billingslab/mutation/_search",
+      "code": "null",
+      "name": "MutationBillingSlabSearch",
+      "path": "",
+      "enabled": false,
+      "displayName": "Draft Search",
+      "orderNumber": 1,
+      "serviceCode": "pt-calculator-v2",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "075b06d7-1f72-4f6f-849b-536bfe7d4046",
+    "uniqueIdentifier": "874",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 874,
+      "url": "/egov-location/hierarchytypes/_search",
+      "code": "null",
+      "name": "SearchHierarchyTypes",
+      "path": "Location.SearchHierarchyTypes",
+      "enabled": false,
+      "displayName": "Search HierarchyTypes",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "2799067c-23f5-4f90-a71f-ae94d55e01dc",
+    "uniqueIdentifier": "2009",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2009,
+      "url": "/pgr-services/v2/request/_count",
+      "code": "null",
+      "name": "Search PGR Request",
+      "path": "",
+      "enabled": false,
+      "displayName": "Count PGR Request",
+      "orderNumber": 0,
+      "serviceCode": "pgr-services",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "b6087f8c-48be-48ed-a844-f3c368d08089",
+    "uniqueIdentifier": "1742",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1742,
+      "url": "/egov-workflow-v2/egov-wf/businessservice/_update",
+      "code": "null",
+      "name": "BusinessService Update",
+      "path": "",
+      "enabled": false,
+      "displayName": "BusinessService Update",
+      "orderNumber": 0,
+      "serviceCode": "egov-workflow-v2",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "71079455-1fad-4d41-b4dc-e9c6580e5ba0",
+    "uniqueIdentifier": "277",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 277,
+      "url": "/v1/files/id",
+      "code": "null",
+      "name": "filesearch",
+      "path": "",
+      "enabled": false,
+      "displayName": "filesearch",
+      "orderNumber": 1,
+      "serviceCode": "filesearch",
+      "parentModule": "76"
+    },
+    "isActive": true
+  },
+  {
+    "id": "8419e1cd-1467-4d45-b206-74348c700358",
+    "uniqueIdentifier": "2515",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2515,
+      "url": "/mdms-v2/v2/_update/TradeLicense.Usage",
+      "code": "null",
+      "name": "MDMS v2 update data2",
+      "path": "",
+      "enabled": true,
+      "displayName": "MDMS v2",
+      "orderNumber": 1,
+      "serviceCode": "MDMS v2",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "8a689239-67d8-41f2-99e0-165cda66fd3b",
+    "uniqueIdentifier": "1979",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1979,
+      "url": "url",
+      "code": "null",
+      "name": "Remittance Collection Report",
+      "path": "Finance.Reports.Revenue Reports.Remittance Collection Report",
+      "enabled": false,
+      "leftIcon": "editor:insert-chart",
+      "displayName": "Remittance Collection Report",
+      "orderNumber": 6,
+      "serviceCode": "FinanceReport",
+      "parentModule": "",
+      "navigationURL": "services/EGF/report/remittance/collection/form"
+    },
+    "isActive": true
+  },
+  {
+    "id": "5074686b-becf-41cc-a38e-234c2719cbd9",
+    "uniqueIdentifier": "976",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 976,
+      "url": "/egov-location/boundarys/{code}",
+      "code": "null",
+      "name": "Update Boundary",
+      "path": "Location.Update Boundary",
+      "enabled": false,
+      "displayName": "Update Boundary",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "e0d544bc-4228-4f7d-b1ff-232da0c6f5e5",
+    "uniqueIdentifier": "4556",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 4556,
+      "url": "url",
+      "name": "Home",
+      "path": "Home",
+      "enabled": true,
+      "leftIcon": "action:home",
+      "rightIcon": "",
+      "displayName": "Home",
+      "orderNumber": 1,
+      "queryParams": "",
+      "serviceCode": "PGR",
+      "parentModule": "rainmaker-pgr",
+      "navigationURL": "/digit-ui/employee/"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b9f74781-9eb9-4d75-b495-0af27a9fa4bc",
+    "uniqueIdentifier": "1999",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1999,
+      "url": "/egov-pdf/download/PT/ptreceipt",
+      "code": "null",
+      "name": "ptreceipt search",
+      "path": "",
+      "enabled": false,
+      "displayName": "ptreceipt search",
+      "orderNumber": 9,
+      "serviceCode": "egov-pdf"
+    },
+    "isActive": true
+  },
+  {
+    "id": "d56267c5-6daf-4c79-bc26-b5feed56cac0",
+    "uniqueIdentifier": "699",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 699,
+      "url": "/user/password/_update",
+      "code": "null",
+      "name": "Update Password",
+      "path": "Administration.Update Password",
+      "enabled": false,
+      "displayName": "Update Password",
+      "orderNumber": 1,
+      "serviceCode": "ADMIN"
+    },
+    "isActive": true
+  },
+  {
+    "id": "bf361017-ad9c-4542-bee5-3a02cd4c38b1",
+    "uniqueIdentifier": "1972",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1972,
+      "url": "/bpa-services/v1/bpa/_permitorderedcr",
+      "code": "null",
+      "name": "BPA-PermitOrderEDCR Report",
+      "path": "",
+      "enabled": false,
+      "displayName": "Apply",
+      "orderNumber": 0,
+      "serviceCode": "BPA"
+    },
+    "isActive": true
+  },
+  {
+    "id": "f7944653-3587-4a42-a511-7b85219faa97",
+    "uniqueIdentifier": "1958",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1958,
+      "url": "card",
+      "code": "",
+      "name": "rainmaker-common-wns",
+      "path": "",
+      "enabled": false,
+      "leftIcon": "places:business-center",
+      "rightIcon": "",
+      "displayName": "SURE Dashboard",
+      "orderNumber": 2,
+      "queryParams": "",
+      "serviceCode": "integration",
+      "parentModule": "",
+      "navigationURL": "integration/dss/home"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c6e8a1b9-ea6d-4dd9-882e-cbacbc6cca95",
+    "uniqueIdentifier": "259",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 259,
+      "url": "/city",
+      "code": "null",
+      "name": "Get City",
+      "path": "Location.Get City",
+      "enabled": false,
+      "displayName": "Get City",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "de9b1969-201a-4a70-98ed-8dc96a8c5f10",
+    "uniqueIdentifier": "258",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 258,
+      "url": "/egov-location/boundarytypes/getByHierarchyType",
+      "code": "null",
+      "name": "Get BoundaryTypes By Heirarchy Type",
+      "path": "Location.Get BoundaryTypes By Heirarchy Type",
+      "enabled": false,
+      "displayName": "Get BoundaryTypes By Heirarchy Type",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "8ae09648-8340-4380-b950-dc6341f1bb1c",
+    "uniqueIdentifier": "1988",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1988,
+      "url": "/land-services/v1/land/_create",
+      "code": "null",
+      "name": "BPA-Land-Create",
+      "path": "",
+      "enabled": false,
+      "displayName": "Land Create",
+      "orderNumber": 0,
+      "serviceCode": "BPA"
+    },
+    "isActive": true
+  },
+  {
+    "id": "43756103-3578-4fef-a74a-ced08ede780e",
+    "uniqueIdentifier": "594",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 594,
+      "url": "/access/v1/actions/_get",
+      "code": "null",
+      "name": "Get All Actions",
+      "path": "Access Control.Get All Actions",
+      "enabled": false,
+      "displayName": "Get All Actions",
+      "orderNumber": 1,
+      "serviceCode": "AccessControl"
+    },
+    "isActive": true
+  },
+  {
+    "id": "467ee5fe-2c9d-4f2a-877a-31acd9c2d079",
+    "uniqueIdentifier": "2008",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2008,
+      "url": "/pgr-services/v2/request/_search",
+      "code": "null",
+      "name": "Search PGR Request",
+      "path": "",
+      "enabled": false,
+      "displayName": "Search PGR Request",
+      "orderNumber": 0,
+      "serviceCode": "pgr-services",
+      "parentModule": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "64a0704c-875a-4ce1-a5f8-043dc211a514",
+    "uniqueIdentifier": "2018",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2018,
+      "url": "/report/pgr/ULBReport/_get",
+      "code": "null",
+      "name": "ULBReport",
+      "path": "PGR Report",
+      "enabled": false,
+      "displayName": "PGR Report",
+      "orderNumber": 0,
+      "serviceCode": "PGRReports"
+    },
+    "isActive": true
+  },
+  {
+    "id": "2cee7f55-320d-40df-87ef-f54956bf0c77",
+    "uniqueIdentifier": "691",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 691,
+      "url": "/otp/v1/_create",
+      "code": "null",
+      "name": "CreateOtp",
+      "path": "Otp.CreateOtp",
+      "enabled": false,
+      "displayName": "Create Otp",
+      "orderNumber": 1,
+      "serviceCode": "OTP",
+      "parentModule": "247"
+    },
+    "isActive": true
+  },
+  {
+    "id": "82ff0246-6026-4672-86a3-427bc8874293",
+    "uniqueIdentifier": "1932",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1932,
+      "url": "quickAction",
+      "code": "null",
+      "name": "FIRE-NOC",
+      "path": "FIRE-NOC.Search",
+      "enabled": false,
+      "leftIcon": "social:people",
+      "displayName": "Search Fire Noc",
+      "orderNumber": 3,
+      "serviceCode": "FIRE-NOC",
+      "parentModule": "",
+      "navigationURL": "fire-noc/search"
+    },
+    "isActive": true
+  },
+  {
+    "id": "f25001cd-0864-4bbd-8eab-89c612b7e49d",
+    "uniqueIdentifier": "1996",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1996,
+      "url": "/egov-pdf/download/TL/tlbill",
+      "code": "null",
+      "name": "tlbill search",
+      "path": "",
+      "enabled": false,
+      "displayName": "tlbill search",
+      "orderNumber": 6,
+      "serviceCode": "egov-pdf"
+    },
+    "isActive": true
+  },
+  {
+    "id": "6c9a0674-07b2-44fb-b865-d0f5b5721421",
+    "uniqueIdentifier": "2553",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2553,
+      "url": "url",
+      "code": "null",
+      "name": "Search Ticket",
+      "path": "IM.SearchTicket",
+      "enabled": true,
+      "leftIcon": "action:announcement",
+      "rightIcon": "",
+      "displayName": "Search Ticket",
+      "orderNumber": 1,
+      "serviceCode": "PGR",
+      "parentModule": "rainmaker-pgr",
+      "navigationURL": "/digit-ui/employee/im/inbox"
+    },
+    "isActive": true
+  },
+  {
+    "id": "eaad1f6e-add4-4622-82c3-aadd1bcdad90",
+    "uniqueIdentifier": "1995",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1995,
+      "url": "/egov-pdf/download/TL/tlrenewalcertificate",
+      "code": "null",
+      "name": "tlrenewalcertificate search",
+      "path": "",
+      "enabled": false,
+      "displayName": "tlrenewalcertificate search",
+      "orderNumber": 5,
+      "serviceCode": "egov-pdf"
+    },
+    "isActive": true
+  },
+  {
+    "id": "dbc7caf0-5e9c-4800-a612-4efb3d3097b3",
+    "uniqueIdentifier": "627",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 627,
+      "url": "/egov-location/boundarys/_search",
+      "code": "null",
+      "name": "Search Boundary",
+      "path": "Location.Search Boundary",
+      "enabled": false,
+      "displayName": "Search Boundary",
+      "orderNumber": 1,
+      "serviceCode": "LOCATION_MS",
+      "parentModule": "67"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c57d3772-cabe-461e-ba01-bd42793e586a",
+    "uniqueIdentifier": "1221",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1221,
+      "url": "/access/v1/roles/mdms/_search",
+      "name": "Get Roles from MDMS",
+      "path": "AccessControl",
+      "enabled": false,
+      "displayName": "Get Roles from MDMS",
+      "orderNumber": 0,
+      "serviceCode": "AccessControl"
+    },
+    "isActive": true
+  },
+  {
+    "id": "61a86789-1682-47e5-9655-f4942281b758",
+    "uniqueIdentifier": "2400",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 2400,
+      "url": "/filestore/v1/files/static",
+      "code": "null",
+      "name": "BND how it works",
+      "path": "",
+      "enabled": false,
+      "displayName": "BND how it works",
+      "orderNumber": 0,
+      "serviceCode": "birth-death-services"
+    },
+    "isActive": true
+  },
+  {
+    "id": "6a011d71-8141-46a3-aac3-8a893a2c2f4b",
+    "uniqueIdentifier": "1949",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1949,
+      "url": "url",
+      "code": "null",
+      "name": "Dashboard Overview",
+      "path": "Dashboard.Overview",
+      "enabled": false,
+      "leftIcon": "places:business-center",
+      "rightIcon": "",
+      "displayName": "Overview",
+      "orderNumber": 3,
+      "serviceCode": "DSS",
+      "parentModule": "dss-dashboard",
+      "navigationURL": "integration/dss/overview"
+    },
+    "isActive": true
+  },
+  {
+    "id": "9e92d103-8f5d-4449-aabf-43c411cb4179",
+    "uniqueIdentifier": "696",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 696,
+      "url": "/user/_details",
+      "code": "null",
+      "name": "Get User",
+      "path": "Administration.Get User",
+      "enabled": false,
+      "displayName": "Get User Details",
+      "orderNumber": 1,
+      "serviceCode": "ADMIN"
+    },
+    "isActive": true
+  },
+  {
+    "id": "2975bc09-05c8-4690-bc32-d789f1e0b0d1",
+    "uniqueIdentifier": "1926",
+    "schemaCode": "ACCESSCONTROL-ACTIONS-TEST.actions-test",
+    "data": {
+      "id": 1926,
+      "url": "quickAction",
+      "name": "Assess And Search Properties",
+      "path": "Property Tax.Assess And Search Properties",
+      "enabled": false,
+      "leftIcon": "communication:business",
+      "tenantId": "pg",
+      "createdBy": null,
+      "rightIcon": "",
+      "createdDate": null,
+      "displayName": "Search Property",
+      "orderNumber": 1,
+      "queryParams": "",
+      "quickAction": false,
+      "serviceCode": "",
+      "parentModule": "",
+      "navigationURL": "/digit-ui/employee/pt/inbox",
+      "lastModifiedBy": null,
+      "lastModifiedDate": null
+    },
+    "isActive": true
+  }
+]

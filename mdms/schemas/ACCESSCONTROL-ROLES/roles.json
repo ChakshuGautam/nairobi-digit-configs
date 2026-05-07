@@ -1,0 +1,38 @@
+{
+  "id": "818c16f7-ee47-4d65-b7c7-fa1b7d2379c5",
+  "tenantId": "ke",
+  "code": "ACCESSCONTROL-ROLES.roles",
+  "description": "ACCESSCONTROL-ROLES.roles",
+  "definition": {
+    "type": "object",
+    "title": "Generated schema for Root",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "required": [
+      "code",
+      "name"
+    ],
+    "x-unique": [
+      "code"
+    ],
+    "properties": {
+      "code": {
+        "type": "string"
+      },
+      "name": {
+        "type": "string"
+      },
+      "description": {
+        "type": "string"
+      }
+    },
+    "x-ref-schema": [],
+    "additionalProperties": false
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "lastModifiedBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "createdTime": 1776034414127,
+    "lastModifiedTime": 1776034414127
+  }
+}

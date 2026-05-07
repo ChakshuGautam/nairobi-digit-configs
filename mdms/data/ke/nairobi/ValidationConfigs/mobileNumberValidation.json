@@ -1,0 +1,23 @@
+[
+  {
+    "id": "21086f01-335f-4ffa-9a8a-9460c19fcf11",
+    "uniqueIdentifier": "defaultMobileValidation",
+    "schemaCode": "ValidationConfigs.mobileNumberValidation",
+    "data": {
+      "rules": {
+        "prefix": "+254",
+        "pattern": "^[17][0-9]{8}$",
+        "isActive": true,
+        "maxLength": 9,
+        "minLength": 9,
+        "errorMessage": "Please enter a valid Kenyan mobile number: 9 digits starting with 1 or 7",
+        "allowedStartingDigits": [
+          "1",
+          "7"
+        ]
+      },
+      "validationName": "defaultMobileValidation"
+    },
+    "isActive": true
+  }
+]

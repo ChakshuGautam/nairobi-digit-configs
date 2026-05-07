@@ -1,0 +1,92 @@
+[
+  {
+    "id": "0dccb06c-549b-42cc-8345-59ff62f3cd13",
+    "uniqueIdentifier": "Kenya.KE",
+    "schemaCode": "common-masters.StateInfo",
+    "data": {
+      "code": "KE",
+      "name": "Kenya",
+      "logoUrl": "https://naipepea.digit.org/brand/state-logo-placeholder.svg",
+      "bannerUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Nairobi_City_Skyline.jpg",
+      "languages": [
+        {
+          "label": "English",
+          "value": "en_IN"
+        },
+        {
+          "label": "Swahili",
+          "value": "sw_KE"
+        }
+      ],
+      "statelogo": "https://naipepea.digit.org/brand/state-logo-placeholder.svg",
+      "defaultUrl": {
+        "citizen": "/digit-ui/citizen",
+        "employee": "/digit-ui/employee"
+      },
+      "logoUrlWhite": "https://naipepea.digit.org/brand/state-logo-placeholder.svg",
+      "hasLocalisation": true,
+      "localizationModules": [
+        {
+          "label": "rainmaker-common",
+          "value": "rainmaker-common"
+        },
+        {
+          "label": "rainmaker-pgr",
+          "value": "rainmaker-pgr"
+        },
+        {
+          "label": "rainmaker-hr",
+          "value": "rainmaker-hr"
+        },
+        {
+          "label": "rainmaker-workbench",
+          "value": "rainmaker-workbench"
+        }
+      ]
+    },
+    "isActive": true
+  },
+  {
+    "id": "6cba953b-cc43-492e-898e-680bc7e94dfa",
+    "uniqueIdentifier": "ke",
+    "schemaCode": "common-masters.StateInfo",
+    "data": {
+      "code": "ke",
+      "name": "Nairobi City County",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Coat_of_arms_of_Nairobi.svg/200px-Coat_of_arms_of_Nairobi.svg.png",
+      "bannerUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Nairobi_Skyline.jpg/1280px-Nairobi_Skyline.jpg",
+      "languages": [
+        {
+          "label": "ENGLISH",
+          "value": "en_IN"
+        },
+        {
+          "label": "SWAHILI",
+          "value": "sw_KE"
+        }
+      ],
+      "statelogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Coat_of_arms_of_Nairobi.svg/200px-Coat_of_arms_of_Nairobi.svg.png",
+      "defaultUrl": {
+        "citizen": "/digit-ui/citizen",
+        "employee": "/digit-ui/employee"
+      },
+      "logoUrlWhite": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Coat_of_arms_of_Nairobi.svg/200px-Coat_of_arms_of_Nairobi.svg.png",
+      "hasLocalisation": true,
+      "localizationModules": [
+        {
+          "label": "rainmaker-common",
+          "value": "rainmaker-common"
+        },
+        {
+          "label": "rainmaker-pgr",
+          "value": "rainmaker-pgr"
+        },
+        {
+          "label": "rainmaker-hr",
+          "value": "rainmaker-hr"
+        }
+      ]
+    },
+    "isActive": true
+  }
+]

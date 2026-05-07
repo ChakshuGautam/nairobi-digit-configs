@@ -1,0 +1,37 @@
+{
+  "id": "712736ef-8b54-4294-8a36-84df5c85747e",
+  "tenantId": "ke",
+  "code": "RAINMAKER-PGR.RejectionReasons",
+  "description": "PGR rejection reasons shown in the GRO reject modal",
+  "definition": {
+    "type": "object",
+    "required": [
+      "code",
+      "name",
+      "active"
+    ],
+    "x-unique": [
+      "code"
+    ],
+    "properties": {
+      "code": {
+        "type": "string"
+      },
+      "name": {
+        "type": "string"
+      },
+      "active": {
+        "type": "boolean",
+        "default": true
+      }
+    },
+    "additionalProperties": false
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "x",
+    "lastModifiedBy": "x",
+    "createdTime": 1777436746728,
+    "lastModifiedTime": 1777436746728
+  }
+}

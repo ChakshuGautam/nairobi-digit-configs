@@ -1,0 +1,57 @@
+[
+  {
+    "id": "3e1c7c78-79c4-4c62-bcd0-e52950e2a841",
+    "uniqueIdentifier": "OUTSIDE_JURISDICTION",
+    "schemaCode": "RAINMAKER-PGR.RejectionReasons",
+    "data": {
+      "code": "OUTSIDE_JURISDICTION",
+      "name": "Outside Nairobi County jurisdiction",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "f8531429-f690-47e8-8442-d21026941776",
+    "uniqueIdentifier": "NOT_PUBLIC_INFRA",
+    "schemaCode": "RAINMAKER-PGR.RejectionReasons",
+    "data": {
+      "code": "NOT_PUBLIC_INFRA",
+      "name": "Not on public infrastructure",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "683ffaf2-9e46-4ea8-81ac-016a6fcb619d",
+    "uniqueIdentifier": "DUPLICATE",
+    "schemaCode": "RAINMAKER-PGR.RejectionReasons",
+    "data": {
+      "code": "DUPLICATE",
+      "name": "Duplicate complaint",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "5ca75700-f8f1-4ad0-8bf1-f1a6265c4aa0",
+    "uniqueIdentifier": "OUT_OF_SCOPE",
+    "schemaCode": "RAINMAKER-PGR.RejectionReasons",
+    "data": {
+      "code": "OUT_OF_SCOPE",
+      "name": "Out of scope for this department",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "805384bb-5326-48cc-a198-a08d857af109",
+    "uniqueIdentifier": "INSUFFICIENT_INFO",
+    "schemaCode": "RAINMAKER-PGR.RejectionReasons",
+    "data": {
+      "code": "INSUFFICIENT_INFO",
+      "name": "Insufficient information",
+      "active": true
+    },
+    "isActive": true
+  }
+]

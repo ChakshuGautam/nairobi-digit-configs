@@ -1,0 +1,102 @@
+[
+  {
+    "id": "2ae521fb-95e3-4211-90a6-3b07fc140cba",
+    "uniqueIdentifier": "OTHER",
+    "schemaCode": "egov-hrms.Degree",
+    "data": {
+      "code": "OTHER",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "693b3eaf-ee75-4ba1-85b5-0827ac913496",
+    "uniqueIdentifier": "DOCTORATE",
+    "schemaCode": "egov-hrms.Degree",
+    "data": {
+      "code": "DOCTORATE",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "1ab8376d-72c3-473a-8198-46550e0db274",
+    "uniqueIdentifier": "MBA/PGDM",
+    "schemaCode": "egov-hrms.Degree",
+    "data": {
+      "code": "MBA/PGDM",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "992ec5a3-603c-440b-97a0-f1fa513bcf54",
+    "uniqueIdentifier": "M.E/M.TECH.",
+    "schemaCode": "egov-hrms.Degree",
+    "data": {
+      "code": "M.E/M.TECH.",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "c65b8611-594d-445e-ac41-74be60c9716e",
+    "uniqueIdentifier": "M.A/M.COM./M.SC.",
+    "schemaCode": "egov-hrms.Degree",
+    "data": {
+      "code": "M.A/M.COM./M.SC.",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "29c5006b-9320-4aef-bf59-16179699f56b",
+    "uniqueIdentifier": "B.E/B.TECH.",
+    "schemaCode": "egov-hrms.Degree",
+    "data": {
+      "code": "B.E/B.TECH.",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "1a1551c4-9db0-4092-a468-988f4b0885b9",
+    "uniqueIdentifier": "LLB/LLM",
+    "schemaCode": "egov-hrms.Degree",
+    "data": {
+      "code": "LLB/LLM",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "70a9c830-39b4-4968-afa1-ef09ac7830d6",
+    "uniqueIdentifier": "B.A/B.SC./B.COM/BBA",
+    "schemaCode": "egov-hrms.Degree",
+    "data": {
+      "code": "B.A/B.SC./B.COM/BBA",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "0aafd338-c60f-4554-8092-87950a5ae30a",
+    "uniqueIdentifier": "10+2/EQUIVALENTDIPLOMA",
+    "schemaCode": "egov-hrms.Degree",
+    "data": {
+      "code": "10+2/EQUIVALENTDIPLOMA",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "a2a41e1a-528f-4031-82a0-1ce4157d8f91",
+    "uniqueIdentifier": "MATRICULATION",
+    "schemaCode": "egov-hrms.Degree",
+    "data": {
+      "code": "MATRICULATION",
+      "active": true
+    },
+    "isActive": true
+  }
+]

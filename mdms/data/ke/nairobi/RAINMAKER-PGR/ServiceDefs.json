@@ -1,0 +1,610 @@
+[
+  {
+    "id": "acc5c079-3b0b-441d-9bdd-2f21a743805a",
+    "uniqueIdentifier": "TEST_CODE_01",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "Test Data",
+      "order": 0,
+      "active": true,
+      "keywords": "complaint",
+      "menuPath": "Complaint",
+      "slaHours": 10,
+      "department": "DEPT_18",
+      "serviceCode": "TEST_CODE_01"
+    },
+    "isActive": true
+  },
+  {
+    "id": "680c3160-530d-45d1-8b97-04d836c1bdc1",
+    "uniqueIdentifier": "DocumentProcessingDelay",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "DOCUMENT PROCESSING DELAY",
+      "order": 37,
+      "active": true,
+      "keywords": "document, processing, delay, records",
+      "menuPath": "Administration",
+      "slaHours": 48,
+      "department": "DEPT_18",
+      "serviceCode": "DocumentProcessingDelay"
+    },
+    "isActive": true
+  },
+  {
+    "id": "020b1674-1cee-4b55-89ff-5acd8ebd99e8",
+    "uniqueIdentifier": "OfficeServicesComplaint",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "OFFICE SERVICES COMPLAINT",
+      "order": 36,
+      "active": true,
+      "keywords": "administration, office, services",
+      "menuPath": "Administration",
+      "slaHours": 24,
+      "department": "DEPT_18",
+      "serviceCode": "OfficeServicesComplaint"
+    },
+    "isActive": true
+  },
+  {
+    "id": "500c7c2e-b845-495e-b74a-c1dfd545707f",
+    "uniqueIdentifier": "StartupSupportRequest",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "STARTUP SUPPORT REQUEST",
+      "order": 35,
+      "active": true,
+      "keywords": "startup, innovation, SMART, digital economy",
+      "menuPath": "InnovationAndDigitalEconomy",
+      "slaHours": 72,
+      "department": "DEPT_15",
+      "serviceCode": "StartupSupportRequest"
+    },
+    "isActive": true
+  },
+  {
+    "id": "45f6a96a-805e-4c90-b85a-03dd87edb958",
+    "uniqueIdentifier": "DigitalServiceOutage",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "DIGITAL SERVICE OUTAGE",
+      "order": 34,
+      "active": true,
+      "keywords": "digital, online, portal, outage",
+      "menuPath": "InnovationAndDigitalEconomy",
+      "slaHours": 12,
+      "department": "DEPT_15",
+      "serviceCode": "DigitalServiceOutage"
+    },
+    "isActive": true
+  },
+  {
+    "id": "143cd83e-2697-4897-b48a-f49c5320c92e",
+    "uniqueIdentifier": "ContractDispute",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "CONTRACT DISPUTE",
+      "order": 33,
+      "active": true,
+      "keywords": "contract, dispute, legal",
+      "menuPath": "OfficeOfTheCountyAttorney",
+      "slaHours": 72,
+      "department": "DEPT_14",
+      "serviceCode": "ContractDispute"
+    },
+    "isActive": true
+  },
+  {
+    "id": "fff457db-10d0-48de-8df7-cba96ebb01e7",
+    "uniqueIdentifier": "LegalAdviceDelay",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "LEGAL ADVICE DELAY",
+      "order": 32,
+      "active": true,
+      "keywords": "legal, attorney, advice, county",
+      "menuPath": "OfficeOfTheCountyAttorney",
+      "slaHours": 72,
+      "department": "DEPT_14",
+      "serviceCode": "LegalAdviceDelay"
+    },
+    "isActive": true
+  },
+  {
+    "id": "043421ad-b533-4ed9-886c-ff4797891742",
+    "uniqueIdentifier": "YouthProgrammeComplaint",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "YOUTH PROGRAMME COMPLAINT",
+      "order": 31,
+      "active": true,
+      "keywords": "youth, programme, talent, training",
+      "menuPath": "YouthTalentAndSports",
+      "slaHours": 48,
+      "department": "DEPT_13",
+      "serviceCode": "YouthProgrammeComplaint"
+    },
+    "isActive": true
+  },
+  {
+    "id": "57c52e9e-2cc2-40cd-aa21-66f36ce01cf5",
+    "uniqueIdentifier": "SportsFacilityDamage",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "SPORTS FACILITY DAMAGE",
+      "order": 30,
+      "active": true,
+      "keywords": "sports, field, facility, damage",
+      "menuPath": "YouthTalentAndSports",
+      "slaHours": 48,
+      "department": "DEPT_13",
+      "serviceCode": "SportsFacilityDamage"
+    },
+    "isActive": true
+  },
+  {
+    "id": "2e0be510-09f3-497d-af24-28e0223844de",
+    "uniqueIdentifier": "SystemAccessIssue",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "SYSTEM ACCESS ISSUE",
+      "order": 29,
+      "active": true,
+      "keywords": "system, login, access, portal",
+      "menuPath": "IctLab",
+      "slaHours": 12,
+      "department": "DEPT_12",
+      "serviceCode": "SystemAccessIssue"
+    },
+    "isActive": true
+  },
+  {
+    "id": "f368ac1c-76cc-495a-88c5-b9dfc45fe3af",
+    "uniqueIdentifier": "IctEquipmentFault",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "ICT EQUIPMENT FAULT",
+      "order": 28,
+      "active": true,
+      "keywords": "computer, ICT, equipment, lab",
+      "menuPath": "IctLab",
+      "slaHours": 24,
+      "department": "DEPT_12",
+      "serviceCode": "IctEquipmentFault"
+    },
+    "isActive": true
+  },
+  {
+    "id": "6f8b7266-af0a-4b80-8a12-92f6e903d1e2",
+    "uniqueIdentifier": "TrainingQualityConcern",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "TRAINING QUALITY CONCERN",
+      "order": 27,
+      "active": true,
+      "keywords": "vocational, training, quality, TVET",
+      "menuPath": "EcdAndVocationalTraining",
+      "slaHours": 48,
+      "department": "DEPT_11",
+      "serviceCode": "TrainingQualityConcern"
+    },
+    "isActive": true
+  },
+  {
+    "id": "8af4339e-8994-4fb1-bc80-508cffed6059",
+    "uniqueIdentifier": "EcdFacilityComplaint",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "ECD FACILITY COMPLAINT",
+      "order": 26,
+      "active": true,
+      "keywords": "ECD, nursery, pre-school, facility",
+      "menuPath": "EcdAndVocationalTraining",
+      "slaHours": 48,
+      "department": "DEPT_11",
+      "serviceCode": "EcdFacilityComplaint"
+    },
+    "isActive": true
+  },
+  {
+    "id": "ada44132-997a-4090-a905-a63a34164024",
+    "uniqueIdentifier": "SurveyingDelay",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "SURVEYING DELAY",
+      "order": 25,
+      "active": true,
+      "keywords": "survey, boundary, delay",
+      "menuPath": "Lands",
+      "slaHours": 72,
+      "department": "DEPT_08",
+      "serviceCode": "SurveyingDelay"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a0951c22-4788-491d-92b8-ddb65722fbfc",
+    "uniqueIdentifier": "LandOwnershipDispute",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "LAND OWNERSHIP DISPUTE",
+      "order": 24,
+      "active": true,
+      "keywords": "land, ownership, dispute, title",
+      "menuPath": "Lands",
+      "slaHours": 72,
+      "department": "DEPT_08",
+      "serviceCode": "LandOwnershipDispute"
+    },
+    "isActive": true
+  },
+  {
+    "id": "48a89d68-ba6d-48d0-8032-4637edbaecf9",
+    "uniqueIdentifier": "ServiceDeliveryFailure",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "SERVICE DELIVERY FAILURE",
+      "order": 23,
+      "active": true,
+      "keywords": "service, delivery, failure, personnel",
+      "menuPath": "PublicService",
+      "slaHours": 48,
+      "department": "DEPT_05",
+      "serviceCode": "ServiceDeliveryFailure"
+    },
+    "isActive": true
+  },
+  {
+    "id": "af4c952a-0861-4bd9-8347-53e0ef2f2c72",
+    "uniqueIdentifier": "StaffMisconduct",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "STAFF MISCONDUCT",
+      "order": 22,
+      "active": true,
+      "keywords": "misconduct, staff, borough officer",
+      "menuPath": "PublicService",
+      "slaHours": 24,
+      "department": "DEPT_05",
+      "serviceCode": "StaffMisconduct"
+    },
+    "isActive": true
+  },
+  {
+    "id": "8fcb17c1-7e71-4ae8-b441-06645a73f54f",
+    "uniqueIdentifier": "FireIncident",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "FIRE INCIDENT",
+      "order": 21,
+      "active": true,
+      "keywords": "fire, burning, blaze",
+      "menuPath": "DisasterManagement",
+      "slaHours": 4,
+      "department": "DEPT_17",
+      "serviceCode": "FireIncident"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c84c1f16-9428-433b-9a55-38239cad368e",
+    "uniqueIdentifier": "Flooding",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "FLOODING",
+      "order": 20,
+      "active": true,
+      "keywords": "flood, flooding, water",
+      "menuPath": "DisasterManagement",
+      "slaHours": 12,
+      "department": "DEPT_17",
+      "serviceCode": "Flooding"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3c6afdb-5732-4493-bcd7-44b64d8d5e60",
+    "uniqueIdentifier": "StreetLightOutage",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "STREET LIGHT OUTAGE",
+      "order": 19,
+      "active": true,
+      "keywords": "street light, darkness, outage",
+      "menuPath": "MobilityAndWorks",
+      "slaHours": 48,
+      "department": "DEPT_16",
+      "serviceCode": "StreetLightOutage"
+    },
+    "isActive": true
+  },
+  {
+    "id": "8881195a-af82-4450-b175-da51421527eb",
+    "uniqueIdentifier": "PotholeRoadDamage",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "POTHOLE / ROAD DAMAGE",
+      "order": 18,
+      "active": true,
+      "keywords": "pothole, road, damage",
+      "menuPath": "MobilityAndWorks",
+      "slaHours": 72,
+      "department": "DEPT_16",
+      "serviceCode": "PotholeRoadDamage"
+    },
+    "isActive": true
+  },
+  {
+    "id": "4432bd28-b962-43dd-a174-b7e66b42677b",
+    "uniqueIdentifier": "NoisePollution",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "NOISE POLLUTION",
+      "order": 17,
+      "active": true,
+      "keywords": "noise, disturbance, nuisance",
+      "menuPath": "Security",
+      "slaHours": 24,
+      "department": "DEPT_09",
+      "serviceCode": "NoisePollution"
+    },
+    "isActive": true
+  },
+  {
+    "id": "5b38d701-f5c3-41e4-95c9-15edc4351e30",
+    "uniqueIdentifier": "HarassmentByCountyAskaris",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "HARASSMENT BY COUNTY ASKARIS",
+      "order": 16,
+      "active": true,
+      "keywords": "askari, harassment, enforcement",
+      "menuPath": "Security",
+      "slaHours": 8,
+      "department": "DEPT_09",
+      "serviceCode": "HarassmentByCountyAskaris"
+    },
+    "isActive": true
+  },
+  {
+    "id": "7fbb6249-d7d6-4c02-99bc-933585ce8af8",
+    "uniqueIdentifier": "PlanningPermitDelay",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "PLANNING PERMIT DELAY",
+      "order": 15,
+      "active": true,
+      "keywords": "permit, approval, planning",
+      "menuPath": "UrbanDevelopment",
+      "slaHours": 48,
+      "department": "DEPT_06",
+      "serviceCode": "PlanningPermitDelay"
+    },
+    "isActive": true
+  },
+  {
+    "id": "9eeaa841-3bd7-4efa-af59-5fd8870b52cb",
+    "uniqueIdentifier": "IllegalConstruction",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "ILLEGAL CONSTRUCTION",
+      "order": 14,
+      "active": true,
+      "keywords": "illegal building, construction, permit",
+      "menuPath": "UrbanDevelopment",
+      "slaHours": 72,
+      "department": "DEPT_06",
+      "serviceCode": "IllegalConstruction"
+    },
+    "isActive": true
+  },
+  {
+    "id": "7c21ddbd-d8e9-409f-9629-931e51951ab6",
+    "uniqueIdentifier": "WaterContamination",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "WATER CONTAMINATION",
+      "order": 13,
+      "active": true,
+      "keywords": "contamination, dirty water, water quality",
+      "menuPath": "Environment",
+      "slaHours": 24,
+      "department": "DEPT_07",
+      "serviceCode": "WaterContamination"
+    },
+    "isActive": true
+  },
+  {
+    "id": "2428a98b-5e67-41a2-8671-a1e29218d96f",
+    "uniqueIdentifier": "IllegalDumping",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "ILLEGAL DUMPING",
+      "order": 12,
+      "active": true,
+      "keywords": "dumping, garbage, littering",
+      "menuPath": "Environment",
+      "slaHours": 48,
+      "department": "DEPT_07",
+      "serviceCode": "IllegalDumping"
+    },
+    "isActive": true
+  },
+  {
+    "id": "33a4ca73-185c-4b37-a66f-53720aef858b",
+    "uniqueIdentifier": "RudeStaff",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "RUDE STAFF",
+      "order": 11,
+      "active": true,
+      "keywords": "rude, staff, conduct",
+      "menuPath": "CustomerService",
+      "slaHours": 8,
+      "department": "DEPT_04",
+      "serviceCode": "RudeStaff"
+    },
+    "isActive": true
+  },
+  {
+    "id": "7560a393-57ff-40a7-bbdc-4c54735ae3ca",
+    "uniqueIdentifier": "DelayedService",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "DELAYED SERVICE",
+      "order": 10,
+      "active": true,
+      "keywords": "delay, slow service, waiting",
+      "menuPath": "CustomerService",
+      "slaHours": 24,
+      "department": "DEPT_04",
+      "serviceCode": "DelayedService"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1cbcb87-235b-4792-b568-1eac2aae8656",
+    "uniqueIdentifier": "IllegalHawking",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "ILLEGAL HAWKING",
+      "order": 9,
+      "active": true,
+      "keywords": "hawker, hawking, illegal trading",
+      "menuPath": "Markets",
+      "slaHours": 24,
+      "department": "DEPT_10",
+      "serviceCode": "IllegalHawking"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c78129d7-e899-4eab-bc27-b34a95e58f1e",
+    "uniqueIdentifier": "MarketStallDispute",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "MARKET STALL DISPUTE",
+      "order": 8,
+      "active": true,
+      "keywords": "market, stall, vendor",
+      "menuPath": "Markets",
+      "slaHours": 48,
+      "department": "DEPT_10",
+      "serviceCode": "MarketStallDispute"
+    },
+    "isActive": true
+  },
+  {
+    "id": "351ef1b9-86c5-4b5a-b6d2-ad84bd1579b8",
+    "uniqueIdentifier": "LandRatesClearance",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "LAND RATES CLEARANCE",
+      "order": 7,
+      "active": true,
+      "keywords": "clearance, certificate, rates",
+      "menuPath": "LandRates",
+      "slaHours": 48,
+      "department": "DEPT_03",
+      "serviceCode": "LandRatesClearance"
+    },
+    "isActive": true
+  },
+  {
+    "id": "8b1e13d9-e75a-42ca-9cb5-18f14803dec2",
+    "uniqueIdentifier": "LandRatesDispute",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "LAND RATES DISPUTE",
+      "order": 6,
+      "active": true,
+      "keywords": "land rates, valuation, rates bill",
+      "menuPath": "LandRates",
+      "slaHours": 72,
+      "department": "DEPT_03",
+      "serviceCode": "LandRatesDispute"
+    },
+    "isActive": true
+  },
+  {
+    "id": "ecf6fdcb-c967-42b0-a5e4-f90483fff3a8",
+    "uniqueIdentifier": "ParkingTicketDispute",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "PARKING TICKET DISPUTE",
+      "order": 5,
+      "active": true,
+      "keywords": "ticket, parking fine, dispute",
+      "menuPath": "Parking",
+      "slaHours": 48,
+      "department": "DEPT_03",
+      "serviceCode": "ParkingTicketDispute"
+    },
+    "isActive": true
+  },
+  {
+    "id": "70d84f54-bb46-4cc9-9783-d75f805dc932",
+    "uniqueIdentifier": "IllegalClamping",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "ILLEGAL CLAMPING",
+      "order": 4,
+      "active": true,
+      "keywords": "clamp, parking, towed",
+      "menuPath": "Parking",
+      "slaHours": 4,
+      "department": "DEPT_03",
+      "serviceCode": "IllegalClamping"
+    },
+    "isActive": true
+  },
+  {
+    "id": "59fe80d1-9e54-4a1d-9b57-5110b4c32c5f",
+    "uniqueIdentifier": "PaymentNotReflected",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "PAYMENT NOT REFLECTED",
+      "order": 3,
+      "active": true,
+      "keywords": "payment, receipt, not updated",
+      "menuPath": "FinanceAndRevenue",
+      "slaHours": 24,
+      "department": "DEPT_03",
+      "serviceCode": "PaymentNotReflected"
+    },
+    "isActive": true
+  },
+  {
+    "id": "6db2ff07-5e6c-4f38-86c5-80a2774465c3",
+    "uniqueIdentifier": "IncorrectBilling",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "INCORRECT BILLING",
+      "order": 2,
+      "active": true,
+      "keywords": "billing, wrong bill, overcharge",
+      "menuPath": "FinanceAndRevenue",
+      "slaHours": 48,
+      "department": "DEPT_03",
+      "serviceCode": "IncorrectBilling"
+    },
+    "isActive": true
+  },
+  {
+    "id": "104a6fae-c62c-41f6-8f07-9a6f400ff153",
+    "uniqueIdentifier": "NoWaterSupply",
+    "schemaCode": "RAINMAKER-PGR.ServiceDefs",
+    "data": {
+      "name": "NO WATER SUPPLY",
+      "order": 1,
+      "active": true,
+      "keywords": "water, no water supply",
+      "menuPath": "WaterRelated",
+      "slaHours": 72,
+      "department": "DEPT_01",
+      "serviceCode": "NoWaterSupply"
+    },
+    "isActive": true
+  }
+]

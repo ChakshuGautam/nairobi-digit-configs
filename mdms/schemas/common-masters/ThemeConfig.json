@@ -1,0 +1,36 @@
+{
+  "id": "61efd2f0-b1a5-43c4-bae7-d41b962a6ed7",
+  "tenantId": "ke",
+  "code": "common-masters.ThemeConfig",
+  "description": "Per-tenant UI theme configuration",
+  "definition": {
+    "type": "object",
+    "required": [
+      "code"
+    ],
+    "x-unique": [
+      "code"
+    ],
+    "properties": {
+      "code": {
+        "type": "string"
+      },
+      "name": {
+        "type": "string"
+      },
+      "colors": {
+        "type": "object"
+      },
+      "version": {
+        "type": "string"
+      }
+    }
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "fbb36cdb-e24c-4e51-84f1-af0c0c1a3842",
+    "lastModifiedBy": "fbb36cdb-e24c-4e51-84f1-af0c0c1a3842",
+    "createdTime": 1776754600157,
+    "lastModifiedTime": 1776754600157
+  }
+}

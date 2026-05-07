@@ -1,0 +1,119 @@
+[
+  {
+    "id": "f85baddc-242f-4505-8d96-0cb312e3cf55",
+    "uniqueIdentifier": "UserSearchCriteria",
+    "schemaCode": "DataSecurity.EncryptionPolicy",
+    "data": {
+      "key": "UserSearchCriteria",
+      "attributeList": [
+        {
+          "type": "Normal",
+          "jsonPath": "userName"
+        },
+        {
+          "type": "Normal",
+          "jsonPath": "name"
+        },
+        {
+          "type": "Normal",
+          "jsonPath": "mobileNumber"
+        },
+        {
+          "type": "Normal",
+          "jsonPath": "aadhaarNumber"
+        },
+        {
+          "type": "Normal",
+          "jsonPath": "pan"
+        },
+        {
+          "type": "Normal",
+          "jsonPath": "emailId"
+        }
+      ]
+    },
+    "isActive": true
+  },
+  {
+    "id": "d733a617-afa6-4470-9d44-271975d94fd8",
+    "uniqueIdentifier": "BndDetail",
+    "schemaCode": "DataSecurity.EncryptionPolicy",
+    "data": {
+      "key": "BndDetail",
+      "attributeList": [
+        {
+          "type": "Normal",
+          "jsonPath": "mobileno"
+        },
+        {
+          "type": "Normal",
+          "jsonPath": "emailid"
+        },
+        {
+          "type": "Normal",
+          "jsonPath": "aadharno"
+        },
+        {
+          "type": "Normal",
+          "jsonPath": "icdcode"
+        }
+      ]
+    },
+    "isActive": true
+  },
+  {
+    "id": "679cdcf0-e4be-43f4-ad1f-38b04d2726b3",
+    "uniqueIdentifier": "User",
+    "schemaCode": "DataSecurity.EncryptionPolicy",
+    "data": {
+      "key": "User",
+      "attributeList": [
+        {
+          "type": "Normal",
+          "jsonPath": "name"
+        },
+        {
+          "type": "Normal",
+          "jsonPath": "mobileNumber"
+        },
+        {
+          "type": "Normal",
+          "jsonPath": "emailId"
+        },
+        {
+          "type": "Normal",
+          "jsonPath": "userName"
+        },
+        {
+          "type": "Normal",
+          "jsonPath": "altContactNumber"
+        },
+        {
+          "type": "Normal",
+          "jsonPath": "pan"
+        },
+        {
+          "type": "Normal",
+          "jsonPath": "aadhaarNumber"
+        },
+        {
+          "type": "Normal",
+          "jsonPath": "guardian"
+        },
+        {
+          "type": "Normal",
+          "jsonPath": "permanentAddress/address"
+        },
+        {
+          "type": "Normal",
+          "jsonPath": "correspondenceAddress/address"
+        },
+        {
+          "type": "Normal",
+          "jsonPath": "addresses/*/address"
+        }
+      ]
+    },
+    "isActive": true
+  }
+]

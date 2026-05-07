@@ -1,0 +1,592 @@
+[
+  {
+    "tenantId": "ke",
+    "uuid": "6463d60d-7177-49be-9c9f-29c10efd49e7",
+    "businessService": "PGR",
+    "business": "pgr-services",
+    "businessServiceSla": 432000000,
+    "states": [
+      {
+        "auditDetails": {
+          "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+          "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdTime": 1776034601428,
+          "lastModifiedTime": 1777615507246
+        },
+        "uuid": "313d0b1c-1601-4ac1-ad1a-7b9a831a3906",
+        "tenantId": "ke",
+        "businessServiceId": "6463d60d-7177-49be-9c9f-29c10efd49e7",
+        "sla": null,
+        "state": null,
+        "applicationStatus": null,
+        "docUploadRequired": false,
+        "isStartState": true,
+        "isTerminateState": false,
+        "isStateUpdatable": true,
+        "actions": [
+          {
+            "auditDetails": {
+              "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+              "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "createdTime": 1776034601428,
+              "lastModifiedTime": 1777615507246
+            },
+            "uuid": "81a98019-8ca8-4ff5-a62d-e8a42c31f5d8",
+            "tenantId": "ke",
+            "currentState": "313d0b1c-1601-4ac1-ad1a-7b9a831a3906",
+            "action": "APPLY",
+            "nextState": "aff44f73-6064-429d-a151-872505caa576",
+            "roles": [
+              "CITIZEN",
+              "CSR"
+            ],
+            "active": true
+          }
+        ]
+      },
+      {
+        "auditDetails": {
+          "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+          "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdTime": 1776034601428,
+          "lastModifiedTime": 1777615507246
+        },
+        "uuid": "aff44f73-6064-429d-a151-872505caa576",
+        "tenantId": "ke",
+        "businessServiceId": "6463d60d-7177-49be-9c9f-29c10efd49e7",
+        "sla": null,
+        "state": "PENDINGFORASSIGNMENT",
+        "applicationStatus": "PENDINGFORASSIGNMENT",
+        "docUploadRequired": false,
+        "isStartState": false,
+        "isTerminateState": false,
+        "isStateUpdatable": false,
+        "actions": [
+          {
+            "auditDetails": {
+              "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+              "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "createdTime": 1776034601428,
+              "lastModifiedTime": 1777615507246
+            },
+            "uuid": "d20517b3-9664-471a-89c9-f8349b815a5e",
+            "tenantId": "ke",
+            "currentState": "aff44f73-6064-429d-a151-872505caa576",
+            "action": "REJECT",
+            "nextState": "aa6c25eb-893b-4bff-92a1-7050a5b629b0",
+            "roles": [
+              "GRO",
+              "PGR_VIEWER"
+            ],
+            "active": true
+          },
+          {
+            "auditDetails": {
+              "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "createdTime": 1776845318683,
+              "lastModifiedTime": 1777615507246
+            },
+            "uuid": "9f1dad9b-5d99-407b-9b5b-526c7c525eaf",
+            "tenantId": "ke",
+            "currentState": "aff44f73-6064-429d-a151-872505caa576",
+            "action": "ESCALATE",
+            "nextState": "aff44f73-6064-429d-a151-872505caa576",
+            "roles": [
+              "GRO",
+              "PGR_VIEWER",
+              "SYSTEM"
+            ],
+            "active": true
+          },
+          {
+            "auditDetails": {
+              "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+              "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "createdTime": 1776034601428,
+              "lastModifiedTime": 1777615507246
+            },
+            "uuid": "99bad5cf-bdc2-4227-81a6-d7b00916c60f",
+            "tenantId": "ke",
+            "currentState": "aff44f73-6064-429d-a151-872505caa576",
+            "action": "ASSIGN",
+            "nextState": "9cb684b4-2a7b-4725-81e4-ff1c0e69f4f4",
+            "roles": [
+              "GRO",
+              "PGR_VIEWER"
+            ],
+            "active": true
+          },
+          {
+            "auditDetails": {
+              "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+              "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "createdTime": 1776034601428,
+              "lastModifiedTime": 1777615507246
+            },
+            "uuid": "cf7a7823-1b00-4581-8465-fdc57853ab10",
+            "tenantId": "ke",
+            "currentState": "aff44f73-6064-429d-a151-872505caa576",
+            "action": "COMMENT",
+            "nextState": "aff44f73-6064-429d-a151-872505caa576",
+            "roles": [
+              "CITIZEN"
+            ],
+            "active": true
+          },
+          {
+            "auditDetails": {
+              "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "createdTime": 1776919845054,
+              "lastModifiedTime": 1777615507246
+            },
+            "uuid": "f47de9ef-caff-4d29-be1f-b1547b317995",
+            "tenantId": "ke",
+            "currentState": "aff44f73-6064-429d-a151-872505caa576",
+            "action": "SLA_ESCALATE",
+            "nextState": "aff44f73-6064-429d-a151-872505caa576",
+            "roles": [
+              "AUTO_ESCALATE"
+            ],
+            "active": true
+          }
+        ]
+      },
+      {
+        "auditDetails": {
+          "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+          "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdTime": 1776034601428,
+          "lastModifiedTime": 1777615507246
+        },
+        "uuid": "7229bec4-827b-4d90-bb06-c4540f2a7b98",
+        "tenantId": "ke",
+        "businessServiceId": "6463d60d-7177-49be-9c9f-29c10efd49e7",
+        "sla": 300000,
+        "state": "PENDINGFORREASSIGNMENT",
+        "applicationStatus": "PENDINGFORREASSIGNMENT",
+        "docUploadRequired": false,
+        "isStartState": false,
+        "isTerminateState": false,
+        "isStateUpdatable": false,
+        "actions": [
+          {
+            "auditDetails": {
+              "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+              "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "createdTime": 1776034601428,
+              "lastModifiedTime": 1777615507246
+            },
+            "uuid": "3208cc28-2e75-487a-bcb9-bb6c80db2215",
+            "tenantId": "ke",
+            "currentState": "7229bec4-827b-4d90-bb06-c4540f2a7b98",
+            "action": "REJECT",
+            "nextState": "aa6c25eb-893b-4bff-92a1-7050a5b629b0",
+            "roles": [
+              "GRO",
+              "PGR_VIEWER"
+            ],
+            "active": true
+          },
+          {
+            "auditDetails": {
+              "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+              "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "createdTime": 1776034601428,
+              "lastModifiedTime": 1777615507246
+            },
+            "uuid": "f2945cab-6daf-4b7f-8e78-56a167a4f517",
+            "tenantId": "ke",
+            "currentState": "7229bec4-827b-4d90-bb06-c4540f2a7b98",
+            "action": "ASSIGN",
+            "nextState": "9cb684b4-2a7b-4725-81e4-ff1c0e69f4f4",
+            "roles": [
+              "GRO",
+              "PGR_VIEWER"
+            ],
+            "active": true
+          },
+          {
+            "auditDetails": {
+              "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+              "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "createdTime": 1776034601428,
+              "lastModifiedTime": 1777615507246
+            },
+            "uuid": "3f8e35fd-d48b-4b5c-8884-502bfd30a1bc",
+            "tenantId": "ke",
+            "currentState": "7229bec4-827b-4d90-bb06-c4540f2a7b98",
+            "action": "COMMENT",
+            "nextState": "7229bec4-827b-4d90-bb06-c4540f2a7b98",
+            "roles": [
+              "CITIZEN"
+            ],
+            "active": true
+          }
+        ]
+      },
+      {
+        "auditDetails": {
+          "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+          "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdTime": 1776034601428,
+          "lastModifiedTime": 1777615507246
+        },
+        "uuid": "9cb684b4-2a7b-4725-81e4-ff1c0e69f4f4",
+        "tenantId": "ke",
+        "businessServiceId": "6463d60d-7177-49be-9c9f-29c10efd49e7",
+        "sla": 300000,
+        "state": "PENDINGATLME",
+        "applicationStatus": "PENDINGATLME",
+        "docUploadRequired": false,
+        "isStartState": false,
+        "isTerminateState": false,
+        "isStateUpdatable": false,
+        "actions": [
+          {
+            "auditDetails": {
+              "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "createdTime": 1776919845054,
+              "lastModifiedTime": 1777615507246
+            },
+            "uuid": "16dd9374-2616-4045-848f-616039c8b0c3",
+            "tenantId": "ke",
+            "currentState": "9cb684b4-2a7b-4725-81e4-ff1c0e69f4f4",
+            "action": "SLA_ESCALATE",
+            "nextState": "9cb684b4-2a7b-4725-81e4-ff1c0e69f4f4",
+            "roles": [
+              "AUTO_ESCALATE"
+            ],
+            "active": true
+          },
+          {
+            "auditDetails": {
+              "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "createdTime": 1776845318683,
+              "lastModifiedTime": 1777615507246
+            },
+            "uuid": "4dd1355c-c4fc-4630-abbd-ccaaf1352b67",
+            "tenantId": "ke",
+            "currentState": "9cb684b4-2a7b-4725-81e4-ff1c0e69f4f4",
+            "action": "ESCALATE",
+            "nextState": "9cb684b4-2a7b-4725-81e4-ff1c0e69f4f4",
+            "roles": [
+              "GRO",
+              "PGR_LME",
+              "PGR_VIEWER",
+              "SYSTEM"
+            ],
+            "active": true
+          },
+          {
+            "auditDetails": {
+              "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+              "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "createdTime": 1776034601428,
+              "lastModifiedTime": 1777615507246
+            },
+            "uuid": "0c46f407-2049-41a1-9a68-a3ba342ccf3c",
+            "tenantId": "ke",
+            "currentState": "9cb684b4-2a7b-4725-81e4-ff1c0e69f4f4",
+            "action": "RESOLVE",
+            "nextState": "0e2f201a-f57d-46d5-a43e-300326565176",
+            "roles": [
+              "PGR_LME",
+              "PGR_VIEWER"
+            ],
+            "active": true
+          },
+          {
+            "auditDetails": {
+              "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+              "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "createdTime": 1776034601428,
+              "lastModifiedTime": 1777615507246
+            },
+            "uuid": "56f3437f-e6bc-47ed-95c8-2acc6269f0ce",
+            "tenantId": "ke",
+            "currentState": "9cb684b4-2a7b-4725-81e4-ff1c0e69f4f4",
+            "action": "REASSIGN",
+            "nextState": "7229bec4-827b-4d90-bb06-c4540f2a7b98",
+            "roles": [
+              "PGR_LME",
+              "PGR_VIEWER"
+            ],
+            "active": true
+          },
+          {
+            "auditDetails": {
+              "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+              "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "createdTime": 1776034601428,
+              "lastModifiedTime": 1777615507246
+            },
+            "uuid": "2f677a3c-303a-4313-a417-5bce674612f4",
+            "tenantId": "ke",
+            "currentState": "9cb684b4-2a7b-4725-81e4-ff1c0e69f4f4",
+            "action": "COMMENT",
+            "nextState": "9cb684b4-2a7b-4725-81e4-ff1c0e69f4f4",
+            "roles": [
+              "CITIZEN"
+            ],
+            "active": true
+          }
+        ]
+      },
+      {
+        "auditDetails": {
+          "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+          "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdTime": 1776034601428,
+          "lastModifiedTime": 1777615507246
+        },
+        "uuid": "aa6c25eb-893b-4bff-92a1-7050a5b629b0",
+        "tenantId": "ke",
+        "businessServiceId": "6463d60d-7177-49be-9c9f-29c10efd49e7",
+        "sla": 300000,
+        "state": "REJECTED",
+        "applicationStatus": "REJECTED",
+        "docUploadRequired": false,
+        "isStartState": false,
+        "isTerminateState": true,
+        "isStateUpdatable": false,
+        "actions": [
+          {
+            "auditDetails": {
+              "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+              "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "createdTime": 1776034601428,
+              "lastModifiedTime": 1777615507246
+            },
+            "uuid": "dd383c1a-283e-48df-8331-22c261d76872",
+            "tenantId": "ke",
+            "currentState": "aa6c25eb-893b-4bff-92a1-7050a5b629b0",
+            "action": "REOPEN",
+            "nextState": "aff44f73-6064-429d-a151-872505caa576",
+            "roles": [
+              "CFC",
+              "CITIZEN",
+              "CSR",
+              "PGR_VIEWER"
+            ],
+            "active": true
+          },
+          {
+            "auditDetails": {
+              "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+              "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "createdTime": 1776034601428,
+              "lastModifiedTime": 1777615507246
+            },
+            "uuid": "2a185242-7dff-47c1-ad5e-9518c8120ecf",
+            "tenantId": "ke",
+            "currentState": "aa6c25eb-893b-4bff-92a1-7050a5b629b0",
+            "action": "RATE",
+            "nextState": "8d3fae49-1d22-46db-a21a-f0c32e074a64",
+            "roles": [
+              "CFC",
+              "CITIZEN"
+            ],
+            "active": true
+          },
+          {
+            "auditDetails": {
+              "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+              "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "createdTime": 1776034601428,
+              "lastModifiedTime": 1777615507246
+            },
+            "uuid": "56e65cdc-9711-40a3-9538-24dddaaed09b",
+            "tenantId": "ke",
+            "currentState": "aa6c25eb-893b-4bff-92a1-7050a5b629b0",
+            "action": "COMMENT",
+            "nextState": "aa6c25eb-893b-4bff-92a1-7050a5b629b0",
+            "roles": [
+              "CITIZEN"
+            ],
+            "active": true
+          }
+        ]
+      },
+      {
+        "auditDetails": {
+          "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+          "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdTime": 1776034601428,
+          "lastModifiedTime": 1777615507246
+        },
+        "uuid": "0e2f201a-f57d-46d5-a43e-300326565176",
+        "tenantId": "ke",
+        "businessServiceId": "6463d60d-7177-49be-9c9f-29c10efd49e7",
+        "sla": 300000,
+        "state": "RESOLVED",
+        "applicationStatus": "RESOLVED",
+        "docUploadRequired": false,
+        "isStartState": false,
+        "isTerminateState": true,
+        "isStateUpdatable": false,
+        "actions": [
+          {
+            "auditDetails": {
+              "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+              "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "createdTime": 1776034601428,
+              "lastModifiedTime": 1777615507246
+            },
+            "uuid": "298db50c-962c-414c-99dc-4ea604a83590",
+            "tenantId": "ke",
+            "currentState": "0e2f201a-f57d-46d5-a43e-300326565176",
+            "action": "REOPEN",
+            "nextState": "aff44f73-6064-429d-a151-872505caa576",
+            "roles": [
+              "CFC",
+              "CITIZEN",
+              "CSR",
+              "PGR_VIEWER"
+            ],
+            "active": true
+          },
+          {
+            "auditDetails": {
+              "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+              "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "createdTime": 1776034601428,
+              "lastModifiedTime": 1777615507246
+            },
+            "uuid": "c8efcd1d-179f-4099-bfdb-888d44efefac",
+            "tenantId": "ke",
+            "currentState": "0e2f201a-f57d-46d5-a43e-300326565176",
+            "action": "COMMENT",
+            "nextState": "0e2f201a-f57d-46d5-a43e-300326565176",
+            "roles": [
+              "CITIZEN"
+            ],
+            "active": true
+          },
+          {
+            "auditDetails": {
+              "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+              "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+              "createdTime": 1776034601428,
+              "lastModifiedTime": 1777615507246
+            },
+            "uuid": "59214370-8e13-487b-b1b5-4976c90b78e0",
+            "tenantId": "ke",
+            "currentState": "0e2f201a-f57d-46d5-a43e-300326565176",
+            "action": "RATE",
+            "nextState": "ea43e26b-2210-4932-a1a7-6b174ef92065",
+            "roles": [
+              "CFC",
+              "CITIZEN"
+            ],
+            "active": true
+          }
+        ]
+      },
+      {
+        "auditDetails": {
+          "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+          "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdTime": 1776034601428,
+          "lastModifiedTime": 1777615507246
+        },
+        "uuid": "8d3fae49-1d22-46db-a21a-f0c32e074a64",
+        "tenantId": "ke",
+        "businessServiceId": "6463d60d-7177-49be-9c9f-29c10efd49e7",
+        "sla": null,
+        "state": "CLOSEDAFTERREJECTION",
+        "applicationStatus": "CLOSEDAFTERREJECTION",
+        "docUploadRequired": false,
+        "isStartState": false,
+        "isTerminateState": true,
+        "isStateUpdatable": false,
+        "actions": null
+      },
+      {
+        "auditDetails": {
+          "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+          "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdTime": 1776034601428,
+          "lastModifiedTime": 1777615507246
+        },
+        "uuid": "ea43e26b-2210-4932-a1a7-6b174ef92065",
+        "tenantId": "ke",
+        "businessServiceId": "6463d60d-7177-49be-9c9f-29c10efd49e7",
+        "sla": null,
+        "state": "CLOSEDAFTERRESOLUTION",
+        "applicationStatus": "CLOSEDAFTERRESOLUTION",
+        "docUploadRequired": false,
+        "isStartState": false,
+        "isTerminateState": true,
+        "isStateUpdatable": false,
+        "actions": null
+      },
+      {
+        "auditDetails": {
+          "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+          "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdTime": 1776034601428,
+          "lastModifiedTime": 1777615507246
+        },
+        "uuid": "22ed2889-0e28-48da-b9fc-db6084962810",
+        "tenantId": "ke",
+        "businessServiceId": "6463d60d-7177-49be-9c9f-29c10efd49e7",
+        "sla": 300000,
+        "state": "PENDINGATSUPERVISOR",
+        "applicationStatus": "PENDINGATSUPERVISOR",
+        "docUploadRequired": false,
+        "isStartState": false,
+        "isTerminateState": false,
+        "isStateUpdatable": false,
+        "actions": null
+      },
+      {
+        "auditDetails": {
+          "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+          "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdTime": 1776034601428,
+          "lastModifiedTime": 1777615507246
+        },
+        "uuid": "2b514da8-e64a-4350-8d1a-2064e8f973cd",
+        "tenantId": "ke",
+        "businessServiceId": "6463d60d-7177-49be-9c9f-29c10efd49e7",
+        "sla": null,
+        "state": "RESOLVEDBYSUPERVISOR",
+        "applicationStatus": "RESOLVEDBYSUPERVISOR",
+        "docUploadRequired": false,
+        "isStartState": false,
+        "isTerminateState": true,
+        "isStateUpdatable": false,
+        "actions": null
+      },
+      {
+        "auditDetails": {
+          "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+          "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+          "createdTime": 1776034601428,
+          "lastModifiedTime": 1777615507246
+        },
+        "uuid": "9e5f79d4-db80-48f3-a668-813cfec2d7b2",
+        "tenantId": "ke",
+        "businessServiceId": "6463d60d-7177-49be-9c9f-29c10efd49e7",
+        "sla": null,
+        "state": "CANCELLED",
+        "applicationStatus": "CANCELLED",
+        "docUploadRequired": false,
+        "isStartState": false,
+        "isTerminateState": true,
+        "isStateUpdatable": false,
+        "actions": null
+      }
+    ],
+    "auditDetails": {
+      "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+      "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+      "createdTime": 1776034601428,
+      "lastModifiedTime": 1777615507246
+    }
+  }
+]

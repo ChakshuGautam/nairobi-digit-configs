@@ -1,0 +1,22 @@
+[
+  {
+    "id": "7fbcb90d-0002-4f77-9be9-fab5f2c16d39",
+    "uniqueIdentifier": "SCIENCE",
+    "schemaCode": "egov-hrms.Specalization",
+    "data": {
+      "code": "SCIENCE",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "80075935-6fbc-493d-a48c-9584f7158b37",
+    "uniqueIdentifier": "ARTS",
+    "schemaCode": "egov-hrms.Specalization",
+    "data": {
+      "code": "ARTS",
+      "active": true
+    },
+    "isActive": true
+  }
+]

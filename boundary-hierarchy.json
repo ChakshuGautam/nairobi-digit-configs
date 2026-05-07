@@ -1,0 +1,71 @@
+{
+    "ResponseInfo": {
+        "apiId": "Rainmaker",
+        "ver": ".01",
+        "ts": null,
+        "resMsgId": "uief87324",
+        "msgId": "20170310130900|en_IN",
+        "status": "successful"
+    },
+    "totalCount": 2,
+    "BoundaryHierarchy": [
+        {
+            "id": "3cfa5524-bb54-44aa-9d5f-85d64873bf12",
+            "tenantId": "ke",
+            "hierarchyType": "REVENUE",
+            "boundaryHierarchy": [
+                {
+                    "boundaryType": "County",
+                    "parentBoundaryType": null,
+                    "active": true
+                },
+                {
+                    "boundaryType": "Sub county",
+                    "parentBoundaryType": "County",
+                    "active": true
+                },
+                {
+                    "boundaryType": "Wards",
+                    "parentBoundaryType": "Sub county",
+                    "active": true
+                }
+            ],
+            "auditDetails": {
+                "createdBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+                "lastModifiedBy": "ef0947ca-a9ab-437d-af14-957c2e921c5b",
+                "createdTime": 1777537362829,
+                "lastModifiedTime": 1777537362829
+            },
+            "boundaryHierarchyJsonNode": null
+        },
+        {
+            "id": "488133a3-24ac-426b-a68b-7fb9c6f4ed52",
+            "tenantId": "ke",
+            "hierarchyType": "ADMIN",
+            "boundaryHierarchy": [
+                {
+                    "boundaryType": "County",
+                    "parentBoundaryType": null,
+                    "active": true
+                },
+                {
+                    "boundaryType": "SubCounty",
+                    "parentBoundaryType": "County",
+                    "active": true
+                },
+                {
+                    "boundaryType": "Ward",
+                    "parentBoundaryType": "SubCounty",
+                    "active": true
+                }
+            ],
+            "auditDetails": {
+                "createdBy": "system",
+                "lastModifiedBy": "system",
+                "createdTime": 1776059473000,
+                "lastModifiedTime": 1776059473000
+            },
+            "boundaryHierarchyJsonNode": null
+        }
+    ]
+}

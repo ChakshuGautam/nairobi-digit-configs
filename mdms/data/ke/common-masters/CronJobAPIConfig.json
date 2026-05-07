@@ -1,0 +1,20 @@
+[
+  {
+    "id": "f2e48ea2-5f85-42ab-9fda-d9e7905226e8",
+    "uniqueIdentifier": "daily.http://egov-workflow-v2.core-dev:8080/egov-workflow-v2/egov-wf/auto/Incident/_escalate?tenantId=pg",
+    "schemaCode": "common-masters.CronJobAPIConfig",
+    "data": {
+      "url": "http://egov-workflow-v2.core-dev:8080/egov-workflow-v2/egov-wf/auto/Incident/_escalate?tenantId=pg",
+      "active": "true",
+      "header": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "jobName": "daily",
+      "payload": {
+        "RequestInfo": "{DEFAULT_REQUESTINFO}"
+      }
+    },
+    "isActive": true
+  }
+]

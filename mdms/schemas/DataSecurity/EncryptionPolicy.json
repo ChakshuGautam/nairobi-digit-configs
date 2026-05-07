@@ -1,0 +1,50 @@
+{
+  "id": "ffacb5f4-6421-4728-95b8-f680cf6525f8",
+  "tenantId": "ke",
+  "code": "DataSecurity.EncryptionPolicy",
+  "description": "DataSecurity.EncryptionPolicy",
+  "definition": {
+    "type": "object",
+    "title": "Generated schema for Root",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "required": [
+      "key",
+      "attributeList"
+    ],
+    "x-unique": [
+      "key"
+    ],
+    "properties": {
+      "key": {
+        "type": "string"
+      },
+      "attributeList": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "jsonPath",
+            "type"
+          ],
+          "properties": {
+            "type": {
+              "type": "string"
+            },
+            "jsonPath": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "x-ref-schema": [],
+    "additionalProperties": false
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "lastModifiedBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "createdTime": 1776034414078,
+    "lastModifiedTime": 1776034414078
+  }
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "608f2a97-3735-4846-9e95-dece96245dea",
+    "uniqueIdentifier": "008",
+    "schemaCode": "DataSecurity.MaskingPatterns",
+    "data": {
+      "pattern": "(?<=.).(?=.{2})",
+      "patternId": "008"
+    },
+    "isActive": true
+  },
+  {
+    "id": "976f2d8a-e839-4e9a-b7bd-d571cb4f0b8f",
+    "uniqueIdentifier": "007",
+    "schemaCode": "DataSecurity.MaskingPatterns",
+    "data": {
+      "pattern": "(?<=.).(?=.{3})",
+      "patternId": "007"
+    },
+    "isActive": true
+  },
+  {
+    "id": "f9f1affa-1e4d-4125-889c-7710cba357dc",
+    "uniqueIdentifier": "006",
+    "schemaCode": "DataSecurity.MaskingPatterns",
+    "data": {
+      "pattern": "\\w(?=(?:[ \\w]*\\w){2}$)",
+      "patternId": "006"
+    },
+    "isActive": true
+  },
+  {
+    "id": "89bd59d4-99bd-4fa4-8420-b8a6aa18b32d",
+    "uniqueIdentifier": "005",
+    "schemaCode": "DataSecurity.MaskingPatterns",
+    "data": {
+      "pattern": "[A-Za-z\u00c0-\u02150-9(),-_., ]",
+      "patternId": "005"
+    },
+    "isActive": true
+  },
+  {
+    "id": "0d9a59ef-99a3-4057-9c1f-a588315ec5f1",
+    "uniqueIdentifier": "004",
+    "schemaCode": "DataSecurity.MaskingPatterns",
+    "data": {
+      "pattern": "(?<=.)[^@\\n](?=[^@\\n]*?@)|(?:(?<=@.)|(?!^)\\G(?=[^@\\n]*$)).(?!$)",
+      "patternId": "004"
+    },
+    "isActive": true
+  },
+  {
+    "id": "f1b115a8-344c-46b2-a1f1-a7103861b0f1",
+    "uniqueIdentifier": "003",
+    "schemaCode": "DataSecurity.MaskingPatterns",
+    "data": {
+      "pattern": ".(?=.{2})",
+      "patternId": "003"
+    },
+    "isActive": true
+  },
+  {
+    "id": "01a0db22-a37f-41ea-ac13-1975f85c5f4f",
+    "uniqueIdentifier": "002",
+    "schemaCode": "DataSecurity.MaskingPatterns",
+    "data": {
+      "pattern": "\\B[a-zA-Z0-9]",
+      "patternId": "002"
+    },
+    "isActive": true
+  },
+  {
+    "id": "002ab057-4eb2-468e-b3db-c9d71b0b8417",
+    "uniqueIdentifier": "001",
+    "schemaCode": "DataSecurity.MaskingPatterns",
+    "data": {
+      "pattern": ".(?=.{4})",
+      "patternId": "001"
+    },
+    "isActive": true
+  }
+]

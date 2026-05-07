@@ -1,0 +1,49 @@
+[
+  {
+    "id": "f829d8bc-e5d4-445c-91e4-bf0a9e048600",
+    "uniqueIdentifier": "Nairobi City.ke.nairobi",
+    "schemaCode": "common-masters.StateInfo",
+    "data": {
+      "code": "ke.nairobi",
+      "name": "Nairobi City",
+      "logoUrl": "https://naipepea.digit.org/brand/header-logo.svg",
+      "bannerUrl": "https://naipepea.digit.org/brand/citizen-banner.svg",
+      "languages": [
+        {
+          "label": "ENGLISH",
+          "value": "en_IN"
+        },
+        {
+          "label": "SWAHILI",
+          "value": "sw_KE"
+        },
+        {
+          "label": "French",
+          "value": "fr_FR"
+        },
+        {
+          "label": "German",
+          "value": "de_DE"
+        }
+      ],
+      "statelogo": "https://naipepea.digit.org/brand/header-logo.svg",
+      "defaultUrl": {
+        "citizen": "/digit-ui/citizen",
+        "employee": "/digit-ui/employee"
+      },
+      "logoUrlWhite": "https://naipepea.digit.org/brand/header-logo-white.svg",
+      "hasLocalisation": true,
+      "localizationModules": [
+        {
+          "label": "rainmaker-common",
+          "value": "rainmaker-common"
+        },
+        {
+          "label": "rainmaker-pgr",
+          "value": "rainmaker-pgr"
+        }
+      ]
+    },
+    "isActive": true
+  }
+]

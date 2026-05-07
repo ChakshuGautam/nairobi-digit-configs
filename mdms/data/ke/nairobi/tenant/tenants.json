@@ -1,0 +1,157 @@
+[
+  {
+    "id": "4d683f47-6a6e-42f2-a607-bb9a083331d3",
+    "uniqueIdentifier": "ke.testcity",
+    "schemaCode": "tenant.tenants",
+    "data": {
+      "city": {
+        "code": "ke.testcity",
+        "name": "My City",
+        "latitude": -1.2921,
+        "ulbGrade": "City",
+        "longitude": 36.8219,
+        "districtCode": "TESTCITY",
+        "districtName": "My District",
+        "districtTenantCode": "ke.nairobi"
+      },
+      "code": "ke.testcity",
+      "name": "Test City Council",
+      "type": "City",
+      "logoId": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mombasa_County_Coat_of_Arms.png",
+      "address": "My City, My District",
+      "emailId": "info@ke-testcity.gov.in",
+      "imageId": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mombasa_County_Coat_of_Arms.png",
+      "tenantId": "ke.nairobi",
+      "domainUrl": "https://ke-testcity.digit.org",
+      "description": "Test City Council",
+      "OfficeTimings": {
+        "Mon - Fri": "9:00 AM - 6:00 PM"
+      },
+      "contactNumber": "1800-000-0000"
+    },
+    "isActive": true
+  },
+  {
+    "id": "d4689d15-50ce-44a5-9446-c43f641bb357",
+    "uniqueIdentifier": "ke.mombasa",
+    "schemaCode": "tenant.tenants",
+    "data": {
+      "city": {
+        "code": "ke.mombasa",
+        "name": "Mombasa",
+        "latitude": 28.6139,
+        "ulbGrade": "City",
+        "longitude": 77.209,
+        "districtCode": "MOMBASA",
+        "districtName": "Main District",
+        "districtTenantCode": "ke.nairobi"
+      },
+      "code": "ke.mombasa",
+      "name": "Mombasa",
+      "type": "City",
+      "logoId": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mombasa_County_Coat_of_Arms.png",
+      "address": "Mombasa, Main District",
+      "emailId": "info@ke-mombasa.gov.in",
+      "imageId": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mombasa_County_Coat_of_Arms.png",
+      "tenantId": "ke.nairobi",
+      "domainUrl": "https://ke-mombasa.digit.org",
+      "description": "Mombasa",
+      "OfficeTimings": {
+        "Mon - Fri": "9:00 AM - 6:00 PM"
+      },
+      "contactNumber": "1800-000-0000"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a051c543-4e88-4554-a0fd-2917f491c1f0",
+    "uniqueIdentifier": "ke.testzone",
+    "schemaCode": "tenant.tenants",
+    "data": {
+      "city": {
+        "code": "ke.testzone",
+        "name": "Test Zone",
+        "latitude": -1.2921,
+        "ulbGrade": "City",
+        "longitude": 36.8219,
+        "districtCode": "TESTZONE",
+        "districtName": "Testland",
+        "districtTenantCode": "ke.nairobi"
+      },
+      "code": "ke.testzone",
+      "name": "Test Zone Municipal Council",
+      "type": "City",
+      "logoId": "https://example.com/logo.png",
+      "address": "Test Zone, Testland",
+      "emailId": "info@ke-testzone.gov.in",
+      "imageId": "https://example.com/logo.png",
+      "tenantId": "ke.nairobi",
+      "domainUrl": "https://ke-testzone.digit.org",
+      "description": "Test Zone Municipal Council",
+      "OfficeTimings": {
+        "Mon - Fri": "9:00 AM - 6:00 PM"
+      },
+      "contactNumber": "1800-000-0000"
+    },
+    "isActive": true
+  },
+  {
+    "id": "4546c47d-68ea-4541-9df1-7fc78746c33b",
+    "uniqueIdentifier": "ke.nairobi",
+    "schemaCode": "tenant.tenants",
+    "data": {
+      "city": {
+        "code": "KE_NAIROBI",
+        "name": "Nairobi City",
+        "districtName": "Nairobi City"
+      },
+      "code": "ke.nairobi",
+      "name": "Nairobi City",
+      "type": "CITY",
+      "pincode": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        502,
+        503,
+        511,
+        517,
+        518,
+        520,
+        600,
+        603,
+        604,
+        605,
+        606,
+        608,
+        609,
+        610,
+        611,
+        612,
+        613,
+        614,
+        615,
+        616,
+        617,
+        618,
+        619,
+        620,
+        621,
+        622,
+        623,
+        625,
+        628,
+        629,
+        700,
+        800,
+        801,
+        900,
+        902
+      ],
+      "tenantId": "ke.nairobi"
+    },
+    "isActive": true
+  }
+]

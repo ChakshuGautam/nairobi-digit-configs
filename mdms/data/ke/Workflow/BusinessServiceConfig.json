@@ -1,0 +1,22 @@
+[
+  {
+    "id": "51a2666d-0481-4964-a8cb-c4642f9f418f",
+    "uniqueIdentifier": "FIRENOC",
+    "schemaCode": "Workflow.BusinessServiceConfig",
+    "data": {
+      "code": "FIRENOC",
+      "isStateLevel": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "80804d60-6788-4414-8e6f-35c11082fd8d",
+    "uniqueIdentifier": "NEWTL",
+    "schemaCode": "Workflow.BusinessServiceConfig",
+    "data": {
+      "code": "NEWTL",
+      "isStateLevel": true
+    },
+    "isActive": true
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "4426e202-1de6-49b6-9939-659f9cf91b48",
+    "uniqueIdentifier": "NewTL",
+    "schemaCode": "Workflow.AutoEscalationStatesToIgnore",
+    "data": {
+      "state": [
+        "INITIATED",
+        "PENDINGAPPROVAL"
+      ],
+      "module": "TL",
+      "businessService": "NewTL"
+    },
+    "isActive": true
+  }
+]

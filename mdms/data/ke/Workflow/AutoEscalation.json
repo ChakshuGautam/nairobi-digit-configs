@@ -1,0 +1,130 @@
+[
+  {
+    "id": "5b98b0c7-64f2-4b51-a49c-230fb6cef6ff",
+    "uniqueIdentifier": "RESOLVED.Incident",
+    "schemaCode": "Workflow.AutoEscalation",
+    "data": {
+      "state": "RESOLVED",
+      "topic": "im-auto-escalation",
+      "action": "CLOSE",
+      "active": "true",
+      "module": "im-services",
+      "stateSLA": 3.0,
+      "businessSLA": 3456,
+      "businessService": "Incident"
+    },
+    "isActive": true
+  },
+  {
+    "id": "e9c71a14-7d6b-4740-82c2-26502c6a3860",
+    "uniqueIdentifier": "REJECTED.Incident",
+    "schemaCode": "Workflow.AutoEscalation",
+    "data": {
+      "state": "REJECTED",
+      "topic": "im-auto-escalation",
+      "action": "CLOSE",
+      "active": "true",
+      "module": "im-services",
+      "stateSLA": 3.0,
+      "businessSLA": 3456,
+      "businessService": "Incident"
+    },
+    "isActive": true
+  },
+  {
+    "id": "00ddcfb3-1dcf-4283-9e2c-d5c07b5ae0b9",
+    "uniqueIdentifier": "REJECTED.Incident_Low",
+    "schemaCode": "Workflow.AutoEscalation",
+    "data": {
+      "state": "REJECTED",
+      "topic": "im-auto-escalation",
+      "action": "CLOSE",
+      "active": "true",
+      "module": "im-services",
+      "stateSLA": 3.0,
+      "businessSLA": 3456,
+      "businessService": "Incident_Low"
+    },
+    "isActive": true
+  },
+  {
+    "id": "bc433480-d59e-4554-99f0-2792506e1782",
+    "uniqueIdentifier": "REJECTED.Incident_High",
+    "schemaCode": "Workflow.AutoEscalation",
+    "data": {
+      "state": "REJECTED",
+      "topic": "im-auto-escalation",
+      "action": "CLOSE",
+      "active": "true",
+      "module": "im-services",
+      "stateSLA": 3.0,
+      "businessSLA": 3456,
+      "businessService": "Incident_High"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a49c9cc0-0a69-49eb-bbca-14a809c2a27a",
+    "uniqueIdentifier": "REJECTED.Incident_Medium",
+    "schemaCode": "Workflow.AutoEscalation",
+    "data": {
+      "state": "REJECTED",
+      "topic": "im-auto-escalation",
+      "action": "CLOSE",
+      "active": "true",
+      "module": "im-services",
+      "stateSLA": 3.0,
+      "businessSLA": 3456,
+      "businessService": "Incident_Medium"
+    },
+    "isActive": true
+  },
+  {
+    "id": "53c57886-88cc-460e-9475-e8d0eae3edf3",
+    "uniqueIdentifier": "RESOLVED.Incident_Medium",
+    "schemaCode": "Workflow.AutoEscalation",
+    "data": {
+      "state": "RESOLVED",
+      "topic": "im-auto-escalation",
+      "action": "CLOSE",
+      "active": "true",
+      "module": "im-services",
+      "stateSLA": 3.0,
+      "businessSLA": 3456,
+      "businessService": "Incident_Medium"
+    },
+    "isActive": true
+  },
+  {
+    "id": "3b549d17-00f8-46c7-ae61-f4e0fc3882ec",
+    "uniqueIdentifier": "RESOLVED.Incident_High",
+    "schemaCode": "Workflow.AutoEscalation",
+    "data": {
+      "state": "RESOLVED",
+      "topic": "im-auto-escalation",
+      "action": "CLOSE",
+      "active": "true",
+      "module": "im-services",
+      "stateSLA": 3.0,
+      "businessSLA": 3456,
+      "businessService": "Incident_High"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a3479a37-e673-454a-bd41-c4d670791c67",
+    "uniqueIdentifier": "RESOLVED.Incident_Low",
+    "schemaCode": "Workflow.AutoEscalation",
+    "data": {
+      "state": "RESOLVED",
+      "topic": "im-auto-escalation",
+      "action": "CLOSE",
+      "active": "true",
+      "module": "im-services",
+      "stateSLA": 3.0,
+      "businessSLA": 3456,
+      "businessService": "Incident_Low"
+    },
+    "isActive": true
+  }
+]

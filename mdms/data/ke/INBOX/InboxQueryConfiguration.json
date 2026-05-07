@@ -1,0 +1,162 @@
+[
+  {
+    "id": "54c2d624-05e8-4c42-b48b-df84251cf0ad",
+    "uniqueIdentifier": "pgr-services.inbox-pgr-services",
+    "schemaCode": "INBOX.InboxQueryConfiguration",
+    "data": {
+      "index": "inbox-pgr-services",
+      "module": "pgr-services",
+      "sortBy": {
+        "path": "Data.service.auditDetails.createdTime",
+        "defaultOrder": "ASC"
+      },
+      "sourceFilterPathList": [
+        "Data.currentProcessInstance",
+        "Data.service.serviceRequestId",
+        "Data.service.address.locality.code",
+        "Data.service.applicationStatus",
+        "Data.service.citizen",
+        "Data.service.auditDetails.createdTime",
+        "Data.auditDetails",
+        "Data.tenantId"
+      ],
+      "allowedSearchCriteria": [
+        {
+          "name": "area",
+          "path": "Data.service.address.locality.code.keyword",
+          "operator": "EQUAL",
+          "isMandatory": false
+        },
+        {
+          "name": "status",
+          "path": "Data.currentProcessInstance.state.uuid.keyword",
+          "operator": "EQUAL",
+          "isMandatory": false
+        },
+        {
+          "name": "assignedToMe",
+          "path": "Data.workflow.assignes.*.uuid.keyword",
+          "operator": "EQUAL",
+          "isMandatory": false
+        },
+        {
+          "name": "fromDate",
+          "path": "Data.service.auditDetails.createdTime",
+          "operator": "GTE",
+          "isMandatory": false
+        },
+        {
+          "name": "toDate",
+          "path": "Data.service.auditDetails.createdTime",
+          "operator": "LTE",
+          "isMandatory": false
+        },
+        {
+          "name": "complaintNumber",
+          "path": "Data.service.serviceRequestId.keyword",
+          "operator": "EQUAL",
+          "isMandatory": false
+        },
+        {
+          "name": "mobileNumber",
+          "path": "Data.service.citizen.mobileNumber.keyword",
+          "operator": "EQUAL",
+          "isMandatory": false
+        },
+        {
+          "name": "tenantId",
+          "path": "Data.service.tenantId.keyword",
+          "operator": "EQUAL",
+          "isMandatory": false
+        },
+        {
+          "name": "assignee",
+          "path": "Data.currentProcessInstance.assignes.uuid.keyword",
+          "operator": "EQUAL",
+          "isMandatory": false
+        }
+      ]
+    },
+    "isActive": true
+  },
+  {
+    "id": "f6e14a6b-98f5-43a6-b248-8f32e4ae42ae",
+    "uniqueIdentifier": "RAINMAKER-PGR.inbox-pgr-services",
+    "schemaCode": "INBOX.InboxQueryConfiguration",
+    "data": {
+      "index": "inbox-pgr-services",
+      "module": "RAINMAKER-PGR",
+      "sortBy": {
+        "path": "Data.service.auditDetails.createdTime",
+        "defaultOrder": "ASC"
+      },
+      "sourceFilterPathList": [
+        "Data.currentProcessInstance",
+        "Data.service.serviceRequestId",
+        "Data.service.address.locality.code",
+        "Data.service.applicationStatus",
+        "Data.service.citizen",
+        "Data.service.auditDetails.createdTime",
+        "Data.auditDetails",
+        "Data.tenantId"
+      ],
+      "allowedSearchCriteria": [
+        {
+          "name": "area",
+          "path": "Data.service.address.locality.code.keyword",
+          "operator": "EQUAL",
+          "isMandatory": false
+        },
+        {
+          "name": "status",
+          "path": "Data.currentProcessInstance.state.uuid.keyword",
+          "operator": "EQUAL",
+          "isMandatory": false
+        },
+        {
+          "name": "assignedToMe",
+          "path": "Data.workflow.assignes.*.uuid.keyword",
+          "operator": "EQUAL",
+          "isMandatory": false
+        },
+        {
+          "name": "fromDate",
+          "path": "Data.service.auditDetails.createdTime",
+          "operator": "GTE",
+          "isMandatory": false
+        },
+        {
+          "name": "toDate",
+          "path": "Data.service.auditDetails.createdTime",
+          "operator": "LTE",
+          "isMandatory": false
+        },
+        {
+          "name": "complaintNumber",
+          "path": "Data.service.serviceRequestId.keyword",
+          "operator": "EQUAL",
+          "isMandatory": false
+        },
+        {
+          "name": "mobileNumber",
+          "path": "Data.service.citizen.mobileNumber.keyword",
+          "operator": "EQUAL",
+          "isMandatory": false
+        },
+        {
+          "name": "tenantId",
+          "path": "Data.service.tenantId.keyword",
+          "operator": "EQUAL",
+          "isMandatory": false
+        },
+        {
+          "name": "assignee",
+          "path": "Data.currentProcessInstance.assignes.uuid.keyword",
+          "operator": "EQUAL",
+          "isMandatory": false
+        }
+      ]
+    },
+    "isActive": true
+  }
+]

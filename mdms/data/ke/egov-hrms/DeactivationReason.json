@@ -1,0 +1,22 @@
+[
+  {
+    "id": "043767f7-5eb9-4890-bff9-7b8e7c19ae63",
+    "uniqueIdentifier": "ORDERBYCOMMISSIONER",
+    "schemaCode": "egov-hrms.DeactivationReason",
+    "data": {
+      "code": "ORDERBYCOMMISSIONER",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "51316562-9594-492b-9e87-b5e4a22989a1",
+    "uniqueIdentifier": "OTHERS",
+    "schemaCode": "egov-hrms.DeactivationReason",
+    "data": {
+      "code": "OTHERS",
+      "active": true
+    },
+    "isActive": true
+  }
+]

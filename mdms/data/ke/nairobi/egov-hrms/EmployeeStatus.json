@@ -1,0 +1,72 @@
+[
+  {
+    "id": "d6b9712d-c1f3-48a0-ad79-d448a3216d33",
+    "uniqueIdentifier": "TRANSFERRED",
+    "schemaCode": "egov-hrms.EmployeeStatus",
+    "data": {
+      "code": "TRANSFERRED",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "5949f659-1cd7-4221-8c13-2c9753b71895",
+    "uniqueIdentifier": "SUSPENDED",
+    "schemaCode": "egov-hrms.EmployeeStatus",
+    "data": {
+      "code": "SUSPENDED",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "638ff5ac-2244-4560-9620-c8b3f022ea74",
+    "uniqueIdentifier": "DECEASED",
+    "schemaCode": "egov-hrms.EmployeeStatus",
+    "data": {
+      "code": "DECEASED",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "c3a9c458-f224-4d43-b1a7-134a2ef67b83",
+    "uniqueIdentifier": "TERMINATED",
+    "schemaCode": "egov-hrms.EmployeeStatus",
+    "data": {
+      "code": "TERMINATED",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "719c9e2a-2c5b-4cb6-9e79-62cb9b6114cf",
+    "uniqueIdentifier": "RESIGNED",
+    "schemaCode": "egov-hrms.EmployeeStatus",
+    "data": {
+      "code": "RESIGNED",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "a1c9f7e5-9038-4ffe-8d65-d29c76b2012e",
+    "uniqueIdentifier": "RETIRED",
+    "schemaCode": "egov-hrms.EmployeeStatus",
+    "data": {
+      "code": "RETIRED",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "99bad4b9-c303-40d4-afe3-7a8744ee1a35",
+    "uniqueIdentifier": "EMPLOYED",
+    "schemaCode": "egov-hrms.EmployeeStatus",
+    "data": {
+      "code": "EMPLOYED",
+      "active": true
+    },
+    "isActive": true
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "id": "fb28e83f-c404-44c4-bd19-6b98f8c867c0",
+  "tenantId": "ke",
+  "code": "tenant.tenants",
+  "description": "Tenant master for encryption bootstrap",
+  "definition": {
+    "type": "object",
+    "title": "Tenant master",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "required": [
+      "code",
+      "name",
+      "tenantId"
+    ],
+    "x-unique": [
+      "code"
+    ],
+    "properties": {
+      "city": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          }
+        }
+      },
+      "code": {
+        "type": "string"
+      },
+      "name": {
+        "type": "string"
+      },
+      "parent": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "tenantId": {
+        "type": "string"
+      }
+    }
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "lastModifiedBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "createdTime": 1776034414069,
+    "lastModifiedTime": 1776034414069
+  }
+}

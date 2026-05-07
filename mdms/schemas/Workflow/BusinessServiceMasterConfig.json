@@ -1,0 +1,37 @@
+{
+  "id": "13463a2a-dbab-4bdf-9981-80a3376bfe56",
+  "tenantId": "ke",
+  "code": "Workflow.BusinessServiceMasterConfig",
+  "description": "Workflow.BusinessServiceMasterConfig",
+  "definition": {
+    "type": "object",
+    "title": "Workflow business service state-level config",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "required": [
+      "businessService",
+      "isStatelevel",
+      "active"
+    ],
+    "x-unique": [
+      "active"
+    ],
+    "properties": {
+      "active": {
+        "type": "string"
+      },
+      "isStatelevel": {
+        "type": "string"
+      },
+      "businessService": {
+        "type": "string"
+      }
+    }
+  },
+  "isActive": true,
+  "auditDetails": {
+    "createdBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "lastModifiedBy": "09817cc0-6103-4632-896f-ab071cd34a42",
+    "createdTime": 1776034414060,
+    "lastModifiedTime": 1776034414060
+  }
+}

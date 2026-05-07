@@ -1,0 +1,4994 @@
+[
+  {
+    "id": "ba9268ba-e5f8-4547-9917-ab3e97853561",
+    "uniqueIdentifier": "PGR_LME.1729",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 745,
+      "actionid": 1729,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "927dd473-d106-4023-9dcf-8beb3bb8e4ca",
+    "uniqueIdentifier": "CSR.1729",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 745,
+      "actionid": 1729,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "d717e379-61b7-4506-a844-01f90a5523d4",
+    "uniqueIdentifier": "SUPERUSER.253",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1,
+      "actionid": 253,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "70163107-d761-4189-b9bf-f765956ffdb9",
+    "uniqueIdentifier": "SUPERUSER.254",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 2,
+      "actionid": 254,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "6d80de3e-9e71-46ba-85ab-f02c92ec922c",
+    "uniqueIdentifier": "SUPERUSER.255",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 3,
+      "actionid": 255,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "e7cc6c1a-aefe-4873-b1e8-4b8a444f4823",
+    "uniqueIdentifier": "SUPERUSER.256",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 4,
+      "actionid": 256,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "a52fa8d3-8169-4d48-bb3c-e143916100cf",
+    "uniqueIdentifier": "SUPERUSER.257",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 5,
+      "actionid": 257,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "c17f507b-063f-410d-addf-f2e2d099f40e",
+    "uniqueIdentifier": "SUPERUSER.258",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 6,
+      "actionid": 258,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "6c39936b-448d-4ce8-98c9-f74b6a9f7703",
+    "uniqueIdentifier": "SUPERUSER.259",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 7,
+      "actionid": 259,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "3a4138ef-a3f9-4ce5-bb3b-066a872d3128",
+    "uniqueIdentifier": "SUPERUSER.260",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 8,
+      "actionid": 260,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "0e17cf2b-1440-4976-9445-ca1db1b2fba3",
+    "uniqueIdentifier": "SUPERUSER.261",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 9,
+      "actionid": 261,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "7bff81ed-49a0-45ea-98a8-97b29470bdfb",
+    "uniqueIdentifier": "SUPERUSER.262",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 10,
+      "actionid": 262,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "de425937-b3d6-412e-a524-c545e1cf85ac",
+    "uniqueIdentifier": "SUPERUSER.263",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 11,
+      "actionid": 263,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "99e5b906-1086-4046-b786-b89a453e3a2e",
+    "uniqueIdentifier": "SUPERUSER.264",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 12,
+      "actionid": 264,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "c45dfdc4-3808-4e50-a403-d44b4a9825ea",
+    "uniqueIdentifier": "SUPERUSER.265",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 13,
+      "actionid": 265,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "d00f4b49-59c7-4dc5-a0d9-ae1161ecff25",
+    "uniqueIdentifier": "SUPERUSER.266",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 14,
+      "actionid": 266,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "39e8325e-3e01-4e7e-8724-2ad90b3afb43",
+    "uniqueIdentifier": "SUPERUSER.691",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 22,
+      "actionid": 691,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "0b3be235-43e2-429b-82aa-eb6c247055c6",
+    "uniqueIdentifier": "SUPERUSER.692",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 23,
+      "actionid": 692,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "44f6403f-e6c6-4701-9c25-36f3c9f7ff25",
+    "uniqueIdentifier": "SUPERUSER.693",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 24,
+      "actionid": 693,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "680916fb-cc8b-418a-8453-d26ee34ccac1",
+    "uniqueIdentifier": "SUPERUSER.276",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 25,
+      "actionid": 276,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "dea148c1-bd0d-4e1c-a571-c0782470cfc8",
+    "uniqueIdentifier": "SUPERUSER.277",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 26,
+      "actionid": 277,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "559d9ff8-a56a-4083-8eef-4ce251e14322",
+    "uniqueIdentifier": "SUPERUSER.278",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 27,
+      "actionid": 278,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "63816cbc-b2fc-4533-95cb-24873b89c8dc",
+    "uniqueIdentifier": "SUPERUSER.694",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 28,
+      "actionid": 694,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "bd5a8b89-1bd8-4fec-ab16-b455e52afc22",
+    "uniqueIdentifier": "CITIZEN.694",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 29,
+      "actionid": 694,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "75688850-b9dd-47c1-9e91-64bcd9cc3cc9",
+    "uniqueIdentifier": "SUPERUSER.695",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 30,
+      "actionid": 695,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "4a3a4b50-0936-4196-b90c-244c74d0c46c",
+    "uniqueIdentifier": "SUPERUSER.696",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 31,
+      "actionid": 696,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "55f380f0-ae3d-4bf2-b80a-7ebe0d7af533",
+    "uniqueIdentifier": "SUPERUSER.290",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 32,
+      "actionid": 290,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "3f2f7dab-fb60-4cac-933f-5a4dc2483437",
+    "uniqueIdentifier": "SUPERUSER.697",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 34,
+      "actionid": 697,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "088f8c14-7d8c-4d52-8d6c-e98be645f1d2",
+    "uniqueIdentifier": "SUPERUSER.698",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 35,
+      "actionid": 698,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "1c3cf60f-f4f1-4ae7-813a-c1124ce14034",
+    "uniqueIdentifier": "SUPERUSER.699",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 36,
+      "actionid": 699,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "9193ec34-cb4a-4362-a055-b6738c3b4973",
+    "uniqueIdentifier": "SUPERUSER.700",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 37,
+      "actionid": 700,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "5414c88a-95f5-44c3-9738-052ca4baba82",
+    "uniqueIdentifier": "SUPERUSER.701",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 38,
+      "actionid": 701,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "908c00ed-e174-464d-9f06-aaf1baf0dc21",
+    "uniqueIdentifier": "EMPLOYEE.258",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 48,
+      "actionid": 258,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "ee9b061d-1645-4fb0-9aa2-b2648516f6f3",
+    "uniqueIdentifier": "EMPLOYEE.207",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 49,
+      "actionid": 207,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "0b870f27-a487-44fd-b4e1-3333cf704b72",
+    "uniqueIdentifier": "SUPERUSER.353",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 50,
+      "actionid": 353,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "304473bb-92ff-4a40-bdb9-45601fe22eaa",
+    "uniqueIdentifier": "SUPERUSER.355",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 51,
+      "actionid": 355,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "f0de9579-34b0-41a8-8ff8-6f2fec522eb3",
+    "uniqueIdentifier": "EMPLOYEE.353",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 54,
+      "actionid": 353,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "b5d44b49-0b52-44cf-8477-ba128f46e855",
+    "uniqueIdentifier": "EMPLOYEE.355",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 55,
+      "actionid": 355,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "a3f1a23c-f03c-46cc-922f-8764022108ea",
+    "uniqueIdentifier": "CITIZEN.695",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 56,
+      "actionid": 695,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "8aaf46b6-a216-40df-8ee6-5acf4e8b7608",
+    "uniqueIdentifier": "EMPLOYEE.594",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 57,
+      "actionid": 594,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "249cefc0-3ee0-47f9-a4f5-13c9b28085cf",
+    "uniqueIdentifier": "SUPERUSER.594",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 58,
+      "actionid": 594,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "53c0a571-b423-429d-8af0-d6d5e85b1d19",
+    "uniqueIdentifier": "SUPERUSER.605",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 59,
+      "actionid": 605,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "b306324c-8450-4bb2-9087-3293e466e585",
+    "uniqueIdentifier": "SUPERUSER.604",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 60,
+      "actionid": 604,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "f2ad5b92-6a90-4c14-9a06-60439c6a06b8",
+    "uniqueIdentifier": "SUPERUSER.582",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 61,
+      "actionid": 582,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "0f6f228b-d074-4a45-b4c5-2f145e2e088f",
+    "uniqueIdentifier": "GRO.254",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 63,
+      "actionid": 254,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "e29b4c49-8169-423e-95fb-7bf8b3e2ddcf",
+    "uniqueIdentifier": "CITIZEN.254",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 64,
+      "actionid": 254,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "623ed142-f699-433d-8125-0e7eab1e1a1d",
+    "uniqueIdentifier": "SUPERUSER.623",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 65,
+      "actionid": 623,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "5bf05e5f-8bb8-487e-87e1-d9b73d886493",
+    "uniqueIdentifier": "SUPERUSER.627",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 66,
+      "actionid": 627,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "5ddcf97e-8ec7-4e34-b556-6979e3260f13",
+    "uniqueIdentifier": "SUPERUSER.724",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 67,
+      "actionid": 724,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "2f2c3bd7-d767-4dd0-bb14-b32ce9a0ae9d",
+    "uniqueIdentifier": "SUPERUSER.725",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 68,
+      "actionid": 725,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "1e8062f7-e4e2-4fe1-a047-591dbaed2d20",
+    "uniqueIdentifier": "SUPERUSER.726",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 69,
+      "actionid": 726,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "e83dd4a0-945f-4bf5-86fa-1d2c426034a6",
+    "uniqueIdentifier": "SUPERUSER.727",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 70,
+      "actionid": 727,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "70027e9c-c1ae-44b6-b142-d3651b8fc0a1",
+    "uniqueIdentifier": "SUPERUSER.728",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 71,
+      "actionid": 728,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "23dd8196-8d53-43a4-b883-4ad4d0c4a0cf",
+    "uniqueIdentifier": "SUPERUSER.729",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 72,
+      "actionid": 729,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "ac6d6dde-3734-4957-a7bb-f23d0420060d",
+    "uniqueIdentifier": "SUPERUSER.730",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 73,
+      "actionid": 730,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "7d8a423f-6f7c-4f77-b3ef-d7d586a234a7",
+    "uniqueIdentifier": "SUPERUSER.731",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 74,
+      "actionid": 731,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "6a5d307e-d1f3-42ee-974d-2faebc7de8c5",
+    "uniqueIdentifier": "SUPERUSER.732",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 75,
+      "actionid": 732,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "a28372a5-eec6-4158-8bfb-7415fb90fea9",
+    "uniqueIdentifier": "SUPERUSER.733",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 76,
+      "actionid": 733,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "4bf99cd7-6c8f-47e6-a724-5af18314ca11",
+    "uniqueIdentifier": "SUPERUSER.795",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 77,
+      "actionid": 795,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "7bcd6791-7d03-43c6-ab0d-760647d827e5",
+    "uniqueIdentifier": "SUPERUSER.796",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 78,
+      "actionid": 796,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "81a94ff6-a9e8-4bdb-b786-48be1e0cd8b2",
+    "uniqueIdentifier": "SUPERUSER.797",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 79,
+      "actionid": 797,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "b9e40fc4-b69b-4b41-a4b2-568d50713992",
+    "uniqueIdentifier": "SUPERUSER.798",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 80,
+      "actionid": 798,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "44a787f8-f85d-45d7-ab7a-180faa588fec",
+    "uniqueIdentifier": "CITIZEN.701",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 81,
+      "actionid": 701,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "95ba9de8-494a-461c-853f-3802334d55c9",
+    "uniqueIdentifier": "EMPLOYEE.701",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 82,
+      "actionid": 701,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "a043fe2c-577d-4271-946b-21a46aef86cc",
+    "uniqueIdentifier": "SUPERUSER.870",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 83,
+      "actionid": 870,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "43b7f820-fdd4-4293-8a4f-b437b11a5da4",
+    "uniqueIdentifier": "CITIZEN.627",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 87,
+      "actionid": 627,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "9c66ce3e-5636-4c96-8f10-da8c91074adf",
+    "uniqueIdentifier": "CITIZEN.353",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 88,
+      "actionid": 353,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "8ee4d0ed-09fc-4514-b9ec-2044cc87bbfb",
+    "uniqueIdentifier": "SUPERUSER.873",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 89,
+      "actionid": 873,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "c3b05d60-2b9d-43fb-ab6c-defbf53f7d48",
+    "uniqueIdentifier": "SUPERUSER.874",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 90,
+      "actionid": 874,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "f46e1df3-7d33-4ae7-8246-0a79fb05ef0b",
+    "uniqueIdentifier": "SUPERUSER.883",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 91,
+      "actionid": 883,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "4c53d221-8416-4f48-8f26-31589d5ac3d5",
+    "uniqueIdentifier": "SUPERUSER.947",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 92,
+      "actionid": 947,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "3db5d651-b73a-4c9e-829a-a1812e50bd18",
+    "uniqueIdentifier": "SUPERUSER.948",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 93,
+      "actionid": 948,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "629f7cbb-64be-46df-87cb-23fa9627dc2b",
+    "uniqueIdentifier": "SUPERUSER.954",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 94,
+      "actionid": 954,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "ba9098d7-e52c-48ac-9c7f-5218af94a017",
+    "uniqueIdentifier": "SUPERUSER.976",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 95,
+      "actionid": 976,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "d18d8b3c-4bee-477d-b101-8f4deec499bb",
+    "uniqueIdentifier": "SUPERUSER.977",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 96,
+      "actionid": 977,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1bfa532-0b0e-4af8-a38a-c95d98600559",
+    "uniqueIdentifier": "SUPERUSER.978",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 97,
+      "actionid": 978,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "614458d4-eeba-43bd-bdff-e9ce752cd5b6",
+    "uniqueIdentifier": "SUPERUSER.979",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 98,
+      "actionid": 979,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "7054cf5b-1a7e-48eb-813a-71a07caa5059",
+    "uniqueIdentifier": "SUPERUSER.1221",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 100,
+      "actionid": 1221,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "0870240d-9cfe-40ff-afe4-360e95c1e437",
+    "uniqueIdentifier": "SUPERUSER.1429",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 101,
+      "actionid": 1429,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "9ddbd778-06bf-4268-944a-9645d782c90c",
+    "uniqueIdentifier": "SUPERUSER.1519",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 113,
+      "actionid": 1519,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "93227e7f-c231-4c5a-9101-e9db7e50c692",
+    "uniqueIdentifier": "CITIZEN.698",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 114,
+      "actionid": 698,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "48797643-8e13-4e8a-9abd-a07db425062b",
+    "uniqueIdentifier": "EMPLOYEE.698",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 115,
+      "actionid": 698,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "f6316388-1a8d-495c-b8ed-4548bc473831",
+    "uniqueIdentifier": "SUPERUSER.1522",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 116,
+      "actionid": 1522,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "fe210513-2ce6-4b33-a517-2cf1f41916d9",
+    "uniqueIdentifier": "SUPERUSER.1523",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 117,
+      "actionid": 1523,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "ede4ee2d-67fb-4b7a-a693-0568e0599288",
+    "uniqueIdentifier": "CITIZEN.1522",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 118,
+      "actionid": 1522,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "b323d640-bb59-4cdf-8de3-6b4d1aca292d",
+    "uniqueIdentifier": "CITIZEN.1523",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 119,
+      "actionid": 1523,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "bb6fbe39-d6f6-4384-8e7c-ade202080655",
+    "uniqueIdentifier": "SUPERUSER.1528",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 120,
+      "actionid": 1528,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2c4dce0-3e6c-479b-aa6a-3256576b2a25",
+    "uniqueIdentifier": "SUPERUSER.1529",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 121,
+      "actionid": 1529,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "305da5b1-518e-4d8b-a9ea-cd850aa8bd8f",
+    "uniqueIdentifier": "SUPERUSER.1530",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 122,
+      "actionid": 1530,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "8b976ddc-1e55-4654-8fac-71fd0818a4a7",
+    "uniqueIdentifier": "SUPERUSER.1531",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 123,
+      "actionid": 1531,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "17246293-0df2-4016-8b89-3ac087a80644",
+    "uniqueIdentifier": "EMPLOYEE.1528",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 124,
+      "actionid": 1528,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "09cf459a-7a8e-4e40-93f3-8cc11d6afe1d",
+    "uniqueIdentifier": "EMPLOYEE.1529",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 125,
+      "actionid": 1529,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "d06b9890-2a94-4da9-9d55-0e78b87c4dcf",
+    "uniqueIdentifier": "EMPLOYEE.1530",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 126,
+      "actionid": 1530,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "b804d8fa-6d5d-4e21-a65c-cadc7d8b9624",
+    "uniqueIdentifier": "EMPLOYEE.1531",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 127,
+      "actionid": 1531,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "1acc7b15-9522-4e89-bb92-37cfcdad02a0",
+    "uniqueIdentifier": "CITIZEN.1528",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 128,
+      "actionid": 1528,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "fa9d5d60-1446-4092-ac9e-1377adccdafa",
+    "uniqueIdentifier": "CITIZEN.1529",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 129,
+      "actionid": 1529,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "c46f3794-7992-4f53-9c13-dfd67e215d4a",
+    "uniqueIdentifier": "CITIZEN.1531",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 130,
+      "actionid": 1531,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "bfa66db9-cffb-4669-8ae6-51d849643853",
+    "uniqueIdentifier": "GRO.1528",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 131,
+      "actionid": 1528,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "c67993d0-bbd3-4066-8acf-7236473ba614",
+    "uniqueIdentifier": "GRO.1529",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 132,
+      "actionid": 1529,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "107a3e29-b247-46fa-9b82-fb212606c92e",
+    "uniqueIdentifier": "GRO.1530",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 133,
+      "actionid": 1530,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "7cb912ef-5285-412a-866a-1728054203a3",
+    "uniqueIdentifier": "GRO.1531",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 134,
+      "actionid": 1531,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "23181eb7-e29e-46f5-a941-694f08693109",
+    "uniqueIdentifier": "CITIZEN.697",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 139,
+      "actionid": 697,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "df7815ca-20ee-428c-bf59-6f0604e09296",
+    "uniqueIdentifier": "GRO.701",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 140,
+      "actionid": 701,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "7b3c75ee-bf9f-4846-b69b-cabca98c5cbd",
+    "uniqueIdentifier": "GRO.698",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 142,
+      "actionid": 698,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "e05ce448-6525-4c3f-aa9f-aaa4d7279d84",
+    "uniqueIdentifier": "EMPLOYEE.695",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 144,
+      "actionid": 695,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "0593ac71-ba92-4951-bb32-7726386acde1",
+    "uniqueIdentifier": "GRO.695",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 145,
+      "actionid": 695,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "e55b9bfd-1bab-4154-a72f-6718691179cb",
+    "uniqueIdentifier": "CITIZEN.699",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 147,
+      "actionid": 699,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "99b3c986-79c3-48a0-b0f5-734ae106341b",
+    "uniqueIdentifier": "EMPLOYEE.699",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 148,
+      "actionid": 699,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "f0f33235-b23f-47d5-b0d6-7b2b521543b6",
+    "uniqueIdentifier": "GRO.699",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 149,
+      "actionid": 699,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "145a60c3-5355-4579-9e4b-8ce4eb3ceec7",
+    "uniqueIdentifier": "CITIZEN.700",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 151,
+      "actionid": 700,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "bd574861-eba3-480e-ba95-9bec3d44c255",
+    "uniqueIdentifier": "EMPLOYEE.700",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 152,
+      "actionid": 700,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "2e6431a1-9a72-4f9e-a664-99cf0a4a5066",
+    "uniqueIdentifier": "GRO.700",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 153,
+      "actionid": 700,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "46938925-5137-4b8f-82db-3177194899b3",
+    "uniqueIdentifier": "CSR.605",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 155,
+      "actionid": 605,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "3d69740a-2cf5-41b2-955b-80daf12056df",
+    "uniqueIdentifier": "CSR.1523",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 156,
+      "actionid": 1523,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "b93a56e1-3180-4e11-8f9b-323f7b5a1c63",
+    "uniqueIdentifier": "CSR.695",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 157,
+      "actionid": 695,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "46ee58c2-75ad-4116-b320-c90b2cd64c3d",
+    "uniqueIdentifier": "CSR.698",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 158,
+      "actionid": 698,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2179841-60b4-40c1-8835-3825f14a222d",
+    "uniqueIdentifier": "CITIZEN.1429",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 159,
+      "actionid": 1429,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "0479ceac-1cf4-4182-97cc-ce69785b4efa",
+    "uniqueIdentifier": "GRO.1429",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 160,
+      "actionid": 1429,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "66390da9-04c6-4f7b-9fa2-e81b1ca20486",
+    "uniqueIdentifier": "CSR.1429",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 161,
+      "actionid": 1429,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "2bed7efe-7b72-4273-87f9-bdf46b4d8151",
+    "uniqueIdentifier": "EMPLOYEE.1429",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 162,
+      "actionid": 1429,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "10f9c902-6bfa-4f76-8fb7-b628a100867f",
+    "uniqueIdentifier": "GRO.1557",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 163,
+      "actionid": 1557,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "6602a529-1832-4f62-a365-1dc4ee6debe5",
+    "uniqueIdentifier": "EMPLOYEE.1557",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 165,
+      "actionid": 1557,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "eafa52dc-83ef-4719-b638-420af70b63e1",
+    "uniqueIdentifier": "CITIZEN.1556",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 166,
+      "actionid": 1556,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "c02c790c-c275-4d5f-9ef6-18ae163e1060",
+    "uniqueIdentifier": "CSR.1559",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 167,
+      "actionid": 1559,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "60152a0b-39b1-4108-be68-1e450ff3a676",
+    "uniqueIdentifier": "CSR.870",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 168,
+      "actionid": 870,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "5b1ba060-fd15-4ef1-89ca-1c1e1ba92eeb",
+    "uniqueIdentifier": "GRO.870",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 169,
+      "actionid": 870,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "3ae78292-16ce-43b2-a4e3-50c871557114",
+    "uniqueIdentifier": "EMPLOYEE.870",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 171,
+      "actionid": 870,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "60eafa0e-cdb8-408a-a207-2037acda04aa",
+    "uniqueIdentifier": "CITIZEN.870",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 172,
+      "actionid": 870,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "36a23385-00aa-4d65-a76c-28105acec0f0",
+    "uniqueIdentifier": "EMPLOYEE.1577",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 180,
+      "actionid": 1577,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "00ba14e9-5a9c-43b7-96b2-fce5bcfc389e",
+    "uniqueIdentifier": "GRO.1556",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 182,
+      "actionid": 1556,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "4f5d452f-0cf6-4cea-953d-daa9295df774",
+    "uniqueIdentifier": "EMPLOYEE.1556",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 183,
+      "actionid": 1556,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "0d02b769-2e79-40ca-81f7-55b053b47104",
+    "uniqueIdentifier": "SUPERUSER.1675",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 185,
+      "actionid": 1675,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "22803c0d-fea3-46c9-be67-caf3fdbd6b88",
+    "uniqueIdentifier": "SUPERUSER.1676",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 186,
+      "actionid": 1676,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "441ec537-9096-4eff-8b67-123d92064939",
+    "uniqueIdentifier": "SUPERUSER.1677",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 187,
+      "actionid": 1677,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "ecec7d26-6199-4292-978e-fa01d27f6c29",
+    "uniqueIdentifier": "SUPERUSER.1678",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 188,
+      "actionid": 1678,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "e0f2660f-8eec-414d-935a-42113cbc4cbf",
+    "uniqueIdentifier": "SUPERUSER.1700",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 223,
+      "actionid": 1700,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "48affe57-923e-437d-bb19-424931097cfe",
+    "uniqueIdentifier": "EMPLOYEE.1729",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 224,
+      "actionid": 1729,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "3e0dcc87-fa16-4b69-8cc1-4f5ae3ad0444",
+    "uniqueIdentifier": "CITIZEN.1729",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 225,
+      "actionid": 1729,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "edd41369-d3af-4cf3-aed9-fd7f7dbad1a3",
+    "uniqueIdentifier": "GRO.1729",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 226,
+      "actionid": 1729,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "1ca0e3a2-8588-4634-8160-7ed3c7373114",
+    "uniqueIdentifier": "EMPLOYEE.1730",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 227,
+      "actionid": 1730,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "3d66d7b1-03b8-4c35-9afb-48674c336fa4",
+    "uniqueIdentifier": "GRO.1730",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 228,
+      "actionid": 1730,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "1443a27b-997d-47c9-9715-a94b742131cb",
+    "uniqueIdentifier": "CITIZEN.1730",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 229,
+      "actionid": 1730,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "9bf7db97-b8e6-4a73-b476-3f25a988237e",
+    "uniqueIdentifier": "SUPERUSER.1730",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 230,
+      "actionid": 1730,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "637848f8-31b3-4e61-bafd-9017d6115012",
+    "uniqueIdentifier": "SUPERUSER.1734",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 231,
+      "actionid": 1734,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "4398f3fe-26e4-4f16-9780-9b0d84b7f59f",
+    "uniqueIdentifier": "SUPERUSER.1741",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 232,
+      "actionid": 1741,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "798b517d-a7be-4f34-8df6-6e7f45b72cda",
+    "uniqueIdentifier": "SUPERUSER.1742",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 233,
+      "actionid": 1742,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "d69cb7e7-f81c-41f0-ad60-f1a11aa6b19d",
+    "uniqueIdentifier": "SUPERUSER.1743",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 234,
+      "actionid": 1743,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "8faab3cd-953b-4cb0-8403-54d608a55571",
+    "uniqueIdentifier": "EMPLOYEE.1743",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 235,
+      "actionid": 1743,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "af817311-fd6b-4aa3-936a-bfff02b4a354",
+    "uniqueIdentifier": "CITIZEN.1743",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 236,
+      "actionid": 1743,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "efcc6a0f-5150-48c9-b650-68af60319710",
+    "uniqueIdentifier": "SUPERUSER.1750",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 237,
+      "actionid": 1750,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "6f9a5f84-cc07-4baf-a4f8-86d3143a82a7",
+    "uniqueIdentifier": "SUPERUSER.1751",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 238,
+      "actionid": 1751,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "0f41cbe0-52d2-42af-84dd-3c12585b3057",
+    "uniqueIdentifier": "EMPLOYEE.1751",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 239,
+      "actionid": 1751,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "39a55e9e-06b2-445f-b00a-39b94c9a4b6c",
+    "uniqueIdentifier": "SUPERUSER.1752",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 240,
+      "actionid": 1752,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "e12bc8d5-b169-4cde-b843-d4f62a1aa8be",
+    "uniqueIdentifier": "EMPLOYEE.1752",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 241,
+      "actionid": 1752,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "2c526b16-52bc-4894-8522-c33c6dcaf56d",
+    "uniqueIdentifier": "GRO.1752",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 242,
+      "actionid": 1752,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "4ae02856-e4ee-45f8-bf78-406783557459",
+    "uniqueIdentifier": "SUPERUSER.1773",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 243,
+      "actionid": 1773,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "732d694b-5750-4a82-8853-06fec5110c2d",
+    "uniqueIdentifier": "CSR.1775",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 244,
+      "actionid": 1775,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "38ef401c-6fd2-437f-a33b-3af91408e1c0",
+    "uniqueIdentifier": "PGR_LME.1775",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 245,
+      "actionid": 1775,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "b68e7e76-f1dd-41ce-91f9-9cd46fcd7651",
+    "uniqueIdentifier": "PGR_LME.1752",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 246,
+      "actionid": 1752,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "dfd716e6-f3a1-414e-b242-b54204f72b92",
+    "uniqueIdentifier": "GRO.1775",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 247,
+      "actionid": 1775,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "674d9916-81a8-4247-9dec-192ff32819c8",
+    "uniqueIdentifier": "SUPERUSER.1779",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 249,
+      "actionid": 1779,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "d3f4f9bd-4beb-4690-8921-32658235ed8b",
+    "uniqueIdentifier": "CITIZEN.1752",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 251,
+      "actionid": 1752,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "e29f7e27-827f-4fb8-8d74-59695b2f22fe",
+    "uniqueIdentifier": "CITIZEN.1805",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 252,
+      "actionid": 1805,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "c8f12ef5-5e97-49c8-86ff-5d01d26efc7a",
+    "uniqueIdentifier": "CITIZEN.1806",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 253,
+      "actionid": 1806,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "482b2c8e-b61d-43b8-8df2-9b1ae2b72bd3",
+    "uniqueIdentifier": "CITIZEN.1807",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 254,
+      "actionid": 1807,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "7f4999bd-a48c-4642-a937-5617e007d880",
+    "uniqueIdentifier": "CITIZEN.1814",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 255,
+      "actionid": 1814,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "75014f24-9016-40ed-8c8d-11441cbeaf62",
+    "uniqueIdentifier": "EMPLOYEE.1834",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 256,
+      "actionid": 1834,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "2f5df449-d7dc-4d02-9c44-4fdf9932c605",
+    "uniqueIdentifier": "SUPERUSER.1834",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 257,
+      "actionid": 1834,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "1c8bbe08-6b68-467f-aabd-36d5f0b5f075",
+    "uniqueIdentifier": "EMPLOYEE.1835",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 258,
+      "actionid": 1835,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "acbd606c-6222-4b28-987d-b9ea36b1629e",
+    "uniqueIdentifier": "SUPERUSER.1835",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 259,
+      "actionid": 1835,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "d5b82415-a89e-4a25-bc24-ccf145d9d102",
+    "uniqueIdentifier": "CSR.701",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 260,
+      "actionid": 701,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "ce6e6d03-026a-4c14-abec-f75662f7f20b",
+    "uniqueIdentifier": "EMPLOYEE.1872",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 265,
+      "actionid": 1872,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "7e502b6f-868b-47a0-9815-b8c837cae33d",
+    "uniqueIdentifier": "SUPERUSER.1872",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 266,
+      "actionid": 1872,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "00ff6890-63d6-49aa-8286-9aa404823261",
+    "uniqueIdentifier": "CITIZEN.1834",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 267,
+      "actionid": 1834,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "ace22856-21ae-4307-a03f-6b1b80b60fce",
+    "uniqueIdentifier": "CITIZEN.1835",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 268,
+      "actionid": 1835,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "6454a99b-3dfd-4ddb-b40a-bff9ff3d45b7",
+    "uniqueIdentifier": "CITIZEN.1872",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 269,
+      "actionid": 1872,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "fd7b072e-d248-4541-bead-55cc77ccac4e",
+    "uniqueIdentifier": "CSR.1925",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 277,
+      "actionid": 1925,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "42c342c8-e6e9-4d55-b8a3-3522068693ad",
+    "uniqueIdentifier": "CSR.1927",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 278,
+      "actionid": 1927,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "7e4182d5-3308-4e60-b358-513cfda6d099",
+    "uniqueIdentifier": "SUPERUSER.1933",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 285,
+      "actionid": 1933,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "328b67c1-765e-487d-85b8-91a9ea5594bb",
+    "uniqueIdentifier": "EMPLOYEE.1934",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 286,
+      "actionid": 1934,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "656fce99-644d-4ee4-80b3-3f309f136ba7",
+    "uniqueIdentifier": "SUPERUSER.1934",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 287,
+      "actionid": 1934,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "bb370f3b-7e6f-4f71-b28a-5b385703c550",
+    "uniqueIdentifier": "CITIZEN.1900",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 288,
+      "actionid": 1900,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "7de49c22-a85c-4d57-a3d2-82c297b0db14",
+    "uniqueIdentifier": "CITIZEN.1899",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 289,
+      "actionid": 1899,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "3f299fc4-e6f9-48e1-b257-cd9b18e0b693",
+    "uniqueIdentifier": "CITIZEN.1936",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 294,
+      "actionid": 1936,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "5e8b772d-b76b-4245-823b-c620ca2b3c8e",
+    "uniqueIdentifier": "CITIZEN.1938",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 296,
+      "actionid": 1938,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "9ed911f9-607a-4f62-8404-35ed4d11862b",
+    "uniqueIdentifier": "CITIZEN.1940",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 297,
+      "actionid": 1940,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "a5b8a97a-5945-4f0f-b800-23811d83291c",
+    "uniqueIdentifier": "SUPERUSER.1942",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 303,
+      "actionid": 1942,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "00ec66e1-dbe6-45aa-8674-6e1c79551a95",
+    "uniqueIdentifier": "SUPERUSER.1943",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 304,
+      "actionid": 1943,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "39c65f42-bf6f-4a24-aa49-3a4a5c55b2b6",
+    "uniqueIdentifier": "SUPERUSER.1944",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 305,
+      "actionid": 1944,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "c220055e-7917-4cdc-b9c9-7c4dd179fd12",
+    "uniqueIdentifier": "CITIZEN.1943",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 308,
+      "actionid": 1943,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "7c3d4364-ea1c-483d-a15b-cd89f307e60d",
+    "uniqueIdentifier": "CITIZEN.1944",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 309,
+      "actionid": 1944,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "3598192c-1263-4520-8b07-cda61dd82216",
+    "uniqueIdentifier": "SUPERUSER.1954",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 316,
+      "actionid": 1954,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "e7095b27-8b5b-4eec-817f-baac322b1a83",
+    "uniqueIdentifier": "CITIZEN.1955",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 317,
+      "actionid": 1955,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "6e9a7b12-6e46-494b-8972-5e3b5429ac34",
+    "uniqueIdentifier": "SUPERUSER.1955",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 319,
+      "actionid": 1955,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "3df1c712-6b31-40c2-9e7a-745d34d3d1f2",
+    "uniqueIdentifier": "SUPERUSER.1956",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 320,
+      "actionid": 1956,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "d783ab15-4fda-445b-a51f-e04d9fc2b7c1",
+    "uniqueIdentifier": "SUPERUSER.1959",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 323,
+      "actionid": 1959,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "40084009-f4e0-4830-a0ad-6d260c06af19",
+    "uniqueIdentifier": "CITIZEN.1960",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 329,
+      "actionid": 1960,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "c7576c34-7640-4132-981e-7bf2ade64a69",
+    "uniqueIdentifier": "CITIZEN.1961",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 335,
+      "actionid": 1961,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "0bba9868-06bb-4110-9c00-12f10ff20e40",
+    "uniqueIdentifier": "CITIZEN.1901",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 338,
+      "actionid": 1901,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "2f655e89-f26c-475b-a1d3-cff1fd761b1a",
+    "uniqueIdentifier": "CITIZEN.1939",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 351,
+      "actionid": 1939,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "0dfd054f-aff6-4567-a944-2c509233f004",
+    "uniqueIdentifier": "CITIZEN.1966",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 369,
+      "actionid": 1966,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "537746d8-4ebb-4c8d-8ee4-12ba2bec1c89",
+    "uniqueIdentifier": "CITIZEN.1967",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 375,
+      "actionid": 1967,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "d9a0db35-6c4d-40aa-be02-bb882b5b56bf",
+    "uniqueIdentifier": "SUPERUSER.1970",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 391,
+      "actionid": 1970,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "54d14927-6b63-463b-b454-6bd2491bfed7",
+    "uniqueIdentifier": "SUPERUSER.1971",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 393,
+      "actionid": 1971,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3fd9795-2b4c-408d-aa83-6de05a9f60b0",
+    "uniqueIdentifier": "CITIZEN.1972",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 405,
+      "actionid": 1972,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "f21d4560-7a7e-4355-9ce6-2f5aced65c46",
+    "uniqueIdentifier": "SUPERUSER.1977",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 414,
+      "actionid": 1977,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "ed715532-3fb4-42f1-9998-20cde0d11fc5",
+    "uniqueIdentifier": "SUPERUSER.1978",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 415,
+      "actionid": 1978,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "7dc235eb-5c52-40d6-b172-baa32aa6329a",
+    "uniqueIdentifier": "CITIZEN.1942",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 416,
+      "actionid": 1942,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "f7814001-792d-4bc0-ac8c-3d8ae228267f",
+    "uniqueIdentifier": "SUPERUSER.1979",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 419,
+      "actionid": 1979,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "5f7a6729-0215-49a2-a7c1-d183e9b027d7",
+    "uniqueIdentifier": "SUPERUSER.1980",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 420,
+      "actionid": 1980,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "58b6ef9b-96e0-4eb2-9c0b-33d68aa5ad47",
+    "uniqueIdentifier": "SUPERUSER.1981",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 421,
+      "actionid": 1981,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "885c6d19-5977-4142-9fe3-275976dfc3b6",
+    "uniqueIdentifier": "SUPERUSER.1982",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 424,
+      "actionid": 1982,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "e6a8b2cb-1f06-4a32-8a92-9dd46d2e0061",
+    "uniqueIdentifier": "SUPERUSER.1983",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 426,
+      "actionid": 1983,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "46f3e6d7-c4b8-465d-b4ac-1f668835325a",
+    "uniqueIdentifier": "CITIZEN.1991",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 427,
+      "actionid": 1991,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "d3a04c0a-02cf-426c-a631-c82e381d3d83",
+    "uniqueIdentifier": "CITIZEN.1992",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 428,
+      "actionid": 1992,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "1e1b1a20-3767-43fd-8fce-dcbf460914be",
+    "uniqueIdentifier": "CITIZEN.1993",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 429,
+      "actionid": 1993,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "493c64b4-76f2-4681-be1f-03bea22a6d72",
+    "uniqueIdentifier": "CITIZEN.1994",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 430,
+      "actionid": 1994,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "fa47f8c4-f899-4472-aa20-bec7657da46a",
+    "uniqueIdentifier": "CITIZEN.1995",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 431,
+      "actionid": 1995,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "0449f9c2-f1de-43f5-8eb1-df6c23b887e4",
+    "uniqueIdentifier": "CITIZEN.1996",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 432,
+      "actionid": 1996,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "33b8fa00-1f82-4bc7-982a-eb565f95ca7e",
+    "uniqueIdentifier": "CITIZEN.1997",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 433,
+      "actionid": 1997,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "b8b1f6b9-7088-4338-a20f-3337d69435eb",
+    "uniqueIdentifier": "CITIZEN.1998",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 434,
+      "actionid": 1998,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "d4276b8b-35e0-46db-a0c6-8e8276a65b56",
+    "uniqueIdentifier": "CITIZEN.1999",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 450,
+      "actionid": 1999,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "e2357242-eaf1-40e2-8f24-8501ba79ae90",
+    "uniqueIdentifier": "CITIZEN.1989",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 453,
+      "actionid": 1989,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "6a00114a-fdf8-4072-b852-589f7511eb4b",
+    "uniqueIdentifier": "CITIZEN.1990",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 464,
+      "actionid": 1990,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "245d6d38-66f5-4ce3-8dc8-9e74893a0298",
+    "uniqueIdentifier": "CITIZEN.2000",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 474,
+      "actionid": 2000,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "d1a91318-dbe3-4fd2-8087-aee5c8f7ed54",
+    "uniqueIdentifier": "EMPLOYEE.2000",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 475,
+      "actionid": 2000,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "ac2df0f6-640d-42da-a31a-82a68483cb8b",
+    "uniqueIdentifier": "CITIZEN.2001",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 477,
+      "actionid": 2001,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "3c8dca7c-99e4-4615-89da-64b0abdf369f",
+    "uniqueIdentifier": "CITIZEN.2003",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 479,
+      "actionid": 2003,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "62e15f04-6407-46f9-94d5-6e73004f638f",
+    "uniqueIdentifier": "SUPERUSER.2000",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 480,
+      "actionid": 2000,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "43d8fd26-22f6-416e-89ac-0c3c2bd2a67b",
+    "uniqueIdentifier": "EMPLOYEE.623",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 481,
+      "actionid": 623,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "ab41b482-0830-4367-a898-1b0358d3f593",
+    "uniqueIdentifier": "GRO.2006",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 489,
+      "actionid": 2006,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "d82fe227-750c-46d5-bae1-e8a0325843fa",
+    "uniqueIdentifier": "PGR_LME.2006",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 482,
+      "actionid": 2006,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "0be31686-385c-44ff-85e5-fa1ee834c386",
+    "uniqueIdentifier": "CITIZEN.2006",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 488,
+      "actionid": 2006,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "2576762a-b5be-4cb6-8586-0b9b63d49ea2",
+    "uniqueIdentifier": "CSR.2006",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 489,
+      "actionid": 2006,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "125cacc9-68b6-40ce-961d-883c74bb81ef",
+    "uniqueIdentifier": "CITIZEN.2007",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 490,
+      "actionid": 2007,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "283ecc85-9117-4643-9edc-0547fb562254",
+    "uniqueIdentifier": "CSR.2007",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 491,
+      "actionid": 2007,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "03a7afd6-68a6-4db3-8045-d71af517872f",
+    "uniqueIdentifier": "GRO.2007",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 492,
+      "actionid": 2007,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "506a09ba-b2ae-42b2-b317-1b0e281d218a",
+    "uniqueIdentifier": "CITIZEN.2008",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 494,
+      "actionid": 2008,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "1d56e0ad-14fe-4103-8ae0-af4391a9f0b7",
+    "uniqueIdentifier": "CSR.2008",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 495,
+      "actionid": 2008,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "4938e3d9-1321-43e0-aa70-a31834bd2cf9",
+    "uniqueIdentifier": "GRO.2008",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 496,
+      "actionid": 2008,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "d41c596e-9d14-4562-88e6-5df16899b539",
+    "uniqueIdentifier": "PGR_LME.2007",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 498,
+      "actionid": 2007,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "391b84cf-4a59-45e0-90c9-bd482a20224e",
+    "uniqueIdentifier": "PGR_LME.2008",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 499,
+      "actionid": 2008,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "3e84455b-5ee7-4b08-9f21-bef1fa089522",
+    "uniqueIdentifier": "CSR.2009",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 514,
+      "actionid": 2009,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "90a5a95e-b3f0-49ec-908f-625c57e78732",
+    "uniqueIdentifier": "SUPERUSER.2009",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 515,
+      "actionid": 2009,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "6b20bd49-4b95-493a-82c7-a18e29b334ee",
+    "uniqueIdentifier": "CITIZEN.2009",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 516,
+      "actionid": 2009,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "38ecce6f-5785-4b44-8f4b-b2d12ee6edcf",
+    "uniqueIdentifier": "GRO.2009",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 517,
+      "actionid": 2009,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "77c856b5-0d97-4ca0-896c-3cbca2c8cbb5",
+    "uniqueIdentifier": "GRO.2026",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 519,
+      "actionid": 2026,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "3942736b-c5cd-491f-b7ea-e461522be7bc",
+    "uniqueIdentifier": "SUPERUSER.2015",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 522,
+      "actionid": 2015,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "7242644e-11df-408b-9116-76e3fa026693",
+    "uniqueIdentifier": "GRO.2015",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 523,
+      "actionid": 2015,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "01a23195-5566-4331-85ac-733ca96b61a2",
+    "uniqueIdentifier": "SUPERUSER.2018",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 526,
+      "actionid": 2018,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "4969b9f4-792a-475e-a776-7cc0532591b5",
+    "uniqueIdentifier": "GRO.2018",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 527,
+      "actionid": 2018,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "e3cfe4a5-7c9b-492b-8096-9655a4864cfe",
+    "uniqueIdentifier": "SUPERUSER.2020",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 529,
+      "actionid": 2020,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "2e29951a-c4b8-4d6e-8fc6-944644c98fd8",
+    "uniqueIdentifier": "GRO.2020",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 530,
+      "actionid": 2020,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "353edfb5-1008-4479-8437-e7de3f9204d3",
+    "uniqueIdentifier": "PGR_LME.2020",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 531,
+      "actionid": 2020,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "99e6f59d-af81-45e5-a5fb-4e7473f5cd56",
+    "uniqueIdentifier": "SUPERUSER.2021",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 532,
+      "actionid": 2021,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "ed9a6963-1a30-4c7c-ba5c-63cdf890c26d",
+    "uniqueIdentifier": "GRO.2021",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 533,
+      "actionid": 2021,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "8891527b-093d-4dfd-8fc2-1614c83b7dde",
+    "uniqueIdentifier": "SUPERUSER.2029",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 574,
+      "actionid": 2029,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "174937a4-27c3-4249-a434-5dc68458e642",
+    "uniqueIdentifier": "SUPERUSER.2036",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 575,
+      "actionid": 2036,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "381ffb7d-a06d-4da4-a938-f6f416fc3fca",
+    "uniqueIdentifier": "CITIZEN.2029",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 576,
+      "actionid": 2029,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "b89ad662-e94e-4654-bb6b-fda647fc6e7d",
+    "uniqueIdentifier": "CSR.2030",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 578,
+      "actionid": 2030,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "59cb6ee0-96ef-437d-9478-ba0085ff7110",
+    "uniqueIdentifier": "CITIZEN.2032",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 590,
+      "actionid": 2032,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "23738704-bc8d-42d1-be75-21fa06c837fa",
+    "uniqueIdentifier": "CITIZEN.2033",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 591,
+      "actionid": 2033,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "425e2a4f-e6da-49eb-a431-fce0297cd052",
+    "uniqueIdentifier": "CITIZEN.2034",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 594,
+      "actionid": 2034,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "9f45ca2b-1e8a-4374-8279-ebf5d6796788",
+    "uniqueIdentifier": "CITIZEN.2035",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 599,
+      "actionid": 2035,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "578fdfb3-b30d-41f1-91bb-3d30069a74a8",
+    "uniqueIdentifier": "CITIZEN.2036",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 601,
+      "actionid": 2036,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "11172e3f-25ec-44c9-8f24-3173487c20c5",
+    "uniqueIdentifier": "CSR.699",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 712,
+      "actionid": 699,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "f84c3f71-7b59-4b46-8c4c-8caf5b2391bd",
+    "uniqueIdentifier": "PGR_LME.699",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 713,
+      "actionid": 699,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "52d11e36-9d67-4071-b0fd-e66fa381e30e",
+    "uniqueIdentifier": "CSR.1730",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 741,
+      "actionid": 1730,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "dd6e1d7b-4275-4e3b-a357-fcc6a15acbfd",
+    "uniqueIdentifier": "PGR_LME.1730",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 742,
+      "actionid": 1730,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "d9fc7ef8-211a-4d9e-9e2e-3798a4b4089d",
+    "uniqueIdentifier": "GRO.1743",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 743,
+      "actionid": 1743,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "72a2aba6-540e-41bc-a2a0-d86cf2694b37",
+    "uniqueIdentifier": "CSR.1743",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 744,
+      "actionid": 1743,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "58e09c51-0c8c-452f-91e6-9be16afd1df4",
+    "uniqueIdentifier": "PGR_LME.1743",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 745,
+      "actionid": 1743,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "f4f96986-60aa-4885-8930-a2294e24a03f",
+    "uniqueIdentifier": "PGR_LME.2009",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 746,
+      "actionid": 2009,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3873a25-3340-4c25-a9a4-6d5f4a33cac5",
+    "uniqueIdentifier": "SUPERUSER.1991",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 793,
+      "actionid": 1991,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "955b8d30-3a70-4c23-9071-27d3487c2ab7",
+    "uniqueIdentifier": "SUPERUSER.2149",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 833,
+      "actionid": 2149,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "7309cac8-5f3f-4f26-a6cc-c55ecd2d0e85",
+    "uniqueIdentifier": "HRMS_ADMIN.2149",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 834,
+      "actionid": 2149,
+      "rolecode": "HRMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "1bb0be36-a752-4a53-9e3a-308430f573a4",
+    "uniqueIdentifier": "CSR.1752",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 835,
+      "actionid": 1752,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "6b94d4be-9167-4bed-becc-8ffc10b46d92",
+    "uniqueIdentifier": "HRMS_ADMIN.1752",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 839,
+      "actionid": 1752,
+      "rolecode": "HRMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "d8ddd274-ae1e-4050-a408-007285e5c43f",
+    "uniqueIdentifier": "HRMS_ADMIN.1750",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 840,
+      "actionid": 1750,
+      "rolecode": "HRMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "1c81bd31-be9c-4ef8-ac09-ab2adfee556b",
+    "uniqueIdentifier": "SUPERUSER.2156",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 848,
+      "actionid": 2156,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "27aecd10-2694-4625-8ca7-7e5e94f879ea",
+    "uniqueIdentifier": "EMPLOYEE.2156",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 849,
+      "actionid": 2156,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "e3871974-cb94-48a0-98f8-adbe6ccdc3ef",
+    "uniqueIdentifier": "CITIZEN.2156",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 850,
+      "actionid": 2156,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "6ba4a37a-67e6-4231-b1d1-5474377a1bcb",
+    "uniqueIdentifier": "GRO.2156",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 852,
+      "actionid": 2156,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "5e8a761f-6f3d-49e0-94f1-33ffd0790c11",
+    "uniqueIdentifier": "CSR.2156",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 877,
+      "actionid": 2156,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "4315c618-9e47-4dcb-ba35-d36e07016467",
+    "uniqueIdentifier": "SUPERVISOR.2007",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 885,
+      "actionid": 2007,
+      "rolecode": "SUPERVISOR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "5f02c767-1db5-4f32-a655-752317c40dad",
+    "uniqueIdentifier": "SUPERVISOR.2008",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 886,
+      "actionid": 2008,
+      "rolecode": "SUPERVISOR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "0a20fb2e-5ca2-4c0a-83aa-a252465bec7b",
+    "uniqueIdentifier": "SUPERVISOR.699",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 887,
+      "actionid": 699,
+      "rolecode": "SUPERVISOR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "85816f07-7c06-4d1e-8ba7-3a49dcc146c2",
+    "uniqueIdentifier": "GRO.2317",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 921,
+      "actionid": 2317,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "ac6cd164-57bf-487d-9f36-0a737aca6083",
+    "uniqueIdentifier": "PGR_LME.2317",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 923,
+      "actionid": 2317,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "6590cf05-dcf6-4ce8-b152-e261aae41e99",
+    "uniqueIdentifier": "EMPLOYEE.2317",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 930,
+      "actionid": 2317,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "ac607a5c-2573-4d09-ba29-b0560ec4b7bb",
+    "uniqueIdentifier": "CITIZEN.2317",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 931,
+      "actionid": 2317,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "66de238e-c915-4a57-b0f5-95c79523341e",
+    "uniqueIdentifier": "HRMS_ADMIN.2317",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 933,
+      "actionid": 2317,
+      "rolecode": "HRMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "94841f73-157f-4e5d-ab0e-00b96f67a388",
+    "uniqueIdentifier": "SUPERUSER.2317",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 934,
+      "actionid": 2317,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "bc633ed1-980d-4a2f-b417-2bbfa0455d68",
+    "uniqueIdentifier": "HRMS_ADMIN.698",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 968,
+      "actionid": 698,
+      "rolecode": "HRMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "b8733b20-c2f1-4fb0-b297-2ac9d071ecc0",
+    "uniqueIdentifier": "COMMON_EMPLOYEE.698",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 988,
+      "actionid": 698,
+      "rolecode": "COMMON_EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "d377e7f6-e977-4c19-b758-198e34f21fe7",
+    "uniqueIdentifier": "COMMON_EMPLOYEE.699",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 989,
+      "actionid": 699,
+      "rolecode": "COMMON_EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "d612f55b-fee8-4ddf-81f4-69025339f0c2",
+    "uniqueIdentifier": "COMMON_EMPLOYEE.701",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 990,
+      "actionid": 701,
+      "rolecode": "COMMON_EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "48d5b262-51e1-4dee-919b-32386ef5fad5",
+    "uniqueIdentifier": "REINDEXING_ROLE.695",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1024,
+      "actionid": 695,
+      "rolecode": "REINDEXING_ROLE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "8cbadbb0-bf78-408f-bbe0-98dcfa8d9f89",
+    "uniqueIdentifier": "MDMS_ADMIN.2509",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1027,
+      "actionid": 2509,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "12f060af-e914-40fc-8e10-2c36c66a7f67",
+    "uniqueIdentifier": "MDMS_ADMIN.2510",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1028,
+      "actionid": 2510,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "431df336-f4ab-4dc5-b54e-ec4f41b2367e",
+    "uniqueIdentifier": "MDMS_ADMIN.2513",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1029,
+      "actionid": 2513,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "be70b179-a622-4c4d-9c16-8669b69821b2",
+    "uniqueIdentifier": "MDMS_ADMIN.2515",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1030,
+      "actionid": 2515,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "fa97cc9a-2d89-4883-b50f-1b4bccda2e9b",
+    "uniqueIdentifier": "MDMS_ADMIN.2516",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1031,
+      "actionid": 2516,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "07f37daa-0b3b-42e4-974e-b7ee76624f3f",
+    "uniqueIdentifier": "MDMS_ADMIN.698",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1032,
+      "actionid": 698,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "78936d92-4a3f-4d03-b2b6-2801815b9429",
+    "uniqueIdentifier": "MDMS_ADMIN.699",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1033,
+      "actionid": 699,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "ddb2ef7e-44c8-40a3-9f3f-d66621478ee5",
+    "uniqueIdentifier": "MDMS_ADMIN.1556",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1034,
+      "actionid": 1556,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "55a09d91-c6c5-438c-b80f-2b9ea3ff2d65",
+    "uniqueIdentifier": "MDMS_ADMIN.2526",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1035,
+      "actionid": 2526,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "1d8268a1-eeca-45a2-83ed-0466c08732d4",
+    "uniqueIdentifier": "MDMS_ADMIN.2527",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1036,
+      "actionid": 2527,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "efb84936-87ff-4218-b447-999cad9abe8a",
+    "uniqueIdentifier": "MDMS_ADMIN.2528",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1037,
+      "actionid": 2528,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "ebf732ca-09e7-4c13-af09-7eb374fddb5f",
+    "uniqueIdentifier": "MDMS_ADMIN.2529",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1038,
+      "actionid": 2529,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "b4c350fc-921e-41fd-b432-6ef9abd4e6c5",
+    "uniqueIdentifier": "MDMS_ADMIN.2530",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1039,
+      "actionid": 2530,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "5099f33f-f80d-4429-a907-11656a518d33",
+    "uniqueIdentifier": "MDMS_ADMIN.2531",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1040,
+      "actionid": 2531,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "e9dacdf7-da32-4dbb-9df8-9c292b50b95b",
+    "uniqueIdentifier": "MDMS_ADMIN.2532",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1041,
+      "actionid": 2532,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "3c330d2b-92ca-4eb1-ba69-ef3a56839bb9",
+    "uniqueIdentifier": "MDMS_ADMIN.2533",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1042,
+      "actionid": 2533,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "5acd95e1-6f56-4baf-a21e-0afb53c9d04c",
+    "uniqueIdentifier": "MDMS_ADMIN.2534",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1043,
+      "actionid": 2534,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "d9f4550b-ac7a-4de7-baa8-ad883f1e798b",
+    "uniqueIdentifier": "MDMS_ADMIN.2535",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1044,
+      "actionid": 2535,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "0a187928-ce8e-4fe3-a073-7f55037bdfbb",
+    "uniqueIdentifier": "MDMS_ADMIN.2536",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1045,
+      "actionid": 2536,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "6b167dff-4377-4bd9-98dd-bb45c3add5a7",
+    "uniqueIdentifier": "MDMS_ADMIN.2537",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1046,
+      "actionid": 2537,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "f99bea4a-3705-4d66-b437-560d00121a18",
+    "uniqueIdentifier": "LOC_ADMIN.1734",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1047,
+      "actionid": 1734,
+      "rolecode": "LOC_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "3888078d-5316-4538-b95d-fdc9e327a544",
+    "uniqueIdentifier": "MDMS_ADMIN.2538",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1048,
+      "actionid": 2538,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "fab81a97-051d-471d-9ecc-7288e62c7c87",
+    "uniqueIdentifier": "MDMS_ADMIN.2539",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1049,
+      "actionid": 2539,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "6629acc8-ebeb-4f3d-b3d7-dd13436a0f62",
+    "uniqueIdentifier": "MDMS_ADMIN.2540",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1050,
+      "actionid": 2540,
+      "rolecode": "MDMS_ADMIN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "f8d06fac-ff07-4190-8c8c-28782d3e169b",
+    "uniqueIdentifier": "CSR.2548",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1051,
+      "actionid": 2548,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "380dd8e2-bec1-4887-a0e1-b9a0ae96f805",
+    "uniqueIdentifier": "GRO.2549",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1052,
+      "actionid": 2549,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "a14a19cf-80a5-462e-826a-ea87c8ffec6e",
+    "uniqueIdentifier": "PGR_LME.2549",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1053,
+      "actionid": 2549,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "ae0445ae-e588-4dab-a7e9-67b61ccfaaca",
+    "uniqueIdentifier": "GRO.2550",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1055,
+      "actionid": 2550,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "5b9b44e7-6ae2-45a3-9442-682e07fc5c62",
+    "uniqueIdentifier": "PGR_LME.2550",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1056,
+      "actionid": 2550,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "b5f54121-fd50-4122-b6b6-70fbab817c94",
+    "uniqueIdentifier": "SUPERUSER.2551",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1059,
+      "actionid": 2551,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "79abede2-61d2-4bfd-aaca-0a40cb1c75df",
+    "uniqueIdentifier": "PGR_LME.2551",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1060,
+      "actionid": 2551,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "2643540f-83c1-47bc-8cbf-70ba374c463d",
+    "uniqueIdentifier": "GRO.2551",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1061,
+      "actionid": 2551,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "ff466803-1c13-487a-95e4-72b73be2c6d0",
+    "uniqueIdentifier": "CSR.2551",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1062,
+      "actionid": 2551,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "ed3bb839-c02a-4023-b94e-5473ae60d1b3",
+    "uniqueIdentifier": "CSR.604",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1063,
+      "actionid": 604,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "f2d968bb-2d82-42f3-9009-416224d7e4b6",
+    "uniqueIdentifier": "GRO.604",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1064,
+      "actionid": 604,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "f190f2a4-bdfa-49f0-a3c2-4be6954d72d0",
+    "uniqueIdentifier": "PGR_LME.604",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1065,
+      "actionid": 604,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "66493b89-e9fa-44a1-b1f5-dc70642e1aa8",
+    "uniqueIdentifier": "EMPLOYEE.604",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1066,
+      "actionid": 604,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "25085cfc-cbdc-4dd5-84be-aeee3f560ca3",
+    "uniqueIdentifier": "GRO.2553",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1067,
+      "actionid": 2553,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "1ae09f0a-2174-4015-98fa-c07cc4ecd8f7",
+    "uniqueIdentifier": "PGR_LME.2553",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1068,
+      "actionid": 2553,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "4661c64f-f313-4bed-a500-ad46f68f1552",
+    "uniqueIdentifier": "CSR.2554",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1072,
+      "actionid": 2554,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "cc5696b7-4c32-423b-8955-602d5e7093bf",
+    "uniqueIdentifier": "CSR.2553",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1073,
+      "actionid": 2553,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "35461990-b489-47d4-a03f-9441b8f105b5",
+    "uniqueIdentifier": "CSR.2550",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1074,
+      "actionid": 2550,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "1dd81842-ca95-4cbf-a0bc-f7b931899d5e",
+    "uniqueIdentifier": "SUPERUSER.2025",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1076,
+      "actionid": 2025,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "63dba44f-5206-44dc-adf2-6fed561aacc6",
+    "uniqueIdentifier": "PGR_LME.1429",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1082,
+      "actionid": 1429,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "09f18443-7dfe-4442-8d1f-7d2054c72998",
+    "uniqueIdentifier": "AUTO_ESCALATE.2555",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1083,
+      "actionid": 2555,
+      "rolecode": "AUTO_ESCALATE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "86402aaa-aa70-4219-8b3c-3b388cbc5de3",
+    "uniqueIdentifier": "CSR.2549",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1084,
+      "actionid": 2549,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "0793abf7-6b94-4648-8804-0978705f5ac2",
+    "uniqueIdentifier": "CSR.1556",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1085,
+      "actionid": 1556,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "51585f99-5b77-4d9d-bb38-24038d4ea176",
+    "uniqueIdentifier": "PGR_LME.1556",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1087,
+      "actionid": 1556,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "9e4c3aed-f27e-40e2-b982-fc1dcc94d561",
+    "uniqueIdentifier": "CSR.2556",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1091,
+      "actionid": 2556,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "e893521a-3f18-456f-ad9a-73aa626c894d",
+    "uniqueIdentifier": "GRO.2556",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1092,
+      "actionid": 2556,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "fca8ce99-3bab-43ef-b1e8-d9d6dde7fbe5",
+    "uniqueIdentifier": "PGR_LME.2556",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1093,
+      "actionid": 2556,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "1edb4151-3e96-4ac8-b568-c5dcc9a7a419",
+    "uniqueIdentifier": "EMPLOYEE.2556",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1094,
+      "actionid": 2556,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "aa049a09-2473-4a3f-95e5-9dbbdf997985",
+    "uniqueIdentifier": "SUPERUSER.2556",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1095,
+      "actionid": 2556,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "d8a5189a-9eb9-4379-8bda-05b49d0cee5a",
+    "uniqueIdentifier": "CSR.2557",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1096,
+      "actionid": 2557,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "adae907f-9a4a-4479-a3ab-2e8877b268b8",
+    "uniqueIdentifier": "GRO.2557",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1097,
+      "actionid": 2557,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "3fc55e86-e340-46d7-bbe7-ca9cfc25fdf6",
+    "uniqueIdentifier": "PGR_LME.2557",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1098,
+      "actionid": 2557,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "da03409b-67bb-47e6-bc6b-c9da640f6477",
+    "uniqueIdentifier": "EMPLOYEE.2557",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1099,
+      "actionid": 2557,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "1bc77707-67a5-41e8-8022-c28050a0d3b4",
+    "uniqueIdentifier": "EMPLOYEE.2558",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1100,
+      "actionid": 2558,
+      "rolecode": "EMPLOYEE",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "929aa628-66bc-4489-8e60-8ad691f0097a",
+    "uniqueIdentifier": "CSR.2564",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2564,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "210416d8-940f-4634-9fd1-5663dc0aa19f",
+    "uniqueIdentifier": "GRO.2564",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2564,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "2b578634-b668-4744-8c24-4d0c49d30f62",
+    "uniqueIdentifier": "PGR_LME.2564",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2564,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "9cff679f-43d9-4371-968f-6f53501d8aac",
+    "uniqueIdentifier": "CITIZEN.2564",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2564,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "5f36269e-d618-4820-ab94-2679136816fd",
+    "uniqueIdentifier": "SUPERUSER.2564",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2564,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "0c5dbe79-a12c-4c0f-9b36-37b0bdbc4751",
+    "uniqueIdentifier": "SUPERUSER.2563",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2563,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "98c09ca5-3ab5-4420-a8ea-dc14eb2a10dc",
+    "uniqueIdentifier": "SUPERUSER.2562",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2562,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "3e52b562-b554-4a9b-83ac-9c66d279051c",
+    "uniqueIdentifier": "GRO.2562",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2562,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "ab9b8202-2d17-4ce9-b234-929e189bae96",
+    "uniqueIdentifier": "CSR.2562",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2562,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "1801b3fa-d415-4436-bd7e-6bd44b8a6c5e",
+    "uniqueIdentifier": "PGR_LME.2562",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2562,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "e4ac1922-0692-4233-b262-7c9547a87c85",
+    "uniqueIdentifier": "CITIZEN.2560",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2560,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "21277e9c-117b-43ec-895c-8d4b7e95817c",
+    "uniqueIdentifier": "CITIZEN.2565",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2565,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "55aff051-8c05-4075-a380-078bffa67381",
+    "uniqueIdentifier": "CITIZEN.2566",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2566,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "0fbd237e-83a6-479c-b85e-3b5a6f85ae12",
+    "uniqueIdentifier": "CITIZEN.2567",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2567,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "474ec0a8-48c6-4a56-8d7a-3715b3e4b1fc",
+    "uniqueIdentifier": "CSR.2567",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2567,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "36cecab0-32bb-4aff-9288-d7781b02ea40",
+    "uniqueIdentifier": "GRO.2567",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2567,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "134f79ee-256c-4c1b-a846-298c6af70f6b",
+    "uniqueIdentifier": "PGR_LME.2567",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2567,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "95cb172b-f346-4ca9-9791-9a8a5fb422cf",
+    "uniqueIdentifier": "PGR_LME.2568",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2568,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "9b08ea2e-4fa9-4c02-983a-19d465e4ac52",
+    "uniqueIdentifier": "GRO.2568",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2568,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "2f6fe0b7-9fd0-4ce7-8cf6-dfe79bfb9961",
+    "uniqueIdentifier": "CSR.2568",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2568,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "649de1d3-2c59-4604-8f8f-2000791722b2",
+    "uniqueIdentifier": "CITIZEN.2568",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2568,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "92a0c975-9796-42b5-843c-2e961dbc6f31",
+    "uniqueIdentifier": "GRO.2560",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2560,
+      "rolecode": "GRO",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "435c17e1-173b-4080-a60a-5c3c88a8d509",
+    "uniqueIdentifier": "CSR.2560",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2560,
+      "rolecode": "CSR",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "3d44c1db-056f-4bb0-8dae-f17b4c3de7d9",
+    "uniqueIdentifier": "PGR_LME.2560",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2560,
+      "rolecode": "PGR_LME",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "7ce82acc-889f-418e-a1f1-9e43e373b313",
+    "uniqueIdentifier": "CITIZEN.2562",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2562,
+      "rolecode": "CITIZEN",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "59b5452e-2c52-4c15-a60f-d0d979043d5b",
+    "uniqueIdentifier": "SUPERUSER.2561",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2561,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "af44c8ef-0301-4e41-b071-5432e4d51091",
+    "uniqueIdentifier": "SUPERUSER.2559",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2559,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  },
+  {
+    "id": "125e2be8-a352-471e-897c-d056fe828c81",
+    "uniqueIdentifier": "SUPERUSER.2560",
+    "schemaCode": "ACCESSCONTROL-ROLEACTIONS.roleactions",
+    "data": {
+      "id": 1101,
+      "actionid": 2560,
+      "rolecode": "SUPERUSER",
+      "tenantId": "pg",
+      "actioncode": ""
+    },
+    "isActive": true
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "c3168241-cc3e-46a4-bf7f-05f9813ab9d2",
+    "uniqueIdentifier": "HRMS",
+    "schemaCode": "tenant.citymodule",
+    "data": {
+      "code": "HRMS",
+      "order": 2,
+      "active": true,
+      "module": "HRMS",
+      "tenants": [
+        {
+          "code": "ke"
+        },
+        {
+          "code": "ke.nairobi"
+        }
+      ]
+    },
+    "isActive": true
+  },
+  {
+    "id": "0e4942bf-6c27-46fa-9205-9dbf27c2afd1",
+    "uniqueIdentifier": "PGR",
+    "schemaCode": "tenant.citymodule",
+    "data": {
+      "code": "PGR",
+      "order": 2,
+      "active": true,
+      "module": "PGR",
+      "tenants": [
+        {
+          "code": "ke"
+        },
+        {
+          "code": "ke.nairobi"
+        }
+      ]
+    },
+    "isActive": true
+  },
+  {
+    "id": "6a084ef5-4bde-44b4-846e-ee703e90e534",
+    "uniqueIdentifier": "Workbench",
+    "schemaCode": "tenant.citymodule",
+    "data": {
+      "code": "Workbench",
+      "order": 13,
+      "active": true,
+      "module": "Workbench",
+      "tenants": [
+        {
+          "code": "ke"
+        }
+      ]
+    },
+    "isActive": true
+  }
+]

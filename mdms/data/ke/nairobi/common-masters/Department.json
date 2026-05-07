@@ -1,0 +1,244 @@
+[
+  {
+    "id": "6de86310-dc42-40d7-bb2e-71448d782fec",
+    "uniqueIdentifier": "TEST_REDIRECT_471",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "TEST_REDIRECT_471",
+      "name": "Test Redirect 471",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "f39dc3e5-5ad2-467a-a55b-f6b272c63fd2",
+    "uniqueIdentifier": "DEPT_21",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_21",
+      "name": "Test Department Three",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "590d95ce-6da7-4b42-8617-1deed1155f4a",
+    "uniqueIdentifier": "DEPT_20",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_20",
+      "name": "Test Department Two",
+      "active": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "2442860b-81d2-44d1-983a-3384cd50a6f2",
+    "uniqueIdentifier": "DEPT_19",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_19",
+      "name": "Test Department One",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "7f11d851-4029-4fd4-967b-310de12cfeef",
+    "uniqueIdentifier": "DEPT_18",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_18",
+      "name": "ADMINISTRATION",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "c16341ef-c93c-4887-a4a0-e2c14e731473",
+    "uniqueIdentifier": "DEPT_17",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_17",
+      "name": "DISASTER MANAGEMENT",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "a022e488-5ad7-4e2f-9de6-df377eef3aa3",
+    "uniqueIdentifier": "DEPT_16",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_16",
+      "name": "MOBILITY AND WORKS",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "48632266-a7be-48c7-bfb9-494791ce0059",
+    "uniqueIdentifier": "DEPT_15",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_15",
+      "name": "INNOVATION AND DIGITAL ECONOMY",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "0f9fcd39-86de-47de-9718-e0e3944f184a",
+    "uniqueIdentifier": "DEPT_14",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_14",
+      "name": "OFFICE OF THE COUNTY ATTORNEY",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "e97db8db-4faa-403b-a48e-0d5df04c3e9e",
+    "uniqueIdentifier": "DEPT_13",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_13",
+      "name": "YOUTH TALENT AND SPORTS",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "cacd017a-6f1a-4d33-baab-049f82b77717",
+    "uniqueIdentifier": "DEPT_12",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_12",
+      "name": "ICT LAB",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "45e5fc7c-5355-46d5-a7ac-9ff4e9ef863e",
+    "uniqueIdentifier": "DEPT_11",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_11",
+      "name": "ECD AND VOCATIONAL TRAINING",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "4098d3c4-b2c8-40ad-9777-2effea0e73ab",
+    "uniqueIdentifier": "DEPT_10",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_10",
+      "name": "BOROUGHS AND SUB COUNTY ADMINISTRATION",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "b449e9af-29ca-4fb8-b0e6-f7e719065227",
+    "uniqueIdentifier": "DEPT_09",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_09",
+      "name": "SECURITY AND COMPLIANCE",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "eaa8b81d-c734-4d59-bbae-000ee82d9438",
+    "uniqueIdentifier": "DEPT_08",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_08",
+      "name": "LANDS",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "ecd3f08d-83e6-412d-82a1-d87752673474",
+    "uniqueIdentifier": "DEPT_07",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_07",
+      "name": "ENVIRONMENT",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "f661ef23-8fd8-4fee-afa3-3cf1b3a15d41",
+    "uniqueIdentifier": "DEPT_06",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_06",
+      "name": "URBAN DEVELOPMENT AND PLANNING",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "441764eb-0170-40c3-8066-24347432cd0f",
+    "uniqueIdentifier": "DEPT_05",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_05",
+      "name": "PUBLIC SERVICE",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "7c11e34c-43db-468f-bc58-18de4a46b1fa",
+    "uniqueIdentifier": "DEPT_04",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_04",
+      "name": "CUSTOMER SERVICE CENTRE",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "28f6d713-4dd1-4829-98a1-2735bfa4da3a",
+    "uniqueIdentifier": "DEPT_03",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_03",
+      "name": "FINANCE AND REVENUE",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "cac8500f-5197-4506-85ab-99240ee847c0",
+    "uniqueIdentifier": "DEPT_02",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_02",
+      "name": "ELECTRICITY ",
+      "active": true
+    },
+    "isActive": true
+  },
+  {
+    "id": "417030f8-b69c-4fe9-8813-6d6f2a4555b5",
+    "uniqueIdentifier": "DEPT_01",
+    "schemaCode": "common-masters.Department",
+    "data": {
+      "code": "DEPT_01",
+      "name": "WATER AND SEWERAGE",
+      "active": true
+    },
+    "isActive": true
+  }
+]

@@ -1,0 +1,1782 @@
+[
+  {
+    "id": "a7a7ff4f-1083-4ef4-8986-21f4ec86d1de",
+    "uniqueIdentifier": "watercharges.metered.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "watercharges.metered.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "d4677f6c-b590-4e17-88bf-ef6099e12a8b",
+    "uniqueIdentifier": "billnumberid",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "BILL-[SEQ_EGOV_COMMON_TEST_AUTOCRE]",
+      "idname": "billnumberid"
+    },
+    "isActive": true
+  },
+  {
+    "id": "d2aa6d2f-5b12-43c8-b941-c886a24f0a9e",
+    "uniqueIdentifier": "pt.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "PT/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "pt.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c6e67c7f-bab6-40e3-916b-1148cc20f2ad",
+    "uniqueIdentifier": "tl.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "TL/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "tl.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "14cc22c2-3d8f-4c8d-909f-cacbc8498ffe",
+    "uniqueIdentifier": "watercharges.nonmetered.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "watercharges.nonmetered.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "d9489b1e-a7c2-4345-a5e1-e255bcb3bcd8",
+    "uniqueIdentifier": "firenoc.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "firenoc.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "bdcafe20-8782-4413-8254-0609da1bc23c",
+    "uniqueIdentifier": "tx.no_dues_certificate.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "tx.no_dues_certificate.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "d16c8897-c1e9-4bfa-98c7-c877add83ddd",
+    "uniqueIdentifier": "tx.electricity_chungi.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "tx.electricity_chungi.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "67bf2dce-889d-4bfe-8096-d23f8ee40df5",
+    "uniqueIdentifier": "advt.hoardings.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "advt.hoardings.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a6c56dde-a0ba-44bf-be00-86892d7dc39a",
+    "uniqueIdentifier": "advt.unipolls.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "advt.unipolls.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "7992d303-1b54-4781-a9a2-71837a8f8cc1",
+    "uniqueIdentifier": "rt.municipal_shops_rent.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "rt.municipal_shops_rent.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "bb67d2f3-1723-4a6b-ba4b-b7ccf11c4170",
+    "uniqueIdentifier": "rt.land_rent.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "rt.land_rent.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "92d1c9ef-44ed-411b-ba4e-a8623e97fa47",
+    "uniqueIdentifier": "rt.tower_rent.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "rt.tower_rent.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "018eac8d-d413-4414-980c-f73f834944fa",
+    "uniqueIdentifier": "rt.parking_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "rt.parking_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "9d663352-9c76-4e44-b535-6828f509ac79",
+    "uniqueIdentifier": "rt.jamin_theka.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "rt.jamin_theka.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "143fa11d-4448-4ffd-95eb-55b41ea1e65e",
+    "uniqueIdentifier": "admn.election_rally_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "admn.election_rally_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "634bf6fb-b699-47d6-a078-9c42abdae96f",
+    "uniqueIdentifier": "admn.parking_during_election.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "admn.parking_during_election.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "dcf85be6-158e-445c-9d20-429457c1a91d",
+    "uniqueIdentifier": "admn.road_show.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "admn.road_show.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c01cb91c-e407-4c64-b0d5-61beb6c3945e",
+    "uniqueIdentifier": "fn.advance_provident_fund.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "fn.advance_provident_fund.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "aad25ccf-6a1d-4ea3-b286-9dbc50e64ddc",
+    "uniqueIdentifier": "st.stationary_not_income.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "st.stationary_not_income.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "4fb0ccdf-171c-4b20-b757-903d4782f507",
+    "uniqueIdentifier": "st.expenditure_santitation_not_income.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "st.expenditure_santitation_not_income.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "f4d805c2-d2d2-460a-8729-6003537fa76d",
+    "uniqueIdentifier": "ch.santitation_dumping_garbage.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "ch.santitation_dumping_garbage.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "d22d2be2-20fe-4685-8460-5a1301a3071e",
+    "uniqueIdentifier": "ftp.telecom_tower_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "ftp.telecom_tower_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "07054874-f13f-4d4a-86ef-a4e4f3dee6c6",
+    "uniqueIdentifier": "tx.electricity.code_chungi.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "tx.electricity.code_chungi.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c8ebdbe4-226b-4895-8eeb-34aef834d79b",
+    "uniqueIdentifier": "ftp.draftsmen_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "ftp.draftsmen_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "17403b77-8469-4085-b5d3-b2a75d0418e2",
+    "uniqueIdentifier": "ftp.compremasing_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "ftp.compremasing_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "f0067f82-31d2-48fd-b5fe-0f4ff513643a",
+    "uniqueIdentifier": "ftp.building_planner_renew.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "ftp.building_planner_renew.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "816d088b-66a0-424a-a75a-75d4faae8ff4",
+    "uniqueIdentifier": "nks.naksha_samjota_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.naksha_samjota_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "1bbd8c0b-38ba-47f3-89a4-489815751653",
+    "uniqueIdentifier": "nks.naksha_changes.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.naksha_changes.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b527ea94-7827-48d1-8840-34b2e1b7e1d2",
+    "uniqueIdentifier": "ftp.license_fees_building_branch.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "ftp.license_fees_building_branch.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "bb5cc9f2-4700-44af-8060-fcaa8760d1d5",
+    "uniqueIdentifier": "nks.naksha_renew_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.naksha_renew_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "06023618-f2ca-4e05-813b-a0c9926e480b",
+    "uniqueIdentifier": "nks.alteration_additional_charge.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.alteration_additional_charge.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "669f40a3-316f-441a-b706-494acbe5e340",
+    "uniqueIdentifier": "nks.2_year_time_limit_of_renewal_building_naksha.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.2_year_time_limit_of_renewal_building_naksha.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "ef84549c-6de3-4209-9a24-3efc84f79600",
+    "uniqueIdentifier": "ftp.leave_encashment_and_gratuty.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "ftp.leave_encashment_and_gratuty.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "79cec6a8-747c-401d-b8d1-a0e2fd80cb28",
+    "uniqueIdentifier": "ch.plastic_challan.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "ch.plastic_challan.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "82a65fa1-82ab-48fe-9c32-623871655f9e",
+    "uniqueIdentifier": "ch.rehri_challan.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "ch.rehri_challan.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "6dbc4309-91d8-498a-9717-cb8dbbb8b497",
+    "uniqueIdentifier": "ch.challan_for_misuse_of_water.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "ch.challan_for_misuse_of_water.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a4f4cfd8-dd42-43b6-8a7d-5135a5a3454d",
+    "uniqueIdentifier": "ch.dengue_challan.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "ch.dengue_challan.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "79e96646-e47c-49c8-ad7b-4f6a561bca54",
+    "uniqueIdentifier": "ch.littering_challan.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "ch.littering_challan.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b9afe448-41cf-467d-a5ac-0822e56f331b",
+    "uniqueIdentifier": "snt.licence_pure_food.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "snt.licence_pure_food.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "10990aea-d088-403d-bb7c-9806bd749631",
+    "uniqueIdentifier": "other.misc_challans.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "other.misc_challans.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "19bcdeb2-922a-451c-9634-fc392a83a0c5",
+    "uniqueIdentifier": "nks.regularisation_of_buildings.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.regularisation_of_buildings.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "1318e6b4-8b70-479f-9409-ad1e07e7586a",
+    "uniqueIdentifier": "wf.contractor_enlistment.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "wf.contractor_enlistment.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a6cbcb5a-275a-4099-aabf-8d90039771a5",
+    "uniqueIdentifier": "wf.tenderformfee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "wf.tenderformfee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "43c00c77-8307-4c64-8b54-74ab874eaa3c",
+    "uniqueIdentifier": "tb.advertisement_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "tb.advertisement_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "60634d7d-f7c0-4122-9415-c23f3f83b9c0",
+    "uniqueIdentifier": "tb.tehbazaari.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "tb.tehbazaari.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "6594ec3c-283a-4aba-8720-3b5d20179a05",
+    "uniqueIdentifier": "fn.pf_transfer_(accounts).receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "fn.pf_transfer_(accounts).receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "f1337d63-61e9-4449-bfb5-53cb73e3ac76",
+    "uniqueIdentifier": "tx.ts1_copy_register_for_old_survey.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "tx.ts1_copy_register_for_old_survey.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "d6383ced-8a0f-43f7-8189-3fcd19259672",
+    "uniqueIdentifier": "tx.transfer_property_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "tx.transfer_property_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "e89c5e5f-fefd-42b0-860e-9565f67e2325",
+    "uniqueIdentifier": "admn.rti.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "admn.rti.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "db7ac2ae-9aa8-4e48-b6ec-f6f4ec04709c",
+    "uniqueIdentifier": "admn.no_dues_certificate.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "admn.no_dues_certificate.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "1ef53a93-cb6c-46b9-907a-95509f98f144",
+    "uniqueIdentifier": "ftp.architect_license_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "ftp.architect_license_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "3fb6d7ad-0c63-4df5-8c9d-dd9d05933099",
+    "uniqueIdentifier": "tb.challan_under_section_156.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "tb.challan_under_section_156.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c3081a81-fd3b-464e-bc20-8115441eede5",
+    "uniqueIdentifier": "fn.grants_cheque.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "fn.grants_cheque.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "197bbef5-e9cb-467e-903a-f293206f2f60",
+    "uniqueIdentifier": "other.no_due_certificate_electriCITY.CODE.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "other.no_due_certificate_electriCITY.CODE.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "d1564c61-26a2-43e2-97ea-9674fda1a131",
+    "uniqueIdentifier": "other.registery_and_bank_loan.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "other.registery_and_bank_loan.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "4f54b04c-0be8-4040-a910-1206a3b80c9a",
+    "uniqueIdentifier": "ch.sbm_garbage_plastic_polythene_challan.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "ch.sbm_garbage_plastic_polythene_challan.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "2530587b-b0ed-4034-912e-69c90aac1f1f",
+    "uniqueIdentifier": "snt.dead_animals_contract.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "snt.dead_animals_contract.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "3aa6a759-4465-44fd-bd20-8f41eb8fdeaf",
+    "uniqueIdentifier": "fn.gpf.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "fn.gpf.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "54f315a4-3c0e-4515-8767-ddd4843ef25d",
+    "uniqueIdentifier": "fn.cpf_received_check.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "fn.cpf_received_check.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "dd3e5b6a-4f5f-4d0a-9818-3434931f9df7",
+    "uniqueIdentifier": "rt.tower_installation.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "rt.tower_installation.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "621f526f-3ca8-4157-af07-3becd1ae503f",
+    "uniqueIdentifier": "rt.tower_annual_rent.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "rt.tower_annual_rent.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b18d5778-d7b2-417f-8e4d-73e44a67953f",
+    "uniqueIdentifier": "css.cow_cess.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "css.cow_cess.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "d8f7be11-3bbb-4453-878b-3cb3213a517c",
+    "uniqueIdentifier": "ch.cattle_challan.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "ch.cattle_challan.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "074f0249-efe5-43c2-8699-13f254d02136",
+    "uniqueIdentifier": "tb.rehri_challan.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "tb.rehri_challan.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "bfa610d2-516d-43d9-8a71-4bf9c9fcd614",
+    "uniqueIdentifier": "lcf.manual_rikshaw.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "lcf.manual_rikshaw.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "539c20a3-37d8-4b34-af32-a09f2200e230",
+    "uniqueIdentifier": "ch.dairy_animals_challan.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "ch.dairy_animals_challan.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "4249a048-9b17-4293-ad8b-7a1bbc4eb857",
+    "uniqueIdentifier": "ch.bidi_&_cigrette_challan.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "ch.bidi_&_cigrette_challan.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "3bced4d5-e92f-4de6-b105-1e2e5d0405e4",
+    "uniqueIdentifier": "rt.community_centre_booking_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "rt.community_centre_booking_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "3e014991-7976-44df-b453-ac80161385bd",
+    "uniqueIdentifier": "rt.commercial_use_of_municipal_land.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "rt.commercial_use_of_municipal_land.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "90b0bdb4-db45-40a2-8746-fcda11dfde3d",
+    "uniqueIdentifier": "rt.street_vendor.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "rt.street_vendor.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "4840adfd-7e63-4872-b155-4db88fc2cb7f",
+    "uniqueIdentifier": "ftp.construction_waste.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "ftp.construction_waste.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "0a17c851-9e6c-4623-b20c-53a34cfa17e9",
+    "uniqueIdentifier": "ftp.demolition_waste.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "ftp.demolition_waste.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "f352f316-e7cd-40fc-b373-252761f3f520",
+    "uniqueIdentifier": "snt.clean_safai_sanitation.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "snt.clean_safai_sanitation.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a8621e97-35ab-43eb-aed5-c3ab92faf68d",
+    "uniqueIdentifier": "om.plumber_license_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "om.plumber_license_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "8a94f9b4-a34c-40b8-9d9d-f1556f366540",
+    "uniqueIdentifier": "advt.light_wala_board.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "advt.light_wala_board.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "54413572-6b0a-4888-b3cc-27f627a0ef28",
+    "uniqueIdentifier": "advt.wall_paint_advertisement.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "advt.wall_paint_advertisement.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "91a9e7e5-1c4f-4309-a6f9-2f38823cf9c3",
+    "uniqueIdentifier": "om.water_connection_disconnection_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "om.water_connection_disconnection_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "d51e7424-a5e2-4999-b163-01d4c64d323f",
+    "uniqueIdentifier": "nks.noc_completion_of_building_approval.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.noc_completion_of_building_approval.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "fd49b2f0-b901-43b3-9306-7be7e3f65bfd",
+    "uniqueIdentifier": "fn.recovery_employee_contractor.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "fn.recovery_employee_contractor.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "68181dc4-4bc1-479a-bec6-1133f651d33c",
+    "uniqueIdentifier": "tx.house_tax.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "tx.house_tax.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b8b3c8b2-8b92-4db8-a36c-187d12263c0b",
+    "uniqueIdentifier": "nks.hadud_certificate_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.hadud_certificate_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a31fa77c-7102-4270-954d-d2ba02ea5260",
+    "uniqueIdentifier": "nks.no_due_certificate_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.no_due_certificate_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "e06a379b-c016-4f9f-8d3f-c509ad172d76",
+    "uniqueIdentifier": "nks.colony_sambandhi_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.colony_sambandhi_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "dd129ba1-a52c-4c89-9115-d419d0cbbd36",
+    "uniqueIdentifier": "nks.naksha_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.naksha_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c79a7e50-469a-431a-be89-3f1d4cfab7b9",
+    "uniqueIdentifier": "wf.ofc_permission_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "wf.ofc_permission_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "03279d9e-076b-40d0-9276-277a4de984fa",
+    "uniqueIdentifier": "nks.economics_weaker_section_scheme_charges.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.economics_weaker_section_scheme_charges.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "028b6ac5-cf9d-460e-a02c-3cc5ac4d3953",
+    "uniqueIdentifier": "nks.economics_weaker_section_projects_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.economics_weaker_section_projects_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "52ea2b14-dd27-4751-b6b4-da6f8ba4a005",
+    "uniqueIdentifier": "om.sewerage_disconnection_connection_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "om.sewerage_disconnection_connection_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "d1e76f37-23bd-4377-915c-eeb0fb922058",
+    "uniqueIdentifier": "fn.provident_fund_processing_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "fn.provident_fund_processing_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "6a898451-a9ca-4e2e-9f7b-f5c8b31f2bb8",
+    "uniqueIdentifier": "css.labor_cess.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "css.labor_cess.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "0b7629d9-d551-49d4-9cde-3f9e14803c1f",
+    "uniqueIdentifier": "other.others_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "other.others_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "0af45409-c353-414e-bf46-6d0b529f06f9",
+    "uniqueIdentifier": "other.water_charges.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "other.water_charges.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "cf2ddbf2-b806-4454-85df-b0074f40ea44",
+    "uniqueIdentifier": "nks.under_development_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.under_development_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "6c42d135-04b2-4904-95df-ade55aa6e2b5",
+    "uniqueIdentifier": "nks.change_of_land_use_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.change_of_land_use_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "eb282d5d-daac-4021-ac23-5763cffc9f6f",
+    "uniqueIdentifier": "nks.development_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.development_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "daa28469-1fb6-4769-a47a-d4546754a887",
+    "uniqueIdentifier": "nks.malba_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.malba_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "fd9f9bae-aae7-44bf-94a4-e8558bb5232f",
+    "uniqueIdentifier": "nks.boundary_wall_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.boundary_wall_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "f43ebc01-1fe8-4e99-a34b-23766888574a",
+    "uniqueIdentifier": "nks.building_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.building_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a9da8876-c970-450f-bc2a-5fd43fc835e1",
+    "uniqueIdentifier": "om.road_cut_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "om.road_cut_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "42c3cb2e-4d02-45b9-b48c-d4fee6ca9065",
+    "uniqueIdentifier": "admn.parking_booking_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "admn.parking_booking_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "ed04e4a5-ae54-4e5b-bb6c-74f19a6a596a",
+    "uniqueIdentifier": "advt.canopy_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "advt.canopy_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "2b2f1b83-975c-46fb-8f02-5de4cd5edbd4",
+    "uniqueIdentifier": "advt.outdoor_media_display_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "advt.outdoor_media_display_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "5fbab26c-6378-4c21-ac5d-9e244adf71cc",
+    "uniqueIdentifier": "advt.test_munadi_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "advt.test_munadi_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "99ab9307-3fee-4449-b54b-c5800a5421f9",
+    "uniqueIdentifier": "tx.property_tax_2013-14.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "tx.property_tax_2013-14.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "5814e487-0bc8-4db0-a261-926687fbede3",
+    "uniqueIdentifier": "other.noc_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "other.noc_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "96ee7cae-9c90-4f66-9b37-b2830bf462ef",
+    "uniqueIdentifier": "rev_grants.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "[cy:MM]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON",
+      "idname": "rev_grants.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "e7fcde8d-0380-498f-a8b7-5c5f039e9dec",
+    "uniqueIdentifier": "other.fire_tender_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "other.fire_tender_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "24cc1574-cadc-46d9-9985-cec66382f3e9",
+    "uniqueIdentifier": "other.fire_call_report_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "other.fire_call_report_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "26fff207-df08-4dcb-af16-3a551cbabed6",
+    "uniqueIdentifier": "other.fire_noc_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "other.fire_noc_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "109a5f46-52fd-4339-aa96-ec98819f423e",
+    "uniqueIdentifier": "other.bus_adda_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "other.bus_adda_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "e24b35db-fd8c-475f-a7a4-cb5aad439b46",
+    "uniqueIdentifier": "nks.rain_harvesting_charges.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.rain_harvesting_charges.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a0f615b8-cca0-43a4-94d3-48c1dd240c94",
+    "uniqueIdentifier": "pt.acknowledgementnumber",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "PG-AC-[cy:yyyy-MM-dd]-[SEQ_EG_PT_ACK]",
+      "idname": "pt.acknowledgementnumber"
+    },
+    "isActive": true
+  },
+  {
+    "id": "d32b2039-09fa-4941-bd8a-62b6a4f43843",
+    "uniqueIdentifier": "pt.assessmentnumber",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "PG-AS-[cy:yyyy-MM-dd]-[SEQ_EG_PT_ASSM]",
+      "idname": "pt.assessmentnumber"
+    },
+    "isActive": true
+  },
+  {
+    "id": "f6b9e704-8982-421d-ad51-7340491e8e78",
+    "uniqueIdentifier": "pt.propertyid",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "PG-PT-[cy:yyyy-MM-dd]-[SEQ_EG_PT_PTID]",
+      "idname": "pt.propertyid"
+    },
+    "isActive": true
+  },
+  {
+    "id": "990660ae-08fd-46b0-a420-dd9d2a5bddea",
+    "uniqueIdentifier": "egov.idgen.bpa.applicationNum",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "PG-BP-[cy:yyyy-MM-dd]-[SEQ_EG_BP_APN]",
+      "idname": "egov.idgen.bpa.applicationNum"
+    },
+    "isActive": true
+  },
+  {
+    "id": "fbf3cd8f-2e6c-4f99-a39c-6e3db3bc3609",
+    "uniqueIdentifier": "egov.idgen.bpa.englicensenumber",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "BR/ENG/[cy:yyyy]/[SEQ_EG_PT_LN]",
+      "idname": "egov.idgen.bpa.englicensenumber"
+    },
+    "isActive": true
+  },
+  {
+    "id": "d172749f-b675-4787-ab68-09390373709f",
+    "uniqueIdentifier": "egov.idgen.bpa.strlicensenumber",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "BR/STR/[cy:yyyy]/[SEQ_EG_PT_LN]",
+      "idname": "egov.idgen.bpa.strlicensenumber"
+    },
+    "isActive": true
+  },
+  {
+    "id": "ea244227-2b18-42d8-bb6a-fd03878ebb8e",
+    "uniqueIdentifier": "egov.idgen.bpa.tplicensenumber",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "BR/TP/[cy:yyyy]/[SEQ_EG_PT_LN]",
+      "idname": "egov.idgen.bpa.tplicensenumber"
+    },
+    "isActive": true
+  },
+  {
+    "id": "12e7db41-d80f-43ff-bd5b-c534977a23f8",
+    "uniqueIdentifier": "egov.idgen.bpa.suplicensenumber",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "BR/SUP/[cy:yyyy]/[SEQ_EG_PT_LN]",
+      "idname": "egov.idgen.bpa.suplicensenumber"
+    },
+    "isActive": true
+  },
+  {
+    "id": "600f0284-267f-4f84-a5fb-fb38a78c1c53",
+    "uniqueIdentifier": "egov.idgen.bpa.arlicensenumber",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "BR/ARCT/[cy:yyyy]/[SEQ_EG_PT_LN]",
+      "idname": "egov.idgen.bpa.arlicensenumber"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c7b75254-2837-400a-9ae1-940dc2e88cd6",
+    "uniqueIdentifier": "egov.idgen.bpa.bdlicensenumber",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "BR/BLD/[cy:yyyy]/[SEQ_EG_PT_LN]",
+      "idname": "egov.idgen.bpa.bdlicensenumber"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1acb448-1d3e-40e8-881a-96c74f0be61f",
+    "uniqueIdentifier": "bpareg.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "BPAREG/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "bpareg.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "263d61d9-c62c-4b78-a71d-c059e9712d60",
+    "uniqueIdentifier": "bpa.nc_app_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "BPA/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "bpa.nc_app_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "66523d35-8320-4133-b1c0-bf27f3d27791",
+    "uniqueIdentifier": "bpa.nc_san_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "BPA/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "bpa.nc_san_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "d2bbbcb2-2c68-42b3-b4cb-b6dbb977454a",
+    "uniqueIdentifier": "pt.mutation.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "PG-MU-[cy:yyyy-MM-dd]-[SEQ_EG_PT_ASSM]",
+      "idname": "pt.mutation.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "66066841-3865-4045-a872-e75e53916195",
+    "uniqueIdentifier": "pt.mutation.number",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "PG-MT-[CITY]-[SEQ_EG_PT_MUTATION]",
+      "idname": "pt.mutation.number"
+    },
+    "isActive": true
+  },
+  {
+    "id": "1c493c33-8035-4956-9b33-8234b1638ecc",
+    "uniqueIdentifier": "waterservice.connection.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "WS/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_WS_CON_[TENANT_ID]]",
+      "idname": "waterservice.connection.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "bb37c259-25a9-4dfe-ad68-de03891e4117",
+    "uniqueIdentifier": "sewerageservice.connection.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "SW/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_SW_CON_[TENANT_ID]]",
+      "idname": "sewerageservice.connection.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "91bc9df5-3cf1-4256-95b8-cb1de4864ed0",
+    "uniqueIdentifier": "ws.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "WS/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_WS_BILL_RCPT_[TENANT_ID]]",
+      "idname": "ws.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "02df56fe-ce35-48b7-bf38-b16f983fd23b",
+    "uniqueIdentifier": "sw.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "SW/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_SW_BILL_RCPT_[TENANT_ID]]",
+      "idname": "sw.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "612b1369-0c30-4510-8134-e1c74fbe3a05",
+    "uniqueIdentifier": "waterservice.application.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "WS_AP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_WS_APP_[TENANT_ID]]",
+      "idname": "waterservice.application.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "8a6ef37a-ff32-410c-bfba-45954689a51a",
+    "uniqueIdentifier": "sewerageservice.application.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "SW_AP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_SW_APP_[TENANT_ID]]",
+      "idname": "sewerageservice.application.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "06aac1d2-1721-4a11-b730-bb66fe50b702",
+    "uniqueIdentifier": "ws.one_time_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "WS.OTP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_WS_FEE_RCPT_[TENANT_ID]]",
+      "idname": "ws.one_time_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a0d2bddb-944e-4297-b315-1986cf101f64",
+    "uniqueIdentifier": "sw.one_time_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "SW.OTP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_SW_FEE_RCPT_[TENANT_ID]]",
+      "idname": "sw.one_time_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "87b4ff61-5bc5-4b25-92ef-bbcf958ced42",
+    "uniqueIdentifier": "bpa.low_risk_permit_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "PG-BP-[cy:yyyy-MM-dd]-[SEQ_EG_BP_APN]",
+      "idname": "bpa.low_risk_permit_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "2a089d24-6942-484e-80a5-074d1a0ccd09",
+    "uniqueIdentifier": "bpa.nc_oc_app_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "BPA/OC/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "bpa.nc_oc_app_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "7065fc3a-7372-4b41-b37c-02819db1758f",
+    "uniqueIdentifier": "bpa.nc_oc_san_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "BPA/OC/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "bpa.nc_oc_san_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "79526bae-62ee-4b1b-85ab-1ae9a3830730",
+    "uniqueIdentifier": "noc.application.number",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "PG-NOCSRV-[cy:yyyy-MM-dd]-[SEQ_EG_NOC_APN]",
+      "idname": "noc.application.number"
+    },
+    "isActive": true
+  },
+  {
+    "id": "eddfdd47-dead-43e8-b939-367d0fd62a99",
+    "uniqueIdentifier": "pgr.servicerequestid",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "NCCG-PGR-[cy:yyyy-MM-dd]-[SEQ_EG_PGR_ID]",
+      "idname": "pgr.servicerequestid"
+    },
+    "isActive": true
+  },
+  {
+    "id": "cb4996fb-57a7-4ab8-83f9-f33637b3ec69",
+    "uniqueIdentifier": "bs.amendment.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "NOTETYPE-CONSUMERCODE-[SEQ_BS_MUTATION_[tenant_id]]",
+      "idname": "bs.amendment.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "45ad1e5c-8f56-4186-a399-3c89c20f11d4",
+    "uniqueIdentifier": "fsm.trip_charges.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "FSM/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON[TENANT_ID]]",
+      "idname": "fsm.trip_charges.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "86edac56-7747-491a-ad43-35d2e6839cc8",
+    "uniqueIdentifier": "fsm.aplnumber",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "[CITY.CODE]-FSM-[cy:yyyy-MM-dd]-[SEQ_EGOV_FSM]",
+      "idname": "fsm.aplnumber"
+    },
+    "isActive": true
+  },
+  {
+    "id": "723bfae1-ee12-4ac9-97f9-1184dc58d999",
+    "uniqueIdentifier": "echallan.aplnumber",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "PG-CH-[cy:yyyy-MM-dd]-[SEQ_EG_CH_APL]",
+      "idname": "echallan.aplnumber"
+    },
+    "isActive": true
+  },
+  {
+    "id": "53fd7dfc-8d5a-440f-a4e2-dab81fac5715",
+    "uniqueIdentifier": "advt.gas_balloon_advertisement.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "advt.gas_balloon_advertisement.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "fe7232e1-01c1-4717-99b0-34429b38bbe0",
+    "uniqueIdentifier": "tx.property_tax_2013_14.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "tx.property_tax_2013_14.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "19e8ec9a-55d6-4dff-b607-78179c84648c",
+    "uniqueIdentifier": "tx.property tax_dishonoured_cheque_payment.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "tx.property tax_dishonoured_cheque_payment.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "d67ef40a-02bb-4a49-b6b3-3e488e49a952",
+    "uniqueIdentifier": "rt.sale_of_land.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "rt.sale_of_land.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b60efcac-7eaf-42b1-ac1d-10782b58dc05",
+    "uniqueIdentifier": "rt.service_tax_gst_of_rent_of_mc_properties.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "rt.service_tax_gst_of_rent_of_mc_properties.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "7403a11d-3389-4dec-b662-c83df91ecf87",
+    "uniqueIdentifier": "rt.street_vendor_icard_certificate_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "rt.street_vendor_icard_certificate_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "016da8c3-c014-4ba9-816e-d22fba6b7d6f",
+    "uniqueIdentifier": "fn.tender_earnest_money_deposit_refundable fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "fn.tender_earnest_money_deposit_refundable fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "42d7c628-6512-4c03-a139-4b7bde766004",
+    "uniqueIdentifier": "fn.security_deposit_fee_refundable fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "fn.security_deposit_fee_refundable fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "02669d13-3eae-4844-90ed-58d656f732bc",
+    "uniqueIdentifier": "ch.collection_and_demolition_waste_challan_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "ch.collection_and_demolition_waste_challan_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "0d1bb48a-9174-41ad-8add-7825af3b53db",
+    "uniqueIdentifier": "ch.burning_of_waste_challan_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "ch.burning_of_waste_challan_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "4c79121f-9022-4d64-ac7d-52e233d9c457",
+    "uniqueIdentifier": "nks.sub_division_charges_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.sub_division_charges_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "9a56a472-4765-47ce-ac00-ba1fec35c087",
+    "uniqueIdentifier": "nks.information_certificate_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.information_certificate_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "803bead5-90b6-4260-a072-75a8b0c9b109",
+    "uniqueIdentifier": "nks.building_safety_certificate_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "nks.building_safety_certificate_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "ec74ba57-4a4c-4ae4-8619-897f3861bfa0",
+    "uniqueIdentifier": "other.dispensary_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "other.dispensary_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "2338a62f-a3b8-40b8-9c20-ff5fde3cf4bd",
+    "uniqueIdentifier": "other.license_fee_slaughter_house.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "other.license_fee_slaughter_house.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "e6483251-cf42-49cc-973f-b59f5288aef3",
+    "uniqueIdentifier": "other.candy_fee_slaughter_house.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "other.candy_fee_slaughter_house.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "7ad0641c-aa43-47ba-9c88-b4f4c4560da1",
+    "uniqueIdentifier": "other.conservancy_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "other.conservancy_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b0c87ada-7bac-4753-8a6d-8a506bacc4c1",
+    "uniqueIdentifier": "other.street_light_pole_transfer_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "other.street_light_pole_transfer_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "c351a50a-aa96-4bf4-876d-8b6fc2d8c20d",
+    "uniqueIdentifier": "other.sale_of_compost_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "other.sale_of_compost_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "6ce40ddd-bb0a-42b8-bd81-1adf9a9547a0",
+    "uniqueIdentifier": "other.sale_of_recyclable_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "other.sale_of_recyclable_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "aedea394-733c-444d-b795-10da10cff20e",
+    "uniqueIdentifier": "other.dog_registration.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "other.dog_registration.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "b7435245-4e63-43e3-ab24-a48805e06728",
+    "uniqueIdentifier": "other.swimming_pool_and_gymnactics_hall_fees.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "other.swimming_pool_and_gymnactics_hall_fees.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "4bd13631-ad6a-432f-8bcb-9bd2dd952367",
+    "uniqueIdentifier": "lcf.rehri_rickshaw_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "lcf.rehri_rickshaw_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "9fc8d945-616a-44f3-8b22-6e1798a5cf27",
+    "uniqueIdentifier": "lcf.trade_license_fee.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "lcf.trade_license_fee.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "2e8f37e8-928a-4dfe-ab52-e6ffb0ff0aec",
+    "uniqueIdentifier": "du.documentid",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "DOC-[cy:yyyy-MM-dd]-[SEQ_EG_DOC_ID]",
+      "idname": "du.documentid"
+    },
+    "isActive": true
+  },
+  {
+    "id": "caaa915d-2b37-447e-b965-72f2ab135918",
+    "uniqueIdentifier": "bpareg.aplnumber",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "PG-SK-[cy:yyyy-MM-dd]-[SEQ_EG_TL_APL]",
+      "idname": "bpareg.aplnumber"
+    },
+    "isActive": true
+  },
+  {
+    "id": "a2f990b4-5367-4f30-95b0-bb871712a8bb",
+    "uniqueIdentifier": "bpareg.licensenumber",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "PG-SK-[cy:yyyy-MM-dd]-[SEQ_EG_PT_LN]",
+      "idname": "bpareg.licensenumber"
+    },
+    "isActive": true
+  },
+  {
+    "id": "76551d78-1cb7-4eca-990a-9fc26f149e4c",
+    "uniqueIdentifier": "bpa.aplnumber",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "PG-BP-[cy:yyyy-MM-dd]-[SEQ_EG_BP_APN]",
+      "idname": "bpa.aplnumber"
+    },
+    "isActive": true
+  },
+  {
+    "id": "8e6b22db-7396-48e4-ad7e-e343521a0d11",
+    "uniqueIdentifier": "bpa.permitnumber",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "PG-BP-[cy:yyyy-MM-dd]-[SEQ_EG_BP_PN]",
+      "idname": "bpa.permitnumber"
+    },
+    "isActive": true
+  },
+  {
+    "id": "04bfb7a2-c825-44a2-9040-54421b31eb80",
+    "uniqueIdentifier": "birth_cert.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "BR/[CITY.CODE]/[cb.name]/[fy:yyyy]/[SEQ_EGOV_COMMON]",
+      "idname": "birth_cert.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "13045687-ef07-4c61-b8ad-e17c7186c1b5",
+    "uniqueIdentifier": "death_cert.receipt.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "DT/[CITY.CODE]/[cb.name]/[fy:yyyy]/[SEQ_EGOV_COMMON]",
+      "idname": "death_cert.receipt.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "800ac915-67ee-413c-ac91-2e762819d037",
+    "uniqueIdentifier": "waterservice.disconnection.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "WS_AP/[CITY.CODE]/[fy:yyyy-yy]/DC-[SEQ_WS_APP_[TENANT_ID]]",
+      "idname": "waterservice.disconnection.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "e56eb386-21d7-4dde-ac52-b2728a4e210f",
+    "uniqueIdentifier": "sewerageservice.disconnection.id",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "SW_AP/[CITY.CODE]/[fy:yyyy-yy]/DC-[SEQ_SW_APP_[TENANT_ID]]",
+      "idname": "sewerageservice.disconnection.id"
+    },
+    "isActive": true
+  },
+  {
+    "id": "2aaaceb2-7ec9-44de-be06-8d377352a9b1",
+    "uniqueIdentifier": "im.incidentId",
+    "schemaCode": "common-masters.IdFormat",
+    "data": {
+      "format": "[CITY.CODE]-[SEQ_EGOV_COMMON_[TENANT_ID]]",
+      "idname": "im.incidentId"
+    },
+    "isActive": true
+  }
+]
