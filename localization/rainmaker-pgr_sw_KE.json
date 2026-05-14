@@ -1417,7 +1417,7 @@
   },
   {
     "code": "CS_COMPLAINT_BOUNDARY_LEAF_REQUIRED",
-    "message": "Tafadhali chagua Wadi \u2014 malalamiko hayawezi kuwasilishwa katika kiwango cha Kaunti au Kaunti Ndogo",
+    "message": "Tafadhali chagua kata \u2014 malalamiko hayawezi kuwasilishwa katika kiwango cha Kaunti au Kaunti Ndogo.",
     "module": "rainmaker-pgr",
     "locale": "sw_KE"
   },
@@ -2215,7 +2215,7 @@
   },
   {
     "code": "CS_COMPLAINT_POSTALCODE_INVALID_ERROR",
-    "message": "Tafadhali weka msimbo halali wa posta wa tarakimu 5",
+    "message": "Weka msimbo wa posta halali wa nambari 5 (mfano 00100).",
     "module": "rainmaker-pgr",
     "locale": "sw_KE"
   },

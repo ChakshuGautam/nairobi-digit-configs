@@ -1417,7 +1417,7 @@
   },
   {
     "code": "CS_COMPLAINT_BOUNDARY_LEAF_REQUIRED",
-    "message": "Please pick a Ward \u2014 complaints cannot be filed at the County or Sub-County level",
+    "message": "Please pick a ward \u2014 complaints can't be filed at County or Sub-County level.",
     "module": "rainmaker-pgr",
     "locale": "en_IN"
   },
@@ -2215,7 +2215,7 @@
   },
   {
     "code": "CS_COMPLAINT_POSTALCODE_INVALID_ERROR",
-    "message": "Please enter a valid 5-digit postal code",
+    "message": "Enter a valid 5-digit postal code (e.g. 00100).",
     "module": "rainmaker-pgr",
     "locale": "en_IN"
   },
